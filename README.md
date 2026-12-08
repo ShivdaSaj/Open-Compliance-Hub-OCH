@@ -29,16 +29,18 @@
 9. [ISO/IEC 27001:2022 tab](#isoiec-270012022-tab)
 10. [ISO 27001 in My assessment mode](#iso-27001-in-my-assessment-mode)
 11. [ISMS Tools (ISO 27001)](#isms-tools-iso-27001)
-12. [Reports and exports](#reports-and-exports)
-13. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
-14. [Coming-soon frameworks](#coming-soon-frameworks)
-15. [Mobile and responsive design](#mobile-and-responsive-design)
-16. [Privacy and security](#privacy-and-security)
-17. [How the score is calculated](#how-the-score-is-calculated)
-18. [Status values](#status-values)
-19. [Credits, data sources and licences](#credits-data-sources-and-licences)
-20. [Licence](#licence)
-21. [Disclaimer](#disclaimer)
+12. [PCI DSS v4.0.1 tab](#pci-dss-v401-tab)
+13. [PCI DSS Tools](#pci-dss-tools)
+14. [Reports and exports](#reports-and-exports)
+15. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
+16. [Coming-soon frameworks](#coming-soon-frameworks)
+17. [Mobile and responsive design](#mobile-and-responsive-design)
+18. [Privacy and security](#privacy-and-security)
+19. [How the score is calculated](#how-the-score-is-calculated)
+20. [Status values](#status-values)
+21. [Credits, data sources and licences](#credits-data-sources-and-licences)
+22. [Licence](#licence)
+23. [Disclaimer](#disclaimer)
 
 > The short looping animations in this README show how to use each feature, with a caption for every step. They use **demo data** (a fictional "Demo Organisation LLC") and do not show any real organisation's compliance posture.
 
@@ -53,14 +55,15 @@ Open Compliance Hub is a web portal for tracking compliance with security regula
 - print-ready and Excel reports
 - a private **My assessment** mode, where anyone can run their own self-assessment in their browser
 
-Two frameworks are fully built today:
+Three frameworks are fully built today:
 
 | Framework | Content |
 |---|---|
 | 🇦🇪 **UAE IA**: UAE Information Assurance Regulation (V1.1) | 15 families (M1–M6 management, T1–T9 technical), 66 categories, **188 controls** with sub-controls, guidance, expected evidence, priority (P1–P4), compliance category, applicability and SoA |
 | 🌐 **ISO/IEC 27001:2022** | **30** ISMS clause requirements (clauses 4–10) and **93** Annex A controls in 4 themes, with ISO/IEC 27002:2022 attributes, the 2013 → 2022 transition map, a risk register and a full **ISMS Tools** suite |
+| 💳 **PCI DSS v4.0.1** | **280** requirements in Requirements 1–12 and Appendices A1–A3, flagged as new in v4.0 or carried over, by goal and by who they apply to, with a **PCI DSS Tools** suite: SAQ eligibility wizard, readiness checklist, requirement responses and assessment registers |
 
-PCI DSS, NIST CSF, GDPR, SOC 2, UAE PDPL and ADHICS are listed as **coming soon**.
+NIST CSF, GDPR, SOC 2, UAE PDPL and ADHICS are listed as **coming soon**.
 
 ---
 
@@ -69,7 +72,7 @@ PCI DSS, NIST CSF, GDPR, SOC 2, UAE PDPL and ADHICS are listed as **coming soon*
 1. **Open the portal** and pick a framework from the [compliance library](#landing-page-and-compliance-library), or use the tabs at the top.
 2. **Explore the live dashboard** and the [controls explorer](#controls-explorer) to see the published compliance posture.
 3. **Switch to ✏️ My assessment** to record your own organisation's status. Your data stays [in your browser only](#two-modes-live-portal-and-my-assessment).
-4. **Update controls**, add [risks](#risk-register) and work through the [ISMS Tools](#isms-tools-iso-27001) (ISO 27001).
+4. **Update controls**, add [risks](#risk-register) and work through the [ISMS Tools](#isms-tools-iso-27001) (ISO 27001) or the [PCI DSS Tools](#pci-dss-tools).
 5. **Save snapshots** to track progress, then export [reports](#reports-and-exports) as PDF, Excel or CSV.
 6. **Back up** your assessment as `.json` and [restore it](#backup-and-restore-of-your-assessment) any time, on any browser.
 
@@ -80,12 +83,13 @@ PCI DSS, NIST CSF, GDPR, SOC 2, UAE PDPL and ADHICS are listed as **coming soon*
 | Area | Highlights |
 |---|---|
 | **Landing page** | Animated hero (particle network), rotating framework names, animated counters, searchable and filterable compliance library with tilt-on-hover cards |
-| **Framework tabs** | One tab per framework. Sub-tabs: Dashboard, Controls, Reports & tools, Overview; plus ISMS Tools, Risks and 2013 → 2022 for ISO 27001, and the V1.0 Original for UAE IA |
+| **Framework tabs** | One tab per framework. Sub-tabs: Dashboard, Controls, Reports & tools, Overview; plus ISMS Tools, Risks and 2013 → 2022 for ISO 27001, PCI DSS Tools and Risks for PCI DSS, and the V1.0 Original for UAE IA |
 | **Live dashboards** | Compliance gauge, KPI tiles, programme health, status, family, priority, maturity radar, applicability, SoA, heatmap, priority gaps and recent changes. Updates arrive in real time over Server-Sent Events |
-| **Controls explorer** | Family → category → control tree with full-text search and filters for family, status, priority, compliance category, applicability, SoA and ISO 27002 attributes; CSV export |
+| **Controls explorer** | Family → category → control tree with full-text search and filters for family, status, priority, compliance category, applicability, SoA, ISO 27002 attributes and PCI DSS attributes (v4.0 status, goal, applies to, SAQ A); CSV export |
 | **My assessment** | Your own assessment, saved in your browser only. Edit status, SoA, evidence, owners, notes and action items; save score snapshots; back up and restore as `.json` |
 | **Risk register** | Likelihood × impact register with a 5 × 5 heatmap, treatment, owner, due date and linked controls (ISO 27001) |
 | **ISMS Tools** | Gap assessment, SoA workbench, asset inventory, policies and procedures, evidence register, internal audit, corrective actions, management review, KPIs, and 19 downloadable ISMS templates |
+| **PCI DSS Tools** | SAQ eligibility wizard, readiness checklist, requirement responses (In Place / CCW / N/A / Not Tested / Not in Place), CDE scope, account data discovery, targeted risk analyses, testing schedule, scripts, keys, third parties, policies, evidence requests, compensating controls, remediation, AOC milestones and official resources |
 | **Reports** | Executive summary, Statement of Applicability, complete control report, gap and remediation report, and the risk register; as PDF (print), styled Excel or CSV |
 | **Responsive** | Works on desktop, tablet and phone |
 
@@ -394,6 +398,44 @@ Download ready-to-edit templates form the **ISO 27001:2022 Toolkit**:
 
 ---
 
+## PCI DSS v4.0.1 tab
+
+The **💳 PCI DSS** tab covers the Payment Card Industry Data Security Standard v4.0.1:
+
+- **Requirements 1–12** under the six PCI DSS goals, and **Appendices A1–A3** (multi-tenant service providers, SSL/early TLS for POS POI, designated entities). Use the scope switch to look at either group.
+- **280 requirements**, each tagged with its **v4.0 status** (carried over from v3.2.1, new and effective immediately, or new and mandatory from 31 March 2025), its **goal**, **who it applies to** (all entities, service providers only …) and whether it is part of **SAQ A**.
+- The **dashboard** adds a chart for each of these attributes. The **controls explorer** can filter by them, so you can, for example, list only the SAQ A requirements or the service-provider-only ones.
+- **Risks** and **My assessment** work as they do for ISO 27001.
+
+---
+
+## PCI DSS Tools
+
+The **🧰 PCI DSS Tools** sub-tab groups its tools by **Scope → Assess → Operate & test → Validate & report**, ending with a page of official resources.
+
+![Animated walkthrough: SAQ eligibility wizard, readiness checklist and requirement responses](docs/animations/pci.webp)
+
+| Phase | Tool | What it does |
+|---|---|---|
+| **Scope** | 🧭 SAQ eligibility wizard | Answer a few questions about how you accept cards (merchant or service provider, volume, e-commerce, mail/telephone or card-present, storage). Get the likely SAQ (A, A-EP, B, B-IP, C, C-VT, P2PE, SPoC or D) and the validation route (SAQ or Report on Compliance). One click marks requirements outside that scope as not applicable |
+| **Scope** | 🗺️ CDE scope & system inventory | System components sorted into CDE, connected-to / security-impacting and out of scope |
+| **Scope** | 🔎 Account data discovery & retention | Where account data is stored, in what form, why, for how long and how it is disposed of |
+| **Assess** | ✅ Readiness checklist | 71 practical checks across the 12 requirements. Mark each *Compliant*, *In progress*, *Not started* or *N/A*. You get a readiness score per requirement, *Required* / *New in v4.0* / *Best practice* badges, expand / collapse all, reset and export. **Apply to controls** sets requirement statuses from your answers |
+| **Assess** | 📋 Requirement responses | The finding for every requirement, using the values of the SAQ and ROC templates: *In Place*, *In Place with CCW*, *Not Applicable*, *Not Tested* or *Not in Place*. Add notes and filter by SAQ, v4.0 status or who the requirement applies to |
+| **Assess** | ⚖️ Targeted risk analyses | Analyses for flexible-frequency requirements (12.3.1) and the customized approach (12.3.2) |
+| **Assess** | ⚠️ Risk register | Opens the Risks tab |
+| **Operate & test** | 🗓️ Testing & scanning schedule | Quarterly ASV and internal scans, penetration and segmentation tests, reviews and training, with last and next dates |
+| **Operate & test** | 🧩 Payment page scripts · 🔑 Keys & certificates · 🤝 Third-party service providers · 📚 Policies & roles | The inventories and records that v4.0 asks for (6.4.3, 3.6 / 4.2.1.1, 12.8, x.1.1 / x.1.2) |
+| **Validate & report** | 📎 Evidence requests | A "provided by client" list, like the evidence portal of a QSA engagement: evidence, testing method, owner, due date and acceptance |
+| **Validate & report** | 🧱 Compensating controls worksheet · 🛠️ Remediation tracker · 🏁 Validation milestones & AOC | Everything you need to reach a signed Attestation of Compliance |
+| **Resources** | 🌐 Official resources & online tools | Links to the PCI SSC document library, SAQs, FAQs and the QSA, ASV and P2PE lists. It also gives examples of readiness checklists, data-discovery software and QSA audit portals |
+
+Every register supports add, edit, delete, search, CSV import and export, and a PDF report.
+
+> SAQ guidance is indicative. Always read the eligibility criteria in the SAQ itself and confirm the right SAQ with your acquirer.
+
+---
+
 ## Reports and exports
 
 The **📑 Reports & tools** sub-tab offers:
@@ -475,6 +517,7 @@ Imports and restores also recognise common synonyms (*Yes / Partial / No / N/A /
 
 - **UAE IA control library:** UAE Information Assurance Regulation V1.1, from the original *Open Compliance Hub, UAE IAR Dashboard* (V1.0) by Sajin Shivdas.
 - **ISO/IEC 27001:2022 dataset:** control titles, paraphrased descriptions, ISO/IEC 27002:2022 attributes.
+- **PCI DSS v4.0.1 requirements:** requirement numbering and statements from the BSD-3-Clause [ComplianceAsCode](https://github.com/ComplianceAsCode/content) control file. The readiness checklist, SAQ wizard and tool text are original. The official standard and SAQs can be downloaded free from the [PCI Security Standards Council](https://www.pcisecuritystandards.org/document_library/); this portal is not affiliated with PCI SSC.
 - **Charts:** [Chart.js](https://www.chartjs.org/) (MIT).
 **ISO copyright:** ISO/IEC 27001 and ISO/IEC 27002 are copyrighted by ISO and IEC. This portal contains only control identifiers, titles and paraphrased descriptions, never the normative text of the standards. Buy the official standards from [iso.org](https://www.iso.org/standard/27001) or your national standards body.
 
