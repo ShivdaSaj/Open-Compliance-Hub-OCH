@@ -10,7 +10,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-![Open Compliance Hub landing page](docs/screenshots/landing-hero.webp)
+![Animated walkthrough: landing page, library filters and opening a framework](docs/animations/landing.webp)
 
 </div>
 
@@ -19,27 +19,28 @@
 ## Contents
 
 1. [What is Open Compliance Hub?](#what-is-open-compliance-hub)
-2. [Feature overview](#feature-overview)
-3. [Landing page and compliance library](#landing-page-and-compliance-library)
-4. [Framework tabs: the common layout](#framework-tabs-the-common-layout)
-5. [Two modes: Live portal and My assessment](#two-modes-live-portal-and-my-assessment)
-6. [UAE IA tab](#uae-ia-tab)
-7. [UAE IA in My assessment mode](#uae-ia-in-my-assessment-mode)
-8. [ISO/IEC 27001:2022 tab](#isoiec-270012022-tab)
-9. [ISO 27001 in My assessment mode](#iso-27001-in-my-assessment-mode)
-10. [ISMS Tools (ISO 27001)](#isms-tools-iso-27001)
-11. [Reports and exports](#reports-and-exports)
-12. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
-13. [Coming-soon frameworks](#coming-soon-frameworks)
-14. [Mobile and responsive design](#mobile-and-responsive-design)
-15. [Privacy and security](#privacy-and-security)
-16. [How the score is calculated](#how-the-score-is-calculated)
-17. [Status values](#status-values)
-18. [Credits, data sources and licences](#credits-data-sources-and-licences)
-19. [Licence](#licence)
-20. [Disclaimer](#disclaimer)
+2. [Quick start: how to use it](#quick-start-how-to-use-it)
+3. [Feature overview](#feature-overview)
+4. [Landing page and compliance library](#landing-page-and-compliance-library)
+5. [Framework tabs: the common layout](#framework-tabs-the-common-layout)
+6. [Two modes: Live portal and My assessment](#two-modes-live-portal-and-my-assessment)
+7. [UAE IA tab](#uae-ia-tab)
+8. [UAE IA in My assessment mode](#uae-ia-in-my-assessment-mode)
+9. [ISO/IEC 27001:2022 tab](#isoiec-270012022-tab)
+10. [ISO 27001 in My assessment mode](#iso-27001-in-my-assessment-mode)
+11. [ISMS Tools (ISO 27001)](#isms-tools-iso-27001)
+12. [Reports and exports](#reports-and-exports)
+13. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
+14. [Coming-soon frameworks](#coming-soon-frameworks)
+15. [Mobile and responsive design](#mobile-and-responsive-design)
+16. [Privacy and security](#privacy-and-security)
+17. [How the score is calculated](#how-the-score-is-calculated)
+18. [Status values](#status-values)
+19. [Credits, data sources and licences](#credits-data-sources-and-licences)
+20. [Licence](#licence)
+21. [Disclaimer](#disclaimer)
 
-> The screenshots use **demo data** (a fictional "Demo Organisation LLC") to show the features. They do not show any real organisation's compliance posture.
+> The short looping animations in this README show how to use each feature, with a caption for every step. They use **demo data** (a fictional "Demo Organisation LLC") and do not show any real organisation's compliance posture.
 
 ---
 
@@ -60,6 +61,17 @@ Two frameworks are fully built today:
 | 🌐 **ISO/IEC 27001:2022** | **30** ISMS clause requirements (clauses 4–10) and **93** Annex A controls in 4 themes, with ISO/IEC 27002:2022 attributes, the 2013 → 2022 transition map, a risk register and a full **ISMS Tools** suite |
 
 PCI DSS, NIST CSF, GDPR, SOC 2, UAE PDPL and ADHICS are listed as **coming soon**.
+
+---
+
+## Quick start: how to use it
+
+1. **Open the portal** and pick a framework from the [compliance library](#landing-page-and-compliance-library), or use the tabs at the top.
+2. **Explore the live dashboard** and the [controls explorer](#controls-explorer) to see the published compliance posture.
+3. **Switch to ✏️ My assessment** to record your own organisation's status. Your data stays [in your browser only](#two-modes-live-portal-and-my-assessment).
+4. **Update controls**, add [risks](#risk-register) and work through the [ISMS Tools](#isms-tools-iso-27001) (ISO 27001).
+5. **Save snapshots** to track progress, then export [reports](#reports-and-exports) as PDF, Excel or CSV.
+6. **Back up** your assessment as `.json` and [restore it](#backup-and-restore-of-your-assessment) any time, on any browser.
 
 ---
 
@@ -95,8 +107,6 @@ Below the hero, the **Compliance library** lists every framework as a card. Each
 - its control count
 
 Filter the cards by type (Regulation, Standard, Framework), by status (Live, Coming soon), or by a free-text search.
-
-![Compliance library](docs/screenshots/framework-library.webp)
 
 ---
 
@@ -141,8 +151,6 @@ When you switch to **My assessment** for the first time, you choose how to start
 - 🆕 **Start a blank assessment:** every control starts as *Not implemented*.
 - 📂 **Restore a backup (.json):** from this portal, or from the original UAE IAR dashboard (V1.0).
 
-![Start my assessment](docs/screenshots/my-assessment-start.webp)
-
 Once My assessment is on, a **workspace bar** appears under the framework header. It shows:
 
 - how many controls you have changed and the time of the last save
@@ -165,7 +173,7 @@ The dashboard includes:
 - **Programme health:** implementation rate, fully implemented, documentation and evidence coverage, action items closed, SoA applicable
 - **Compliance categories:** a ring per category (risk management, security operation, architecture design, access control, disaster recovery, communications)
 
-![UAE IA dashboard](docs/screenshots/uaeia-dashboard.webp)
+![Animated walkthrough: UAE IA live dashboard](docs/animations/dashboard.webp)
 
 It also has these charts:
 
@@ -177,11 +185,7 @@ It also has these charts:
 - applicability
 - Statement of Applicability
 
-![UAE IA charts](docs/screenshots/uaeia-dashboard-charts.webp)
-
 At the bottom are a **family heatmap** (colour-coded by score), **priority gaps** (the highest-priority controls not yet implemented) and **recently updated** controls.
-
-![UAE IA family heatmap](docs/screenshots/uaeia-dashboard-heatmap.webp)
 
 ### Controls explorer
 
@@ -194,45 +198,37 @@ The explorer is a tree: family → category → control. Expand a control to see
 
 Filter by family, status, priority, compliance category, applicability and SoA. Use **Expand all** and **Collapse all**, or export the filtered list to CSV.
 
-![UAE IA controls explorer](docs/screenshots/uaeia-controls-explorer.webp)
+![Animated walkthrough: searching and opening controls](docs/animations/explorer.webp)
 
 ### Reports & tools
 
 This sub-tab has the report cards (see [Reports and exports](#reports-and-exports)), backup and restore, and featured utilities.
 
-![UAE IA reports](docs/screenshots/uaeia-reports.webp)
-
 ### V1.0 Original
 
 The original *UAE IAR self-assessment dashboard* (V1.0) is kept **unchanged** in its own tab. It runs in a secure sandbox, and any self-assessment data you enter there stays in your own browser. Backups from V1.0 can be restored into My assessment in the new portal, and backups from the portal open in V1.0, because both use the same JSON format.
 
-Use **Open full screen** to work in V1.0 on its own page, or **Clear my local data** to start over. The screenshots below show V1.0 after restoring a demo backup exported from My assessment.
+Use **Open full screen** to work in V1.0 on its own page, or **Clear my local data** to start over.
 
-V1.0 has its own compliance overview (overall score and a ring per compliance category), status radar, quick stats by priority (P1–P4), applicability and priority status:
+V1.0 has its own compliance overview (overall score and a ring per compliance category), status radar, quick stats by priority (P1–P4), applicability and priority status, report exports (PDF and Excel), backup and restore, and the family → control list. The animation shows V1.0 full screen after restoring a backup exported from My assessment:
 
-![UAE IA V1.0 original dashboard](docs/screenshots/uaeia-v1-original.webp)
-
-It also has report exports (PDF and Excel), backup and restore, and the family → control list:
-
-![UAE IA V1.0 reports, backup and controls](docs/screenshots/uaeia-v1-original-controls.webp)
+![Animated walkthrough: V1.0 Original and restoring a backup](docs/animations/v1.webp)
 
 ---
 
 ## UAE IA in My assessment mode
 
-In My assessment mode, the whole UAE IA tab works on **your own data**. Every chart, KPI and report recalculates as you edit.
+In My assessment mode, the whole UAE IA tab works on **your own data**. Every chart, KPI and report recalculates as you edit. The animation shows the whole flow: start an assessment, name your organisation, update a control, see the dashboard recalculate, save a snapshot and download a backup.
+
+![Animated walkthrough: starting My assessment, editing a control, saving a snapshot and backing up](docs/animations/assessment.webp)
 
 ### Dashboard on your data
 
 The workspace bar shows your organisation name, the number of controls you changed and when you last saved. The score and charts reflect your assessment, not the published one.
 
-![UAE IA My assessment dashboard](docs/screenshots/uaeia-assess-dashboard.webp)
-
 ### Assessment history (score snapshots)
 
 Click **📸 Save snapshot** after each review. The **Assessment history** chart then plots your compliance score and fully-implemented rate over time, so you can show progress quarter by quarter.
-
-![UAE IA assessment history](docs/screenshots/uaeia-assess-history.webp)
 
 ### Control editor
 
@@ -251,19 +247,13 @@ Expand any control to edit:
 
 You can also change a status straight from the list without opening the control. Changes save automatically.
 
-![UAE IA control editor](docs/screenshots/uaeia-assess-editor.webp)
-
 ### Reports from your data
 
 In My assessment mode, every report (PDF, Excel and CSV) is generated from your browser data. Excel and CSV files are built on the fly in your browser and never stored on the server.
 
-![UAE IA My assessment reports](docs/screenshots/uaeia-assess-reports.webp)
-
 ### Backup and restore
 
 Download your whole assessment as `.json` (compatible with the original UAE IAR dashboard), or restore a previous backup.
-
-![UAE IA backup and restore](docs/screenshots/uaeia-assess-backup.webp)
 
 ---
 
@@ -285,7 +275,7 @@ The ISO tab covers the whole ISMS:
 
 The dashboard has the same KPIs and programme-health panel as UAE IA. Use the scope switch to see **All**, **ISMS clauses** or **Annex A**.
 
-![ISO 27001 dashboard](docs/screenshots/iso-dashboard.webp)
+![Animated walkthrough: ISO 27001 dashboard, Annex A scope and 2013 → 2022 transition](docs/animations/iso.webp)
 
 It adds ISO-specific charts:
 
@@ -293,19 +283,13 @@ It adds ISO-specific charts:
 - **family maturity** radar
 - **ISO/IEC 27002:2022 attributes:** control type (preventive, detective, corrective), information security properties (confidentiality, integrity, availability), cybersecurity concepts (identify, protect, detect, respond, recover), operational capabilities and security domains
 
-![ISO 27001 attributes](docs/screenshots/iso-attributes.webp)
-
 Further down are the clauses vs Annex A split, the SoA gauge and the clause and theme **heatmap**.
-
-![ISO 27001 heatmap](docs/screenshots/iso-dashboard-more.webp)
 
 Three more cards follow:
 
 - **New in 2022:** progress on the 11 controls added in 2022 (A.5.7, A.5.23, A.5.30, A.7.4, A.8.9, A.8.10, A.8.11, A.8.12, A.8.16, A.8.23, A.8.28)
 - **Risk register mini-map:** a likelihood × impact heatmap with counts by level
 - **ISMS tools:** progress across the toolkit
-
-![ISO 27001 new in 2022, risks and tools](docs/screenshots/iso-history-tools-card.webp)
 
 ### Controls explorer with 27002 attributes
 
@@ -320,8 +304,6 @@ The explorer has the usual filters, plus filters for:
 
 Each control lists its **related controls** and the **ISO 27001:2013** controls it replaces, as clickable links.
 
-![ISO 27001 controls explorer](docs/screenshots/iso-controls-scope.webp)
-
 ### 2013 → 2022 transition
 
 This sub-tab is for organisations moving from ISO 27001:2013 to 2022. Each 2022 control is shown with its 2013 predecessors and the type of change:
@@ -335,29 +317,19 @@ This sub-tab is for organisations moving from ISO 27001:2013 to 2022. Each 2022 
 
 In total, 114 controls from 2013 map onto the 93 controls of 2022. Search by a 2013 ID (for example `A.12.6.1`) to find where it went, filter by change type, and export the map to CSV.
 
-![ISO 27001 transition](docs/screenshots/iso-transition.webp)
-
 ---
 
 ## ISO 27001 in My assessment mode
 
 Everything in the ISO tab is editable in My assessment mode: control statuses and SoA decisions, the risk register, and every ISMS tool. All of it is saved in your browser and included in your `.json` backup.
 
-### Dashboard on your data
-
-![ISO 27001 My assessment dashboard](docs/screenshots/iso-assess-dashboard.webp)
-
 ### Assessment history and tools progress
 
 Save score snapshots after each review. The history chart then tracks your score over time, alongside progress for each ISMS tool.
 
-![ISO 27001 assessment history](docs/screenshots/iso-assess-history.webp)
-
 ### Control editor
 
 The control editor works the same way as in UAE IA: status, SoA applicability and justification, owner, due date, evidence, notes and action items. It works for both clauses and Annex A controls.
-
-![ISO 27001 control editor](docs/screenshots/iso-assess-editor.webp)
 
 ### Risk register
 
@@ -371,19 +343,11 @@ Build your own risk register. Each risk records:
 
 The **heatmap** shows open risks by likelihood × impact. Filter by level, status or treatment, import risks from CSV, and export to CSV or PDF.
 
-![ISO 27001 risk register](docs/screenshots/iso-risk-register.webp)
-
-![Add risk](docs/screenshots/iso-assess-add-risk.webp)
+![Animated walkthrough: adding a risk and filtering by the heatmap](docs/animations/risks.webp)
 
 ### Reports from your data
 
 Generate every report from your own assessment, including the risk register report.
-
-![ISO 27001 My assessment reports](docs/screenshots/iso-assess-reports.webp)
-
-### Backup and restore
-
-![ISO 27001 backup](docs/screenshots/iso-assess-backup.webp)
 
 ---
 
@@ -391,7 +355,7 @@ Generate every report from your own assessment, including the risk register repo
 
 The **🧰 ISMS Tools** sub-tab groups the tools by the Plan-Do-Check-Act cycle of an ISMS. Each tool card shows its clause or control references and your progress.
 
-![ISMS Tools](docs/screenshots/iso-isms-tools.webp)
+![Animated walkthrough: gap assessment, SoA workbench and template library](docs/animations/tools.webp)
 
 | Phase | Tool | What it does |
 |---|---|---|
@@ -408,22 +372,6 @@ The **🧰 ISMS Tools** sub-tab groups the tools by the Plan-Do-Check-Act cycle 
 | **Library** | 📦 ISMS template library | 19 downloadable Word and Excel templates |
 
 Every register supports **add, edit and delete**, **search and filter**, **CSV import and export**, and a **PDF** report. Some registers come with suggested starting rows (for example, the internal audit checklist starts with 34 items) that you can keep, edit or delete.
-
-### Gap assessment
-
-![Gap assessment](docs/screenshots/iso-gap-assessment.webp)
-
-### Statement of Applicability workbench
-
-![SoA workbench](docs/screenshots/iso-soa-workbench.webp)
-
-### Asset inventory
-
-![Asset inventory](docs/screenshots/iso-asset-register.webp)
-
-### Internal audit
-
-![Internal audit](docs/screenshots/iso-internal-audit.webp)
 
 ### ISMS template library
 
@@ -444,8 +392,6 @@ Download ready-to-edit templates form the **ISO 27001:2022 Toolkit**:
 | Internal Audit | Internal Audit Plan (DOCX), Internal Audit Checklist (XLSX) |
 | ROI | Return on Investment (DOCX) |
 
-![ISMS template library](docs/screenshots/iso-template-library.webp)
-
 ---
 
 ## Reports and exports
@@ -463,9 +409,7 @@ The **📑 Reports & tools** sub-tab offers:
 
 **PDF** opens a print-ready page; use *Save as PDF* in the print dialog. **Excel** reports are styled and include a summary sheet. In My assessment mode, all reports come from your own data.
 
-![Executive summary report](docs/screenshots/report-executive.webp)
-
-![Statement of Applicability report](docs/screenshots/report-soa.webp)
+![Animated walkthrough: reports and the print-ready executive summary](docs/animations/reports.webp)
 
 ---
 
@@ -484,19 +428,11 @@ The **📑 Reports & tools** sub-tab offers:
 
 Frameworks that are not built yet have an animated *Coming soon* page with a short description. They also appear in the library with a **Soon** badge.
 
-![Coming soon](docs/screenshots/coming-soon.webp)
-
 ---
 
 ## Mobile and responsive design
 
 The whole portal adapts to smaller screens, including the landing page, dashboards, explorer, tools and reports.
-
-<p align="center">
-  <img src="docs/screenshots/mobile-landing.webp" alt="Mobile landing" width="300">
-  &nbsp;&nbsp;
-  <img src="docs/screenshots/mobile-dashboard.webp" alt="Mobile dashboard" width="300">
-</p>
 
 ---
 
