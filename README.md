@@ -83,6 +83,7 @@ NIST CSF, GDPR, SOC 2, UAE PDPL and ADHICS are listed as **coming soon**.
 | Area | Highlights |
 |---|---|
 | **Landing page** | Animated hero (particle network), rotating framework names, animated counters, searchable and filterable compliance library with tilt-on-hover cards |
+| **My frameworks** | Switch each framework on or off in the library; the counters, framework tabs and typed line follow only the frameworks you keep on. Your choice is saved in your browser |
 | **Framework tabs** | One tab per framework. Sub-tabs: Dashboard, Controls, Reports & tools, Overview; plus ISMS Tools, Risks and 2013 → 2022 for ISO 27001, PCI DSS Tools and Risks for PCI DSS, and the V1.0 Original for UAE IA |
 | **Live dashboards** | Compliance gauge, KPI tiles, programme health, status, family, priority, maturity radar, applicability, SoA, heatmap, priority gaps and recent changes. Updates arrive in real time over Server-Sent Events |
 | **Controls explorer** | Family → category → control tree with full-text search and filters for family, status, priority, compliance category, applicability, SoA, ISO 27002 attributes and PCI DSS attributes (v4.0 status, goal, applies to, SAQ A); CSV export |
@@ -110,7 +111,26 @@ Below the hero, the **Compliance library** lists every framework as a card. Each
 - its status and region
 - its control count
 
-Filter the cards by type (Regulation, Standard, Framework), by status (Live, Coming soon), or by a free-text search.
+Filter the cards by type (Regulation, Standard, Framework), by status (Live, Coming soon), by your selection (My frameworks, Switched off), or by a free-text search.
+
+### Choose your frameworks
+
+Not every organisation needs every framework. Each card in the library has an **On / Off** switch, so you can keep only the regulations and standards that apply to you.
+
+![Animated walkthrough: switching frameworks off and on, and the counters following the selection](docs/animations/frameworks.webp)
+
+When you switch a framework off:
+
+- the card is dimmed but still opens with **Open →**
+- the four counters recalculate straight away and count only the frameworks you keep on:
+  - **Regulations & standards**: the frameworks switched on
+  - **Live dashboards**: the live frameworks switched on
+  - **Controls tracked**: the controls of those frameworks
+  - **Average compliance**: the average score of the live frameworks switched on
+- the framework disappears from the tab bar at the top, and from the typed line in the hero
+- a note under the counters, such as *"Showing your 5 of 8 frameworks · 3 switched off"*, has a **Switch all on** link to undo everything
+
+Use the **My frameworks** and **Switched off** filters to see each group. Your selection is saved in your browser only, stays after a reload, and does not change what anyone else sees.
 
 ---
 
@@ -483,6 +503,7 @@ The whole portal adapts to smaller screens, including the landing page, dashboar
 - **My assessment never leaves your browser.** There is no account to create, and nothing you enter is uploaded. Reports built from your data are generated in your browser.
 - **Published notes stay private by default.** Entity and auditor notes, evidence links, owners and ISMS tool records in the published data are not shown publicly unless the portal chooses to publish them.
 - **Imported pages are sandboxed.** The original V1.0 page runs in a sandbox with a strict Content-Security-Policy. It cannot read the portal's cookies or call its API, and only trusted script hosts are allowed.
+- **Your framework selection is local too.** Frameworks you switch off in the library are remembered in your browser only.
 - **No third-party tracking scripts.**
 
 ---
