@@ -8,7 +8,7 @@
 
 🌐 **Live portal:** [compliance.sajinshivdas.online](https://compliance.sajinshivdas.online)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![GitHub repo](https://img.shields.io/badge/GitHub-Open--Compliance--Hub--OCH-181717?logo=github)](https://github.com/ShivdaSaj/Open-Compliance-Hub-OCH)
 
 ![Animated walkthrough: landing page, library filters and opening a framework](docs/animations/landing.webp)
 
@@ -548,7 +548,7 @@ Imports and restores also recognise common synonyms (*Yes / Partial / No / N/A /
 
 This project is released under the [MIT License](LICENSE) © 2026 Sajin Shivdas.
 
-Third-party content keeps its own licence:Chart.js is MIT-licensed. ISO/IEC standards themselves remain the copyright of ISO and IEC.
+Third-party content keeps its own licence: Chart.js is MIT-licensed. ISO/IEC standards themselves remain the copyright of ISO and IEC.
 
 ---
 
