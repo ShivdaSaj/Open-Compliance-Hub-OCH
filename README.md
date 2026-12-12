@@ -89,7 +89,7 @@ NIST CSF, GDPR, SOC 2, UAE PDPL and ADHICS are listed as **coming soon**.
 | **Controls explorer** | Family → category → control tree with full-text search and filters for family, status, priority, compliance category, applicability, SoA, ISO 27002 attributes and PCI DSS attributes (v4.0 status, goal, applies to, SAQ A); CSV export |
 | **My assessment** | Your own assessment, saved in your browser only. Edit status, SoA, evidence, owners, notes and action items; save score snapshots; back up and restore as `.json` |
 | **Risk register** | Likelihood × impact register with a 5 × 5 heatmap, treatment, owner, due date and linked controls (ISO 27001) |
-| **ISMS Tools** | Gap assessment, SoA workbench, asset inventory, policies and procedures, evidence register, internal audit, corrective actions, management review, KPIs, and a 325-template ISMS library in 28 categories, each template mapped to clauses and Annex A |
+| **ISMS Tools** | Gap assessment, SoA workbench, asset inventory, policies and procedures, evidence register, internal audit, corrective actions, management review, KPIs, and a 458-template ISMS library in four document tiers, each template mapped to clauses and Annex A |
 | **PCI DSS Tools** | SAQ eligibility wizard, readiness checklist, requirement responses (In Place / CCW / N/A / Not Tested / Not in Place), CDE scope, account data discovery, targeted risk analyses, testing schedule, scripts, keys, third parties, policies, evidence requests, compensating controls, remediation, AOC milestones and official resources |
 | **Reports** | Executive summary, Statement of Applicability, complete control report, gap and remediation report, and the risk register; as PDF (print), styled Excel or CSV |
 | **Responsive** | Works on desktop, tablet and phone |
@@ -393,31 +393,53 @@ The **🧰 ISMS Tools** sub-tab groups the tools by the Plan-Do-Check-Act cycle 
 | **Check** | 🏛️ Management review | Review meetings: inputs covered (9.3.2), decisions and actions (9.3.3) |
 | **Check** | 📈 Performance measurement | KPIs with measurement type, threshold, current value and follow-up |
 | **Act** | 🛠️ Corrective actions | Nonconformities and improvements with root cause, action, owner, due date and status |
-| **Library** | 📦 ISMS template library | 325 controlled ISMS templates in 28 categories, each mapped to ISO 27001 clauses and Annex A controls |
+| **Library** | 📦 ISMS template library | 458 controlled ISMS templates in four document tiers and 36 categories, each mapped to ISO 27001 clauses and Annex A controls |
 
 Every register supports **add, edit and delete**, **search and filter**, **CSV import and export**, and a **PDF** report. Some registers come with suggested starting rows (for example, the internal audit checklist starts with 34 items) that you can keep, edit or delete.
 
 ### ISMS template library
 
-The library is a **controlled ISMS toolkit**: separate policies, procedures, registers, forms, assessments and audit packs, rather than one large policy document. It has **325 templates in 28 categories**, laid out as the folders of the toolkit (`00_Document_Control` to `27_Audit_Certification_Pack`).
+The library is a **controlled ISMS toolkit**: separate policies, standards, procedures, registers, forms and audit packs, rather than one large policy document. It has **458 templates**, sorted two ways.
+
+**By document tier:**
+
+| Tier | Documents | Purpose | Audience |
+|---|---|---|---|
+| **1** | Policies | Defines what must be done and why | All employees, management, external stakeholders |
+| **2** | Manuals & Standards | Defines minimum requirements and system structure | IT teams, security managers, auditors |
+| **3** | Procedures & Guidelines | Defines how to perform specific tasks | Operational staff, system administrators |
+| **4** | Records & Forms | Provides evidence of compliance and execution | Auditors, compliance officers, management |
+
+**By ISMS topic:** 36 categories, laid out as the folders of the toolkit (`00_Document_Control` to `27_Audit_Certification_Pack`), with the physical-security series in eight sub-categories (20.1 Physical Access Control to 20.8 Physical Security Prevention).
 
 Every template carries:
 
-- a **template ID**, such as `ISMS-RSK-003` (category code + number)
-- its **type**: policy, procedure, register, form, checklist, matrix, plan, report…
+- a **template ID**, such as `ISMS-RSK-003` or `ISMS-PHY-ACC-001`
+- its **tier** and **type**: policy, standard, procedure, plan, register, form, record, checklist, report…
 - the **ISO/IEC 27001:2022 clause** and **Annex A controls** it supports
 
 The mapping builds one audit trail: requirement → asset → risk → treatment → SoA control → policy / procedure → owner → evidence → KPI / KRI → internal audit → corrective action → management review.
 
 In the portal you can:
 
+- click a **tier card** to list only that tier, or switch the list between **By topic** and **By tier**
 - **search** by template ID, title, type, clause or Annex A control (search `A.5.9` to see every template that supports that control)
 - **filter** by category, by type, and by *Available* or *Pending upload*
-- open and close each category, or use **Expand all** / **Collapse all**
+- open and close each section, or use **Expand all** / **Collapse all**
 - **download** a template once its file is published; until then it shows as *Pending upload*
 
 | # | Categories |
 |---|---|
+| 00–05 | ISMS Administration & Document Control · Context, Interested Parties & Scope · Leadership & Governance · Information Security Risk Management · Statement of Applicability · Security Objectives, Planning & Performance |
+| 06–11 | Asset & Information Classification · Identity & Access Management · Human Resources Security · Supplier & ICT Supply Chain Security · Cloud Security · Vulnerability, Patch & Configuration Management |
+| 12–17 | Security Incident Management & Forensics · Logging, Monitoring & Threat Intelligence · Network & Endpoint Security · Cryptography & Key Management · Data Protection & Information Handling · Secure Development & Application Security |
+| 18–20 | Change Management · Backup, Business Continuity & Disaster Recovery · Physical & Environmental Security |
+| 20.1–20.8 | Physical Access Control · Physical Credential Management · Physical Key & Code Rotation · Physical Security Monitoring · Physical Audit Evidence · Physical Audit Findings · Physical Security Corrective Action · Physical Security Prevention |
+| 21–27 | Legal, Regulatory & Compliance · Internal Audit · Management Review · Nonconformity, CAPA & Improvement · ISMS Metrics & Reporting · Security Exception Management · Certification & Audit Readiness |
+
+> **Work in progress:** 404 of the 458 templates are published. The status of every template, and the list of the 54 still to be created, is in **[docs/isms-template-library.md](docs/isms-template-library.md)**.
+
+---|---|
 | 00–05 | ISMS Administration & Document Control · Context, Interested Parties & Scope · Leadership & Governance · Information Security Risk Management · Statement of Applicability · Security Objectives, Planning & Performance |
 | 06–11 | Asset & Information Classification · Identity & Access Management · Human Resources Security · Supplier & ICT Supply Chain Security · Cloud Security · Vulnerability, Patch & Configuration Management |
 | 12–17 | Security Incident Management & Forensics · Logging, Monitoring & Threat Intelligence · Network & Endpoint Security · Cryptography & Key Management · Data Protection & Information Handling · Secure Development & Application Security |
