@@ -1,8 +1,8 @@
-# ISMS template library: status and templates to create
+# ISMS template library: catalogue
 
 The full list of templates in the **📦 ISMS template library** of Open Compliance Hub, with their document tier, type and ISO/IEC 27001:2022 clause and Annex A mapping. A template shows as **Pending upload** in the portal until its file is published.
 
-**458 templates in 36 categories: 404 published (☑), 54 still to create (☐).**
+**482 templates in 37 categories — all published.**
 
 **File naming:** start each file name with its template ID, for example `ISMS-RSK-003_Information_Security_Risk_Register.docx`, so the file is matched to the right entry.
 
@@ -12,96 +12,36 @@ Back to the [README](../README.md#isms-template-library).
 
 | Tier | Documents | Purpose | Audience | Templates |
 |---|---|---|---|---|
-| 1 | Policies | Defines what must be done and why | All employees, management, external stakeholders | 21 |
-| 2 | Manuals & Standards | Defines minimum requirements and system structure | IT teams, security managers, auditors | 30 |
-| 3 | Procedures & Guidelines | Defines how to perform specific tasks | Operational staff, system administrators | 46 |
-| 4 | Records & Forms | Provides evidence of compliance and execution | Auditors, compliance officers, management | 361 |
-
-## Still to create
-
-54 templates have no published file yet.
-
-| ID | Template | Tier | Type | Category |
-|---|---|---|---|---|
-| `ISMS-ADM-002` | Document Control Template | T4 | Template | 00 · ISMS Administration & Document Control |
-| `ISMS-ADM-003` | Document Change / Revision History | T4 | Register | 00 · ISMS Administration & Document Control |
-| `ISMS-ADM-004` | Document Review Tracker | T4 | Register | 00 · ISMS Administration & Document Control |
-| `ISMS-ADM-005` | Controlled Document Approval Form | T4 | Form | 00 · ISMS Administration & Document Control |
-| `ISMS-ADM-006` | External Document Register | T4 | Register | 00 · ISMS Administration & Document Control |
-| `ISMS-ADM-007` | Records Retention Schedule | T4 | Register | 00 · ISMS Administration & Document Control |
-| `ISMS-ADM-008` | ISMS Evidence Register | T4 | Register | 00 · ISMS Administration & Document Control |
-| `ISMS-ADM-009` | ISO 27001 Clause Compliance Matrix | T4 | Matrix | 00 · ISMS Administration & Document Control |
-| `ISMS-ADM-010` | Annex A Control Compliance Matrix | T4 | Matrix | 00 · ISMS Administration & Document Control |
-| `ISMS-ADM-011` | ISMS Annual Calendar | T3 | Plan | 00 · ISMS Administration & Document Control |
-| `ISMS-ADM-012` | ISMS Roles / RACI Matrix | T4 | Matrix | 00 · ISMS Administration & Document Control |
-| `ISMS-ADM-013` | ISMS Toolkit Index | T4 | Register | 00 · ISMS Administration & Document Control |
-| `ISMS-RSK-003` | Information Security Risk Register | T4 | Register | 03 · Information Security Risk Management |
-| `ISMS-RSK-005` | Risk Likelihood Matrix | T4 | Matrix | 03 · Information Security Risk Management |
-| `ISMS-RSK-006` | Risk Impact Matrix | T4 | Matrix | 03 · Information Security Risk Management |
-| `ISMS-RSK-007` | 5×5 Risk Matrix | T4 | Matrix | 03 · Information Security Risk Management |
-| `ISMS-RSK-010` | Risk Acceptance Form | T4 | Form | 03 · Information Security Risk Management |
-| `ISMS-RSK-013` | Emerging Risk Register | T4 | Register | 03 · Information Security Risk Management |
-| `ISMS-RSK-015` | Information Security Risk Dashboard | T4 | Dashboard | 03 · Information Security Risk Management |
-| `ISMS-SOA-005` | Additional / Custom Controls Register | T4 | Register | 04 · Statement of Applicability |
-| `ISMS-OBJ-002` | Security Objective Action Plan | T3 | Plan | 05 · Security Objectives, Planning & Performance |
-| `ISMS-OBJ-003` | KPI Register | T4 | Register | 05 · Security Objectives, Planning & Performance |
-| `ISMS-OBJ-004` | KRI Register | T4 | Register | 05 · Security Objectives, Planning & Performance |
-| `ISMS-OBJ-005` | ISMS Performance Dashboard | T4 | Dashboard | 05 · Security Objectives, Planning & Performance |
-| `ISMS-OBJ-006` | Security Improvement Plan | T3 | Plan | 05 · Security Objectives, Planning & Performance |
-| `ISMS-OBJ-007` | Annual ISMS Roadmap | T3 | Plan | 05 · Security Objectives, Planning & Performance |
-| `ISMS-OBJ-008` | ISMS Change Planning Assessment | T4 | Assessment | 05 · Security Objectives, Planning & Performance |
-| `ISMS-MON-001` | Logging & Monitoring Policy | T1 | Policy | 13 · Logging, Monitoring & Threat Intelligence |
-| `ISMS-MON-002` | Security Logging Standard | T2 | Standard | 13 · Logging, Monitoring & Threat Intelligence |
-| `ISMS-MON-003` | Log Source Register | T4 | Register | 13 · Logging, Monitoring & Threat Intelligence |
-| `ISMS-MON-004` | Log Retention Matrix | T4 | Matrix | 13 · Logging, Monitoring & Threat Intelligence |
-| `ISMS-MON-005` | SIEM Use Case Register | T4 | Register | 13 · Logging, Monitoring & Threat Intelligence |
-| `ISMS-MON-006` | Security Alert Review Procedure | T3 | Procedure | 13 · Logging, Monitoring & Threat Intelligence |
-| `ISMS-MON-007` | Monitoring Review Register | T4 | Register | 13 · Logging, Monitoring & Threat Intelligence |
-| `ISMS-MON-008` | Threat Intelligence Procedure | T3 | Procedure | 13 · Logging, Monitoring & Threat Intelligence |
-| `ISMS-MON-009` | Threat Intelligence Register | T4 | Register | 13 · Logging, Monitoring & Threat Intelligence |
-| `ISMS-MON-010` | Threat Advisory Assessment | T4 | Assessment | 13 · Logging, Monitoring & Threat Intelligence |
-| `ISMS-MON-011` | IOC Tracking Register | T4 | Register | 13 · Logging, Monitoring & Threat Intelligence |
-| `ISMS-MON-012` | Detection Coverage Matrix | T4 | Matrix | 13 · Logging, Monitoring & Threat Intelligence |
-| `ISMS-MR-001` | Management Review Procedure | T3 | Procedure | 23 · Management Review |
-| `ISMS-MR-002` | Management Review Agenda | T4 | Template | 23 · Management Review |
-| `ISMS-MR-004` | Management Review Presentation | T4 | Report | 23 · Management Review |
-| `ISMS-MR-005` | Management Review Minutes | T4 | Record | 23 · Management Review |
-| `ISMS-MR-006` | Management Review Decision Register | T4 | Register | 23 · Management Review |
-| `ISMS-MR-007` | Management Review Action Tracker | T4 | Tracker | 23 · Management Review |
-| `ISMS-CAP-002` | Corrective Action Request | T4 | Form | 24 · Nonconformity, CAPA & Improvement |
-| `ISMS-CAP-003` | Corrective Action Register | T4 | Register | 24 · Nonconformity, CAPA & Improvement |
-| `ISMS-CAP-004` | Root Cause Analysis | T4 | Assessment | 24 · Nonconformity, CAPA & Improvement |
-| `ISMS-CAP-005` | 5-Why Analysis | T4 | Assessment | 24 · Nonconformity, CAPA & Improvement |
-| `ISMS-CAP-006` | Corrective Action Plan | T3 | Plan | 24 · Nonconformity, CAPA & Improvement |
-| `ISMS-CAP-007` | Effectiveness Verification | T4 | Review | 24 · Nonconformity, CAPA & Improvement |
-| `ISMS-CAP-008` | Continual Improvement Register | T4 | Register | 24 · Nonconformity, CAPA & Improvement |
-| `ISMS-CAP-009` | Lessons Learned Register | T4 | Register | 24 · Nonconformity, CAPA & Improvement |
-| `ISMS-CAP-010` | Improvement Opportunity Form | T4 | Form | 24 · Nonconformity, CAPA & Improvement |
+| 1 | Policies | Defines what must be done and why | All employees, management, external stakeholders | 38 |
+| 2 | Manuals & Standards | Defines minimum requirements and system structure | IT teams, security managers, auditors | 32 |
+| 3 | Procedures & Guidelines | Defines how to perform specific tasks | Operational staff, system administrators | 52 |
+| 4 | Records & Forms | Provides evidence of compliance and execution | Auditors, compliance officers, management | 360 |
 
 ## Categories
 
 | # | Category | Folder | Templates | Published |
 |---|---|---|---|---|
-| 00 | [ISMS Administration & Document Control](#00--isms-administration--document-control) | `00_Document_Control` | 13 | 1 |
-| 01 | [Context, Interested Parties & Scope](#01--context-interested-parties--scope) | `01_Context_and_Scope` | 12 | 12 |
-| 02 | [Leadership & Governance](#02--leadership--governance) | `02_Leadership_and_Governance` | 11 | 11 |
-| 03 | [Information Security Risk Management](#03--information-security-risk-management) | `03_Risk_Management` | 15 | 8 |
-| 04 | [Statement of Applicability](#04--statement-of-applicability) | `04_Statement_of_Applicability` | 8 | 7 |
-| 05 | [Security Objectives, Planning & Performance](#05--security-objectives-planning--performance) | `05_Objectives_and_Planning` | 8 | 1 |
-| 06 | [Asset & Information Classification](#06--asset--information-classification) | `06_Asset_Management` | 13 | 13 |
+| 00 | [ISMS Administration & Document Control](#00--isms-administration--document-control) | `00_Document_Control` | 14 | 14 |
+| 01 | [Context, Interested Parties & Scope](#01--context-interested-parties--scope) | `01_Context_and_Scope` | 13 | 13 |
+| 02 | [Leadership & Governance](#02--leadership--governance) | `02_Leadership_and_Governance` | 13 | 13 |
+| 02.1 | [Major ISMS Policies & Procedures](#021--major-isms-policies--procedures) | `02_Leadership_and_Governance/Major_Policies_and_Procedures` | 17 | 17 |
+| 03 | [Information Security Risk Management](#03--information-security-risk-management) | `03_Risk_Management` | 15 | 15 |
+| 04 | [Statement of Applicability](#04--statement-of-applicability) | `04_Statement_of_Applicability` | 8 | 8 |
+| 05 | [Security Objectives, Planning & Performance](#05--security-objectives-planning--performance) | `05_Objectives_and_Planning` | 8 | 8 |
+| 06 | [Asset & Information Classification](#06--asset--information-classification) | `06_Asset_Management` | 14 | 14 |
 | 07 | [Identity & Access Management](#07--identity--access-management) | `07_Identity_Access_Management` | 17 | 17 |
 | 08 | [Human Resources Security](#08--human-resources-security) | `08_HR_Security` | 14 | 14 |
 | 09 | [Supplier & ICT Supply Chain Security](#09--supplier--ict-supply-chain-security) | `09_Third_Party_Security` | 15 | 15 |
 | 10 | [Cloud Security](#10--cloud-security) | `10_Cloud_Security` | 10 | 10 |
 | 11 | [Vulnerability, Patch & Configuration Management](#11--vulnerability-patch--configuration-management) | `11_Vulnerability_Patch_Configuration` | 16 | 16 |
 | 12 | [Security Incident Management & Forensics](#12--security-incident-management--forensics) | `12_Incident_Management` | 17 | 17 |
-| 13 | [Logging, Monitoring & Threat Intelligence](#13--logging-monitoring--threat-intelligence) | `13_Logging_Monitoring_Threat_Intelligence` | 12 | 0 |
+| 13 | [Logging, Monitoring & Threat Intelligence](#13--logging-monitoring--threat-intelligence) | `13_Logging_Monitoring_Threat_Intelligence` | 12 | 12 |
 | 14 | [Network & Endpoint Security](#14--network--endpoint-security) | `14_Network_Endpoint_Security` | 12 | 12 |
 | 15 | [Cryptography & Key Management](#15--cryptography--key-management) | `15_Cryptography` | 9 | 9 |
 | 16 | [Data Protection & Information Handling](#16--data-protection--information-handling) | `16_Data_Protection` | 14 | 14 |
 | 17 | [Secure Development & Application Security](#17--secure-development--application-security) | `17_Secure_Development` | 16 | 16 |
 | 18 | [Change Management](#18--change-management) | `18_Change_Management` | 8 | 8 |
-| 19 | [Backup, Business Continuity & Disaster Recovery](#19--backup-business-continuity--disaster-recovery) | `19_BCP_DR_Backup` | 15 | 15 |
+| 19 | [Backup, Business Continuity & Disaster Recovery](#19--backup-business-continuity--disaster-recovery) | `19_BCP_DR_Backup` | 16 | 16 |
 | 20 | [Physical & Environmental Security](#20--physical--environmental-security) | `20_Physical_Security` | 14 | 14 |
 | 20.1 | [Physical Access Control](#201--physical-access-control) | `20_Physical_Security/01_Physical_Access_Control` | 14 | 14 |
 | 20.2 | [Physical Credential Management](#202--physical-credential-management) | `20_Physical_Security/02_Physical_Credential_Management` | 14 | 14 |
@@ -113,8 +53,8 @@ Back to the [README](../README.md#isms-template-library).
 | 20.8 | [Physical Security Prevention](#208--physical-security-prevention) | `20_Physical_Security/08_Physical_Security_Prevention` | 14 | 14 |
 | 21 | [Legal, Regulatory & Compliance](#21--legal-regulatory--compliance) | `21_Legal_Regulatory_Compliance` | 12 | 12 |
 | 22 | [Internal Audit](#22--internal-audit) | `22_Internal_Audit` | 16 | 16 |
-| 23 | [Management Review](#23--management-review) | `23_Management_Review` | 7 | 1 |
-| 24 | [Nonconformity, CAPA & Improvement](#24--nonconformity-capa--improvement) | `24_Nonconformity_CAPA` | 10 | 1 |
+| 23 | [Management Review](#23--management-review) | `23_Management_Review` | 7 | 7 |
+| 24 | [Nonconformity, CAPA & Improvement](#24--nonconformity-capa--improvement) | `24_Nonconformity_CAPA` | 11 | 11 |
 | 25 | [ISMS Metrics & Reporting](#25--isms-metrics--reporting) | `25_Metrics_Reporting` | 12 | 12 |
 | 26 | [Security Exception Management](#26--security-exception-management) | `26_Security_Exceptions` | 10 | 10 |
 | 27 | [Certification & Audit Readiness](#27--certification--audit-readiness) | `27_Audit_Certification_Pack` | 12 | 12 |
@@ -126,18 +66,19 @@ Back to the [README](../README.md#isms-template-library).
 | Status | ID | Template | Tier | Type | Clause | Annex A |
 |:---:|---|---|---|---|---|---|
 | ☑ | `ISMS-ADM-001` | ISMS Master Document Register | T4 | Register | C7.5 | A.5.33, A.5.37 |
-| ☐ | `ISMS-ADM-002` | Document Control Template | T4 | Template | C7.5 | A.5.33, A.5.37 |
-| ☐ | `ISMS-ADM-003` | Document Change / Revision History | T4 | Register | C7.5, C6.3 | A.5.37 |
-| ☐ | `ISMS-ADM-004` | Document Review Tracker | T4 | Register | C7.5 | A.5.36, A.5.37 |
-| ☐ | `ISMS-ADM-005` | Controlled Document Approval Form | T4 | Form | C7.5 | A.5.1, A.5.37 |
-| ☐ | `ISMS-ADM-006` | External Document Register | T4 | Register | C7.5 | A.5.31, A.5.33 |
-| ☐ | `ISMS-ADM-007` | Records Retention Schedule | T4 | Register | C7.5 | A.5.31, A.5.33, A.5.34 |
-| ☐ | `ISMS-ADM-008` | ISMS Evidence Register | T4 | Register | C7.5, C9.1 | A.5.35, A.5.36 |
-| ☐ | `ISMS-ADM-009` | ISO 27001 Clause Compliance Matrix | T4 | Matrix | C4-C10 | Indirect |
-| ☐ | `ISMS-ADM-010` | Annex A Control Compliance Matrix | T4 | Matrix | C6.1.3, C8.1, C9.1 | All Annex A |
-| ☐ | `ISMS-ADM-011` | ISMS Annual Calendar | T3 | Plan | C6.2, C8.1, C9.1-C9.3 | A.5.36 |
-| ☐ | `ISMS-ADM-012` | ISMS Roles / RACI Matrix | T4 | Matrix | C5.3 | A.5.2, A.5.3 |
-| ☐ | `ISMS-ADM-013` | ISMS Toolkit Index | T4 | Register | C7.5 | A.5.37 |
+| ☑ | `ISMS-ADM-002` | Document Control Template | T4 | Template | C7.5 | A.5.33, A.5.37 |
+| ☑ | `ISMS-ADM-003` | Document Change / Revision History | T4 | Register | C7.5, C6.3 | A.5.37 |
+| ☑ | `ISMS-ADM-004` | Document Review Tracker | T4 | Register | C7.5 | A.5.36, A.5.37 |
+| ☑ | `ISMS-ADM-005` | Controlled Document Approval Form | T4 | Form | C7.5 | A.5.1, A.5.37 |
+| ☑ | `ISMS-ADM-006` | External Document Register | T4 | Register | C7.5 | A.5.31, A.5.33 |
+| ☑ | `ISMS-ADM-007` | Records Retention Schedule | T4 | Register | C7.5 | A.5.31, A.5.33, A.5.34 |
+| ☑ | `ISMS-ADM-008` | ISMS Evidence Register | T4 | Register | C7.5, C9.1 | A.5.35, A.5.36 |
+| ☑ | `ISMS-ADM-009` | ISO 27001 Clause Compliance Matrix | T4 | Matrix | C4-C10 | Indirect |
+| ☑ | `ISMS-ADM-010` | Annex A Control Compliance Matrix | T4 | Matrix | C6.1.3, C8.1, C9.1 | All Annex A |
+| ☑ | `ISMS-ADM-011` | ISMS Annual Calendar | T3 | Plan | C6.2, C8.1, C9.1-C9.3 | A.5.36 |
+| ☑ | `ISMS-ADM-012` | ISMS Roles / RACI Matrix | T4 | Matrix | C5.3 | A.5.2, A.5.3 |
+| ☑ | `ISMS-ADM-013` | ISMS Toolkit Index | T4 | Register | C7.5 | A.5.37 |
+| ☑ | `ISMS-DOC-001` | Document and Records Control Procedure | T3 | Procedure | C7.5 | A.5.33, A.5.37 |
 
 ## 01 · Context, Interested Parties & Scope
 
@@ -157,6 +98,7 @@ Back to the [README](../README.md#isms-template-library).
 | ☑ | `ISMS-CTX-010` | ISMS Process Interaction Map | T2 | Diagram | C4.4 | A.5.2, A.5.37 |
 | ☑ | `ISMS-CTX-011` | ISMS Process Register | T4 | Register | C4.4 | A.5.37 |
 | ☑ | `ISMS-CTX-012` | Interfaces & Dependencies Register | T4 | Register | C4.3-C4.4, C8.1 | A.5.19-A.5.23, A.5.29-A.5.30 |
+| ☑ | `ISMS-GOV-011` | ISMS Context, Scope and Interested Parties Procedure | T3 | Procedure | C4.1-C4.4 | A.5.5-A.5.8, A.5.31 |
 
 ## 02 · Leadership & Governance
 
@@ -173,6 +115,32 @@ Back to the [README](../README.md#isms-template-library).
 | ☑ | `ISMS-GOV-009` | ISMS Management Commitment Statement | T2 | Statement | C5.1 | A.5.1 |
 | ☑ | `ISMS-GOV-010` | Information Security Responsibilities Acknowledgement | T2 | Standard | C5.3, C7.3 | A.5.4, A.6.2 |
 | ☑ | — | Information Security Policy and Procedures | T1 | Policy | C5.2 | A.5.1 |
+| ☑ | `ISMS-COM-001` | ISMS Communication Procedure | T3 | Procedure | C7.4 | A.5.5-A.5.6, A.5.24-A.5.26 |
+| ☑ | `ISMS-PRJ-001` | Information Security in Project Management Standard | T2 | Standard | C8.1 | A.5.8, A.8.25-A.8.32 |
+
+## 02.1 · Major ISMS Policies & Procedures
+
+> Consolidated policy-and-procedure documents, one per ISMS domain: the requirements and how to carry them out in one controlled document. Each carries the ID of its domain's lead template.
+
+| Status | ID | Template | Tier | Type | Clause | Annex A |
+|:---:|---|---|---|---|---|---|
+| ☑ | `ISMS-AST-001` | Asset Classification and Handling Policy and Procedure | T1 | Policy & Procedure | C8.1 | A.5.9-A.5.14 |
+| ☑ | `ISMS-BCM-001` | Backup, Business Continuity and Disaster Recovery Policy and Procedure | T1 | Policy & Procedure | C8.1, C9.1 | A.5.29-A.5.30, A.8.13-A.8.14 |
+| ☑ | `ISMS-CMP-001` | Compliance, Internal Audit and Corrective Action Policy and Procedure | T1 | Policy & Procedure | C9.1-C9.3, C10.1-C10.2 | A.5.31-A.5.36 |
+| ☑ | `ISMS-CRY-001` | Cryptography and Key Management Policy and Procedure | T1 | Policy & Procedure | C8.1 | A.8.24 |
+| ☑ | `ISMS-DAT-001` | Data Protection, Retention and Secure Disposal Policy and Procedure | T1 | Policy & Procedure | C4.2, C8.1 | A.5.31-A.5.34, A.8.10-A.8.12 |
+| ☑ | `ISMS-EXC-001` | Security Exception and Risk Acceptance Procedure | T3 | Procedure | C6.1.3, C8.1, C9.1 | A.5.36 |
+| ☑ | `ISMS-HR-001` | People Security, Awareness and Remote Working Policy and Procedure | T1 | Policy & Procedure | C7.2-C7.3, C8.1 | A.6.1-A.6.8 |
+| ☑ | `ISMS-IAM-001` | Access Control and Identity Management Policy and Procedure | T1 | Policy & Procedure | C8.1 | A.5.15-A.5.18, A.8.2, A.8.5 |
+| ☑ | `ISMS-INC-001` | Cybersecurity Incident Management Policy and Procedure | T1 | Policy & Procedure | C8.1, C10.1-C10.2 | A.5.24-A.5.28, A.6.8 |
+| ☑ | `ISMS-LOG-001` | Logging, Monitoring and Threat Intelligence Policy and Procedure | T1 | Policy & Procedure | C8.1, C9.1 | A.5.7, A.8.15-A.8.17 |
+| ☑ | `ISMS-NET-001` | Network, Endpoint and Malware Security Policy and Procedure | T1 | Policy & Procedure | C8.1 | A.8.1, A.8.7, A.8.20-A.8.23 |
+| ☑ | `ISMS-PHY-001` | Physical and Environmental Security Policy and Procedure | T1 | Policy & Procedure | C8.1, C9.1 | A.7.1-A.7.14 |
+| ☑ | `ISMS-POL-001` | Information Security Policy | T1 | Policy | C5.1-C5.3 | A.5.1-A.5.4 |
+| ☑ | `ISMS-RSK-001` | Information Security Risk Management Policy and Procedure | T1 | Policy & Procedure | C6.1, C8.2-C8.3 | All risk-driven |
+| ☑ | `ISMS-SDL-001` | Secure Development and Change Management Policy and Procedure | T1 | Policy & Procedure | C6.3, C8.1 | A.8.25-A.8.33 |
+| ☑ | `ISMS-TPR-001` | Supplier and Cloud Security Policy and Procedure | T1 | Policy & Procedure | C8.1 | A.5.19-A.5.23 |
+| ☑ | `ISMS-VUL-001` | Vulnerability, Patch and Configuration Management Policy and Procedure | T1 | Policy & Procedure | C8.1, C9.1 | A.8.8-A.8.9, A.8.19 |
 
 ## 03 · Information Security Risk Management
 
@@ -182,19 +150,19 @@ Back to the [README](../README.md#isms-template-library).
 |:---:|---|---|---|---|---|---|
 | ☑ | `ISMS-RSK-001` | Information Security Risk Management Methodology | T2 | Methodology | C6.1.1-C6.1.3 | All risk-driven |
 | ☑ | `ISMS-RSK-002` | Risk Identification Worksheet | T4 | Worksheet | C6.1.2 | Relevant controls |
-| ☐ | `ISMS-RSK-003` | Information Security Risk Register | T4 | Register | C6.1.2, C8.2 | Relevant controls |
+| ☑ | `ISMS-RSK-003` | Information Security Risk Register | T4 | Register | C6.1.2, C8.2 | Relevant controls |
 | ☑ | `ISMS-RSK-004` | Risk Assessment Template | T4 | Assessment | C6.1.2, C8.2 | Relevant controls |
-| ☐ | `ISMS-RSK-005` | Risk Likelihood Matrix | T4 | Matrix | C6.1.2 | N/A |
-| ☐ | `ISMS-RSK-006` | Risk Impact Matrix | T4 | Matrix | C6.1.2 | N/A |
-| ☐ | `ISMS-RSK-007` | 5×5 Risk Matrix | T4 | Matrix | C6.1.2 | N/A |
+| ☑ | `ISMS-RSK-005` | Risk Likelihood Matrix | T4 | Matrix | C6.1.2 | N/A |
+| ☑ | `ISMS-RSK-006` | Risk Impact Matrix | T4 | Matrix | C6.1.2 | N/A |
+| ☑ | `ISMS-RSK-007` | 5×5 Risk Matrix | T4 | Matrix | C6.1.2 | N/A |
 | ☑ | `ISMS-RSK-008` | Risk Evaluation & Acceptance Criteria | T2 | Standard | C6.1.2 | N/A |
 | ☑ | `ISMS-RSK-009` | Risk Treatment Plan | T3 | Plan | C6.1.3, C8.3 | Relevant Annex A |
-| ☐ | `ISMS-RSK-010` | Risk Acceptance Form | T4 | Form | C6.1.3 | Relevant controls |
+| ☑ | `ISMS-RSK-010` | Risk Acceptance Form | T4 | Form | C6.1.3 | Relevant controls |
 | ☑ | `ISMS-RSK-011` | Residual Risk Acceptance Form | T4 | Form | C6.1.3 | Relevant controls |
 | ☑ | `ISMS-RSK-012` | Risk Exception / Waiver Form | T4 | Form | C6.1.3, C8.1 | A.5.36 |
-| ☐ | `ISMS-RSK-013` | Emerging Risk Register | T4 | Register | C4.1, C6.1 | A.5.7 |
+| ☑ | `ISMS-RSK-013` | Emerging Risk Register | T4 | Register | C4.1, C6.1 | A.5.7 |
 | ☑ | `ISMS-RSK-014` | Risk Review Tracker | T4 | Tracker | C8.2, C9.1 | Relevant controls |
-| ☐ | `ISMS-RSK-015` | Information Security Risk Dashboard | T4 | Dashboard | C9.1, C9.3 | Relevant controls |
+| ☑ | `ISMS-RSK-015` | Information Security Risk Dashboard | T4 | Dashboard | C9.1, C9.3 | Relevant controls |
 
 ## 04 · Statement of Applicability
 
@@ -206,7 +174,7 @@ Back to the [README](../README.md#isms-template-library).
 | ☑ | `ISMS-SOA-002` | Annex A Applicability Assessment | T4 | Assessment | C6.1.3 | All Annex A |
 | ☑ | `ISMS-SOA-003` | Control Implementation Status Tracker | T4 | Tracker | C6.1.3, C8.1, C9.1 | All applicable Annex A |
 | ☑ | `ISMS-SOA-004` | Control Exclusion Justification Form | T4 | Form | C6.1.3 | Applicable excluded control |
-| ☐ | `ISMS-SOA-005` | Additional / Custom Controls Register | T4 | Register | C6.1.3 | Beyond Annex A where necessary |
+| ☑ | `ISMS-SOA-005` | Additional / Custom Controls Register | T4 | Register | C6.1.3 | Beyond Annex A where necessary |
 | ☑ | `ISMS-SOA-006` | Risk-to-Control Mapping Matrix | T4 | Matrix | C6.1.2-C6.1.3 | All applicable controls |
 | ☑ | `ISMS-SOA-007` | Control-to-Evidence Mapping Matrix | T4 | Matrix | C7.5, C9.1 | All applicable controls |
 | ☑ | `ISMS-SOA-008` | SoA Review & Approval Record | T4 | Record | C6.1.3, C7.5 | All Annex A |
@@ -215,14 +183,14 @@ Back to the [README](../README.md#isms-template-library).
 
 | Status | ID | Template | Tier | Type | Clause | Annex A |
 |:---:|---|---|---|---|---|---|
-| ☑ | `ISMS-OBJ-001` | Information Security Objectives Register | T4 | Register | C6.2 | Applicable controls |
-| ☐ | `ISMS-OBJ-002` | Security Objective Action Plan | T3 | Plan | C6.2 | Applicable controls |
-| ☐ | `ISMS-OBJ-003` | KPI Register | T4 | Register | C9.1 | A.5.36 |
-| ☐ | `ISMS-OBJ-004` | KRI Register | T4 | Register | C9.1 | Applicable controls |
-| ☐ | `ISMS-OBJ-005` | ISMS Performance Dashboard | T4 | Dashboard | C9.1, C9.3 | A.5.36 |
-| ☐ | `ISMS-OBJ-006` | Security Improvement Plan | T3 | Plan | C10.1 | Applicable controls |
-| ☐ | `ISMS-OBJ-007` | Annual ISMS Roadmap | T3 | Plan | C6.2 | Applicable controls |
-| ☐ | `ISMS-OBJ-008` | ISMS Change Planning Assessment | T4 | Assessment | C6.3 | A.5.8, A.8.32 |
+| ☑ | `ISMS-OBJ-001` | Information Security Objectives and Measurement Procedure | T3 | Procedure | C6.2, C9.1 | A.5.36 |
+| ☑ | `ISMS-OBJ-002` | Security Objective Action Plan | T3 | Plan | C6.2 | Applicable controls |
+| ☑ | `ISMS-OBJ-003` | KPI Register | T4 | Register | C9.1 | A.5.36 |
+| ☑ | `ISMS-OBJ-004` | KRI Register | T4 | Register | C9.1 | Applicable controls |
+| ☑ | `ISMS-OBJ-005` | ISMS Performance Dashboard | T4 | Dashboard | C9.1, C9.3 | A.5.36 |
+| ☑ | `ISMS-OBJ-006` | Security Improvement Plan | T3 | Plan | C10.1 | Applicable controls |
+| ☑ | `ISMS-OBJ-007` | Annual ISMS Roadmap | T3 | Plan | C6.2 | Applicable controls |
+| ☑ | `ISMS-OBJ-008` | ISMS Change Planning Assessment | T4 | Assessment | C6.3 | A.5.8, A.8.32 |
 
 ## 06 · Asset & Information Classification
 
@@ -241,6 +209,7 @@ Back to the [README](../README.md#isms-template-library).
 | ☑ | `ISMS-AST-011` | Media Register | T4 | Register | C8.1 | A.7.10 |
 | ☑ | `ISMS-AST-012` | Media Disposal Certificate | T4 | Record | C8.1 | A.7.10, A.7.14 |
 | ☑ | `ISMS-AST-013` | Secure Disposal Register | T4 | Register | C8.1 | A.7.14, A.8.10 |
+| ☑ | `ISMS-AUP-001` | Acceptable Use Policy | T1 | Policy | C8.1 | A.5.10, A.6.7, A.8.1, A.8.7, A.8.12 |
 
 ## 07 · Identity & Access Management
 
@@ -365,18 +334,18 @@ Back to the [README](../README.md#isms-template-library).
 
 | Status | ID | Template | Tier | Type | Clause | Annex A |
 |:---:|---|---|---|---|---|---|
-| ☐ | `ISMS-MON-001` | Logging & Monitoring Policy | T1 | Policy | C8.1 | A.8.15-A.8.17 |
-| ☐ | `ISMS-MON-002` | Security Logging Standard | T2 | Standard | C8.1 | A.8.15 |
-| ☐ | `ISMS-MON-003` | Log Source Register | T4 | Register | C8.1 | A.8.15-A.8.16 |
-| ☐ | `ISMS-MON-004` | Log Retention Matrix | T4 | Matrix | C7.5 | A.5.33, A.8.15 |
-| ☐ | `ISMS-MON-005` | SIEM Use Case Register | T4 | Register | C8.1 | A.8.16 |
-| ☐ | `ISMS-MON-006` | Security Alert Review Procedure | T3 | Procedure | C8.1 | A.8.16 |
-| ☐ | `ISMS-MON-007` | Monitoring Review Register | T4 | Register | C9.1 | A.8.16 |
-| ☐ | `ISMS-MON-008` | Threat Intelligence Procedure | T3 | Procedure | C4.1, C8.1 | A.5.7 |
-| ☐ | `ISMS-MON-009` | Threat Intelligence Register | T4 | Register | C4.1 | A.5.7 |
-| ☐ | `ISMS-MON-010` | Threat Advisory Assessment | T4 | Assessment | C6.1 | A.5.7, A.8.8 |
-| ☐ | `ISMS-MON-011` | IOC Tracking Register | T4 | Register | C8.1 | A.5.7, A.8.16 |
-| ☐ | `ISMS-MON-012` | Detection Coverage Matrix | T4 | Matrix | C9.1 | A.8.15-A.8.16 |
+| ☑ | `ISMS-MON-001` | Logging & Monitoring Policy | T1 | Policy | C8.1 | A.8.15-A.8.17 |
+| ☑ | `ISMS-MON-002` | Security Logging Standard | T2 | Standard | C8.1 | A.8.15 |
+| ☑ | `ISMS-MON-003` | Log Source Register | T4 | Register | C8.1 | A.8.15-A.8.16 |
+| ☑ | `ISMS-MON-004` | Log Retention Matrix | T4 | Matrix | C7.5 | A.5.33, A.8.15 |
+| ☑ | `ISMS-MON-005` | SIEM Use Case Register | T4 | Register | C8.1 | A.8.16 |
+| ☑ | `ISMS-MON-006` | Security Alert Review Procedure | T3 | Procedure | C8.1 | A.8.16 |
+| ☑ | `ISMS-MON-007` | Monitoring Review Register | T4 | Register | C9.1 | A.8.16 |
+| ☑ | `ISMS-MON-008` | Threat Intelligence Procedure | T3 | Procedure | C4.1, C8.1 | A.5.7 |
+| ☑ | `ISMS-MON-009` | Threat Intelligence Register | T4 | Register | C4.1 | A.5.7 |
+| ☑ | `ISMS-MON-010` | Threat Advisory Assessment | T4 | Assessment | C6.1 | A.5.7, A.8.8 |
+| ☑ | `ISMS-MON-011` | IOC Tracking Register | T4 | Register | C8.1 | A.5.7, A.8.16 |
+| ☑ | `ISMS-MON-012` | Detection Coverage Matrix | T4 | Matrix | C9.1 | A.8.15-A.8.16 |
 
 ## 14 · Network & Endpoint Security
 
@@ -481,6 +450,7 @@ Back to the [README](../README.md#isms-template-library).
 | ☑ | `ISMS-BCM-013` | Disaster Recovery Test Record | T4 | Record | C9.1 | A.5.30 |
 | ☑ | `ISMS-BCM-014` | ICT Resilience Assessment | T4 | Assessment | C6.1, C9.1 | A.5.30, A.8.14 |
 | ☑ | `ISMS-BCM-015` | BCP Corrective Action Register | T4 | Register | C10.2 | A.5.29-A.5.30 |
+| ☑ | `ISMS-CAP-001` | Capacity and Resource Management Standard | T2 | Standard | C7.1, C8.1, C9.1 | A.8.6, A.8.14 |
 
 ## 20 · Physical & Environmental Security
 
@@ -688,7 +658,7 @@ Back to the [README](../README.md#isms-template-library).
 
 | Status | ID | Template | Tier | Type | Clause | Annex A |
 |:---:|---|---|---|---|---|---|
-| ☑ | `ISMS-AUD-001` | ISMS Internal Audit Procedure | T3 | Procedure | C9.2 | A.5.35 |
+| ☑ | `ISMS-AUD-001` | Internal Audit Procedure | T3 | Procedure | C9.2 | A.5.35 |
 | ☑ | `ISMS-AUD-002` | Annual Internal Audit Programme | T3 | Plan | C9.2 | A.5.35 |
 | ☑ | `ISMS-AUD-003` | Internal Audit Plan | T3 | Plan | C9.2 | A.5.35 |
 | ☑ | `ISMS-AUD-004` | ISO 27001 Audit Checklist | T4 | Checklist | C4-C10 | A.5.35 |
@@ -711,28 +681,29 @@ Back to the [README](../README.md#isms-template-library).
 
 | Status | ID | Template | Tier | Type | Clause | Annex A |
 |:---:|---|---|---|---|---|---|
-| ☐ | `ISMS-MR-001` | Management Review Procedure | T3 | Procedure | C9.3 | Indirect |
-| ☐ | `ISMS-MR-002` | Management Review Agenda | T4 | Template | C9.3 | Relevant controls |
+| ☑ | `ISMS-MR-001` | Management Review Procedure | T3 | Procedure | C9.3 | A.5.36 |
+| ☑ | `ISMS-MR-002` | Management Review Agenda | T4 | Template | C9.3 | Relevant controls |
 | ☑ | `ISMS-MR-003` | Management Review Input Pack | T4 | Review | C9.3 | Relevant controls |
-| ☐ | `ISMS-MR-004` | Management Review Presentation | T4 | Report | C9.3 | Relevant controls |
-| ☐ | `ISMS-MR-005` | Management Review Minutes | T4 | Record | C9.3 | Relevant controls |
-| ☐ | `ISMS-MR-006` | Management Review Decision Register | T4 | Register | C9.3 | Relevant controls |
-| ☐ | `ISMS-MR-007` | Management Review Action Tracker | T4 | Tracker | C9.3, C10.1-C10.2 | Relevant controls |
+| ☑ | `ISMS-MR-004` | Management Review Presentation | T4 | Report | C9.3 | Relevant controls |
+| ☑ | `ISMS-MR-005` | Management Review Minutes | T4 | Record | C9.3 | Relevant controls |
+| ☑ | `ISMS-MR-006` | Management Review Decision Register | T4 | Register | C9.3 | Relevant controls |
+| ☑ | `ISMS-MR-007` | Management Review Action Tracker | T4 | Tracker | C9.3, C10.1-C10.2 | Relevant controls |
 
 ## 24 · Nonconformity, CAPA & Improvement
 
 | Status | ID | Template | Tier | Type | Clause | Annex A |
 |:---:|---|---|---|---|---|---|
 | ☑ | `ISMS-CAP-001` | Nonconformity Report | T4 | Report | C10.2 | A.5.36 |
-| ☐ | `ISMS-CAP-002` | Corrective Action Request | T4 | Form | C10.2 | Applicable |
-| ☐ | `ISMS-CAP-003` | Corrective Action Register | T4 | Register | C10.2 | Applicable |
-| ☐ | `ISMS-CAP-004` | Root Cause Analysis | T4 | Assessment | C10.2 | Applicable |
-| ☐ | `ISMS-CAP-005` | 5-Why Analysis | T4 | Assessment | C10.2 | Applicable |
-| ☐ | `ISMS-CAP-006` | Corrective Action Plan | T3 | Plan | C10.2 | Applicable |
-| ☐ | `ISMS-CAP-007` | Effectiveness Verification | T4 | Review | C10.2 | Applicable |
-| ☐ | `ISMS-CAP-008` | Continual Improvement Register | T4 | Register | C10.1 | Applicable |
-| ☐ | `ISMS-CAP-009` | Lessons Learned Register | T4 | Register | C10.1 | A.5.27 where incident-related |
-| ☐ | `ISMS-CAP-010` | Improvement Opportunity Form | T4 | Form | C10.1 | Applicable |
+| ☑ | `ISMS-CAP-002` | Corrective Action Request | T4 | Form | C10.2 | Applicable |
+| ☑ | `ISMS-CAP-003` | Corrective Action Register | T4 | Register | C10.2 | Applicable |
+| ☑ | `ISMS-CAP-004` | Root Cause Analysis | T4 | Assessment | C10.2 | Applicable |
+| ☑ | `ISMS-CAP-005` | 5-Why Analysis | T4 | Assessment | C10.2 | Applicable |
+| ☑ | `ISMS-CAP-006` | Corrective Action Plan | T3 | Plan | C10.2 | Applicable |
+| ☑ | `ISMS-CAP-007` | Effectiveness Verification | T4 | Review | C10.2 | Applicable |
+| ☑ | `ISMS-CAP-008` | Continual Improvement Register | T4 | Register | C10.1 | Applicable |
+| ☑ | `ISMS-CAP-009` | Lessons Learned Register | T4 | Register | C10.1 | A.5.27 where incident-related |
+| ☑ | `ISMS-CAP-010` | Improvement Opportunity Form | T4 | Form | C10.1 | Applicable |
+| ☑ | `ISMS-IMP-001` | Continual Improvement Procedure | T3 | Procedure | C10.1-C10.2 | A.5.27, A.5.35-A.5.36 |
 
 ## 25 · ISMS Metrics & Reporting
 
