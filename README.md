@@ -89,7 +89,7 @@ NIST CSF, GDPR, SOC 2, UAE PDPL and ADHICS are listed as **coming soon**.
 | **Controls explorer** | Family → category → control tree with full-text search and filters for family, status, priority, compliance category, applicability, SoA, ISO 27002 attributes and PCI DSS attributes (v4.0 status, goal, applies to, SAQ A); CSV export |
 | **My assessment** | Your own assessment, saved in your browser only. Edit status, SoA, evidence, owners, notes and action items; save score snapshots; back up and restore as `.json` |
 | **Risk register** | Likelihood × impact register with a 5 × 5 heatmap, treatment, owner, due date and linked controls (ISO 27001) |
-| **ISMS Tools** | Gap assessment, SoA workbench, asset inventory, policies and procedures, evidence register, internal audit, corrective actions, management review, KPIs, and 19 downloadable ISMS templates |
+| **ISMS Tools** | Gap assessment, SoA workbench, asset inventory, policies and procedures, evidence register, internal audit, corrective actions, management review, KPIs, and a 325-template ISMS library in 28 categories, each template mapped to clauses and Annex A |
 | **PCI DSS Tools** | SAQ eligibility wizard, readiness checklist, requirement responses (In Place / CCW / N/A / Not Tested / Not in Place), CDE scope, account data discovery, targeted risk analyses, testing schedule, scripts, keys, third parties, policies, evidence requests, compensating controls, remediation, AOC milestones and official resources |
 | **Reports** | Executive summary, Statement of Applicability, complete control report, gap and remediation report, and the risk register; as PDF (print), styled Excel or CSV |
 | **Responsive** | Works on desktop, tablet and phone |
@@ -379,7 +379,7 @@ Generate every report from your own assessment, including the risk register repo
 
 The **🧰 ISMS Tools** sub-tab groups the tools by the Plan-Do-Check-Act cycle of an ISMS. Each tool card shows its clause or control references and your progress.
 
-![Animated walkthrough: gap assessment, SoA workbench and template library](docs/animations/tools.webp)
+![Animated walkthrough: gap assessment, SoA workbench and the ISMS template library](docs/animations/tools.webp)
 
 | Phase | Tool | What it does |
 |---|---|---|
@@ -393,16 +393,40 @@ The **🧰 ISMS Tools** sub-tab groups the tools by the Plan-Do-Check-Act cycle 
 | **Check** | 🏛️ Management review | Review meetings: inputs covered (9.3.2), decisions and actions (9.3.3) |
 | **Check** | 📈 Performance measurement | KPIs with measurement type, threshold, current value and follow-up |
 | **Act** | 🛠️ Corrective actions | Nonconformities and improvements with root cause, action, owner, due date and status |
-| **Library** | 📦 ISMS template library | 19 downloadable Word and Excel templates |
+| **Library** | 📦 ISMS template library | 325 controlled ISMS templates in 28 categories, each mapped to ISO 27001 clauses and Annex A controls |
 
 Every register supports **add, edit and delete**, **search and filter**, **CSV import and export**, and a **PDF** report. Some registers come with suggested starting rows (for example, the internal audit checklist starts with 34 items) that you can keep, edit or delete.
 
 ### ISMS template library
 
-Download ready-to-edit templates form the **ISO 27001:2022 Toolkit**:
+The library is a **controlled ISMS toolkit**: separate policies, procedures, registers, forms, assessments and audit packs, rather than one large policy document. It has **325 templates in 28 categories**, laid out as the folders of the toolkit (`00_Document_Control` to `27_Audit_Certification_Pack`).
 
-| Group | Templates |
+Every template carries:
+
+- a **template ID**, such as `ISMS-RSK-003` (category code + number)
+- its **type**: policy, procedure, register, form, checklist, matrix, plan, report…
+- the **ISO/IEC 27001:2022 clause** and **Annex A controls** it supports
+
+The mapping builds one audit trail: requirement → asset → risk → treatment → SoA control → policy / procedure → owner → evidence → KPI / KRI → internal audit → corrective action → management review.
+
+In the portal you can:
+
+- **search** by template ID, title, type, clause or Annex A control (search `A.5.9` to see every template that supports that control)
+- **filter** by category, by type, and by *Available* or *Pending upload*
+- open and close each category, or use **Expand all** / **Collapse all**
+- **download** a template once its file is published; until then it shows as *Pending upload*
+
+| # | Categories |
 |---|---|
+| 00–05 | ISMS Administration & Document Control · Context, Interested Parties & Scope · Leadership & Governance · Information Security Risk Management · Statement of Applicability · Security Objectives, Planning & Performance |
+| 06–11 | Asset & Information Classification · Identity & Access Management · Human Resources Security · Supplier & ICT Supply Chain Security · Cloud Security · Vulnerability, Patch & Configuration Management |
+| 12–17 | Security Incident Management & Forensics · Logging, Monitoring & Threat Intelligence · Network & Endpoint Security · Cryptography & Key Management · Data Protection & Information Handling · Secure Development & Application Security |
+| 18–23 | Change Management · Backup, Business Continuity & Disaster Recovery · Physical & Environmental Security · Legal, Regulatory & Compliance · Internal Audit · Management Review |
+| 24–27 | Nonconformity, CAPA & Improvement · ISMS Metrics & Reporting · Security Exception Management · Certification & Audit Readiness |
+
+> **Work in progress:** the template documents are being written and published category by category. The full list of templates still to be created and uploaded, with the ID, type, clause and Annex A mapping of each, is in **[docs/isms-template-library.md](docs/isms-template-library.md)**.
+
+---|---|
 | Gap Assessment Plan | Gap Assessment Plan (XLSX), Guidance on Gap Assessment (DOCX) |
 | SOA | Statement of Applicability with Implementation Status (XLSX) |
 | Risk Register | Risk Register (XLSX), Guidance for Completing Risk Register (DOCX) |
