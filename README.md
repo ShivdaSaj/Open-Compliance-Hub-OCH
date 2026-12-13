@@ -22,25 +22,26 @@
 2. [Quick start: how to use it](#quick-start-how-to-use-it)
 3. [Feature overview](#feature-overview)
 4. [Landing page and compliance library](#landing-page-and-compliance-library)
-5. [Framework tabs: the common layout](#framework-tabs-the-common-layout)
-6. [Two modes: Live portal and My assessment](#two-modes-live-portal-and-my-assessment)
-7. [UAE IA tab](#uae-ia-tab)
-8. [UAE IA in My assessment mode](#uae-ia-in-my-assessment-mode)
-9. [ISO/IEC 27001:2022 tab](#isoiec-270012022-tab)
-10. [ISO 27001 in My assessment mode](#iso-27001-in-my-assessment-mode)
-11. [ISMS Tools (ISO 27001)](#isms-tools-iso-27001)
-12. [PCI DSS v4.0.1 tab](#pci-dss-v401-tab)
-13. [PCI DSS Tools](#pci-dss-tools)
-14. [Reports and exports](#reports-and-exports)
-15. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
-16. [Coming-soon frameworks](#coming-soon-frameworks)
-17. [Mobile and responsive design](#mobile-and-responsive-design)
-18. [Privacy and security](#privacy-and-security)
-19. [How the score is calculated](#how-the-score-is-calculated)
-20. [Status values](#status-values)
-21. [Credits, data sources and licences](#credits-data-sources-and-licences)
-22. [Licence](#licence)
-23. [Disclaimer](#disclaimer)
+5. [Template library](#template-library)
+6. [Framework tabs: the common layout](#framework-tabs-the-common-layout)
+7. [Two modes: Live portal and My assessment](#two-modes-live-portal-and-my-assessment)
+8. [UAE IA tab](#uae-ia-tab)
+9. [UAE IA in My assessment mode](#uae-ia-in-my-assessment-mode)
+10. [ISO/IEC 27001:2022 tab](#isoiec-270012022-tab)
+11. [ISO 27001 in My assessment mode](#iso-27001-in-my-assessment-mode)
+12. [ISMS Tools (ISO 27001)](#isms-tools-iso-27001)
+13. [PCI DSS v4.0.1 tab](#pci-dss-v401-tab)
+14. [PCI DSS Tools](#pci-dss-tools)
+15. [Reports and exports](#reports-and-exports)
+16. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
+17. [Coming-soon frameworks](#coming-soon-frameworks)
+18. [Mobile and responsive design](#mobile-and-responsive-design)
+19. [Privacy and security](#privacy-and-security)
+20. [How the score is calculated](#how-the-score-is-calculated)
+21. [Status values](#status-values)
+22. [Credits, data sources and licences](#credits-data-sources-and-licences)
+23. [Licence](#licence)
+24. [Disclaimer](#disclaimer)
 
 > The short looping animations in this README show how to use each feature, with a caption for every step. They use **demo data** (a fictional "Demo Organisation LLC") and do not show any real organisation's compliance posture.
 
@@ -84,6 +85,7 @@ NIST CSF, GDPR, SOC 2, UAE PDPL and ADHICS are listed as **coming soon**.
 |---|---|
 | **Landing page** | Animated hero (particle network), rotating framework names, animated counters, and a compliance library grouped by discipline, jurisdiction or type, with filters, search and tilt-on-hover cards |
 | **My frameworks** | Switch each framework on or off in the library; the counters, framework tabs and typed line follow only the frameworks you keep on. Your choice is saved in your browser |
+| **Template library** | Every framework's templates on one page: discipline › framework › category › template tree, breadcrumbs, and search and filters (jurisdiction, tier, type, availability) across all frameworks, linked both ways with each framework's own template tool |
 | **Framework tabs** | One tab per framework. Sub-tabs: Dashboard, Controls, Reports & tools, Overview; plus ISMS Tools, Risks and 2013 → 2022 for ISO 27001, PCI DSS Tools and Risks for PCI DSS, and the V1.0 Original for UAE IA |
 | **Live dashboards** | Compliance gauge, KPI tiles, programme health, status, family, priority, maturity radar, applicability, SoA, heatmap, priority gaps and recent changes. Updates arrive in real time over Server-Sent Events |
 | **Controls explorer** | Family → category → control tree with full-text search and filters for family, status, priority, compliance category, applicability, SoA, ISO 27002 attributes and PCI DSS attributes (v4.0 status, goal, applies to, SAQ A); CSV export |
@@ -157,6 +159,44 @@ When you switch a framework off:
 - a note under the counters, such as *"Showing your 5 of 8 frameworks · 3 switched off"*, has a **Switch all on** link to undo everything
 
 Pick **My frameworks** or **Switched off** in the status filter to see each group. Your selection is saved in your browser only, stays after a reload, and does not change what anyone else sees.
+
+---
+
+## Template library
+
+The **Template library** brings the templates of every standard, regulation and framework together on one page. Open it from **Template library** in the header, the **📚 Templates** tab, or **Browse templates →** under the compliance library.
+
+![Animated walkthrough: the Template library tree, breadcrumbs, filters and the link to the framework's own tools](docs/animations/templates.webp)
+
+Templates cascade in four levels:
+
+| Level | What it holds | Example |
+|---|---|---|
+| **Discipline** | the library's discipline groups | Information Security & Cyber |
+| **Framework** | each standard or regulation in that discipline | ISO 27001 |
+| **Category** | the framework's template categories | 02.1 · Major ISMS Policies & Procedures |
+| **Template** | the document itself, with its ID, tier, type and mapping | `ISMS-PP-IAM-001` |
+
+On the page you can:
+
+- **browse** the tree on the left (it folds into a *Browse by standard & regulation* panel on phones); counts show how many templates each branch holds
+- **follow the breadcrumbs** (*Template library › Information Security & Cyber › ISO 27001 › category*) back up the tree
+- **search and filter across every framework at once**: template ID, title, clause or control, jurisdiction, document tier, type, and available or pending
+- **group by topic or by tier**, and expand or collapse every category
+- **download** a template straight from the list
+
+Every framework in the library is listed, including those without templates yet, so the tree always shows the whole library. Today the 482 ISO 27001 templates are published; templates for other frameworks appear here as they are added.
+
+Each set of templates also stays in its framework's **Tools** tab, and the two link to each other: **Open in ISO 27001 tools →** from the library, and **📚 All frameworks** or the *Template library* note from the framework's template tool.
+
+The library has its own links, which you can bookmark or share:
+
+| Link | Opens |
+|---|---|
+| `#/templates` | the whole library |
+| `#/templates/d:infosec` | one discipline |
+| `#/templates/iso27001` | one framework |
+| `#/templates/iso27001/<category>` | one category of a framework |
 
 ---
 
