@@ -27,6 +27,7 @@
 7. [Two modes: Live portal and My assessment](#two-modes-live-portal-and-my-assessment)
 8. [UAE IA tab](#uae-ia-tab)
 9. [UAE IA in My assessment mode](#uae-ia-in-my-assessment-mode)
+   - [UAE IA Tools and template library](#uae-ia-tools-and-template-library)
 10. [ISO/IEC 27001:2022 tab](#isoiec-270012022-tab)
 11. [ISO 27001 in My assessment mode](#iso-27001-in-my-assessment-mode)
 12. [ISMS Tools (ISO 27001)](#isms-tools-iso-27001)
@@ -86,13 +87,14 @@ NIST CSF, GDPR, SOC 2, UAE PDPL and ADHICS are listed as **coming soon**.
 | **Landing page** | Animated hero (particle network), rotating framework names, animated counters, and a compliance library grouped by discipline, jurisdiction or type, with filters, search and tilt-on-hover cards |
 | **My frameworks** | Switch each framework on or off in the library; the counters, framework tabs and typed line follow only the frameworks you keep on. Your choice is saved in your browser |
 | **Template library** | Every framework's templates on one page: discipline › framework › category › template tree, breadcrumbs, and search and filters (jurisdiction, tier, type, availability) across all frameworks, linked both ways with each framework's own template tool |
-| **Framework tabs** | One tab per framework. Sub-tabs: Dashboard, Controls, Reports & tools, Overview; plus ISMS Tools, Risks and 2013 → 2022 for ISO 27001, PCI DSS Tools and Risks for PCI DSS, and the V1.0 Original for UAE IA |
+| **Framework tabs** | One tab per framework. Sub-tabs: Dashboard, Controls, Reports & tools, Overview; plus ISMS Tools, Risks and 2013 → 2022 for ISO 27001, PCI DSS Tools and Risks for PCI DSS, and UAE IA Tools and the V1.0 Original for UAE IA |
 | **Live dashboards** | Compliance gauge, KPI tiles, programme health, status, family, priority, maturity radar, applicability, SoA, heatmap, priority gaps and recent changes. Updates arrive in real time over Server-Sent Events |
 | **Controls explorer** | Family → category → control tree with full-text search and filters for family, status, priority, compliance category, applicability, SoA, ISO 27002 attributes and PCI DSS attributes (v4.0 status, goal, applies to, SAQ A); CSV export |
 | **My assessment** | Your own assessment, saved in your browser only. Edit status, SoA, evidence, owners, notes and action items; save score snapshots; back up and restore as `.json` |
 | **Risk register** | Likelihood × impact register with a 5 × 5 heatmap, treatment, owner, due date and linked controls (ISO 27001) |
 | **ISMS Tools** | Gap assessment, SoA workbench, asset inventory, policies and procedures, evidence register, internal audit, corrective actions, management review, KPIs, and a 482-template ISMS library in four document tiers, each template mapped to clauses and Annex A |
 | **PCI DSS Tools** | SAQ eligibility wizard, readiness checklist, requirement responses (In Place / CCW / N/A / Not Tested / Not in Place), CDE scope, account data discovery, targeted risk analyses, testing schedule, scripts, keys, third parties, policies, evidence requests, compensating controls, remediation, AOC milestones, official resources, and a 112-template PCI DSS library in four document tiers, covering all 280 requirements |
+| **UAE IA Tools** | A 121-template UAE IA library in four document tiers (policies, standards and methodologies, procedures and plans, records and registers), covering all 188 UAE IA controls, with a pre-filled Statement of Applicability, gap workbook and evidence register |
 | **Reports** | Executive summary, Statement of Applicability, complete control report, gap and remediation report, and the risk register; as PDF (print), styled Excel or CSV |
 | **Responsive** | Works on desktop, tablet and phone |
 
@@ -185,9 +187,11 @@ On the page you can:
 - **group by topic or by tier**, and expand or collapse every category
 - **download** a template straight from the list
 
-Every framework in the library is listed, including those without templates yet, so the tree always shows the whole library. Today two libraries are published: **482 ISO 27001 templates** and **112 PCI DSS v4.0.1 templates**. Templates for other frameworks appear here as they are added.
+Every framework in the library is listed, including those without templates yet, so the tree always shows the whole library. Today three libraries are published: **482 ISO 27001 templates**, **112 PCI DSS v4.0.1 templates** and **121 UAE IA templates**. Templates for other frameworks appear here as they are added.
 
 Each set of templates also stays in its framework's **Tools** tab, and the two link to each other: **Open in ISO 27001 tools →** from the library, and **📚 All frameworks** or the *Template library* note from the framework's template tool.
+
+When you focus on one framework, the tier cards use that library's own tier names, such as *Standards & Methodologies* for UAE IA.
 
 The library has its own links, which you can bookmark or share:
 
@@ -220,6 +224,7 @@ Every framework page follows the same layout, so once you know one tab you know 
 | 🔁 2013 → 2022 | Transition mapping (ISO only) |
 | 📑 Reports & tools | Reports, exports, backup & restore |
 | 📘 Overview | Description of the framework |
+| 🧰 UAE IA Tools | The UAE IA template library (UAE IA only) |
 | 🗂️ V1.0 Original | The original UAE IAR dashboard page (UAE IA only) |
 
 Charts are interactive. Click a family bar or a heatmap tile and the explorer opens, filtered to those controls.
@@ -345,6 +350,39 @@ In My assessment mode, every report (PDF, Excel and CSV) is generated from your 
 ### Backup and restore
 
 Download your whole assessment as `.json` (compatible with the original UAE IAR dashboard), or restore a previous backup.
+
+---
+
+## UAE IA Tools and template library
+
+The **UAE IA Tools** tab holds the **📦 UAE IA template library**, a documentation toolkit for the UAE Information Assurance Regulation. It has **121 templates**, all ready to download, and together they map to all 188 UAE IA controls. You find it in the UAE IA Tools tab and in the [Template library](#template-library) under *Information Security & Cyber*.
+
+![Animated walkthrough: the UAE IA template library in the UAE IA Tools tab and in the Template library](docs/animations/uae-templates.webp)
+
+| Tier | Documents | Templates | Examples |
+|---|---|---|---|
+| **1** | Policies | 18 | Information Security Policy, Risk Management Policy, Access Control Policy, Acceptable Use Policy |
+| **2** | Standards & methodologies | 21 | Risk Assessment Methodology, Information Classification and Handling Standard, BYOD Standard, Leadership Commitment Statement |
+| **3** | Procedures & plans | 28 | Information Systems Authorization, Awareness and Training Programme, Pre-Employment Screening, Incident Response Plan, Information Systems Continuity Plan |
+| **4** | Records, registers & forms | 54 | Risk Register, Risk Treatment Plan, Statement of Applicability, Roles and Responsibilities Matrix, User Access Review Record |
+
+The 16 categories follow the regulation: one for each **management family M1–M6** (strategy and planning, risk management, awareness and training, human resources security, compliance, performance evaluation) and each **technical family T1–T9** (asset management to continuity management), plus **Assessment & Evidence**.
+
+Every template carries:
+
+- a **template ID**, such as `IA-GOV-001` or `IA-ACC-005`
+- its **type** and **document tier**
+- the **UAE IA controls** it supports (search `T5.2.4` to find the templates for that control)
+
+The policies, standards and procedures are **Word documents**. Each has a control block (ID, owner, version, classification, control mapping), then purpose, scope, the controls it covers with their sub-controls, implementation steps, roles, exceptions, records, the evidence an auditor will ask for, and an approval table. Registers and workbooks are **Excel files** with ready-made columns, drop-down lists and a guide sheet. Three workbooks come pre-filled:
+
+- **Statement of Applicability** (`IA-RSK-005`): all 188 controls, ready for your applicability decision and justification
+- **Gap assessment workbook** (`IA-ASM-001`): all 188 controls, with status, priority and owner columns
+- **Evidence register** (`IA-ASM-002`): every expected evidence item from the control library
+
+Replace the `[placeholders]` with your entity's details.
+
+The full catalogue, with the tier, type, format and control mapping of every template, is in **[docs/uae-ia-template-library.md](docs/uae-ia-template-library.md)**.
 
 ---
 
@@ -679,7 +717,7 @@ Imports and restores also recognise common synonyms (*Yes / Partial / No / N/A /
 
 ## Credits, data sources and licences
 
-- **UAE IA control library:** UAE Information Assurance Regulation V1.1, from the original *Open Compliance Hub, UAE IAR Dashboard* (V1.0) by Sajin Shivdas.
+- **UAE IA control library:** UAE Information Assurance Regulation V1.1, from the original *Open Compliance Hub, UAE IAR Dashboard* (V1.0) by Sajin Shivdas. The UAE IA template library is original; its templates quote the control statements, implementation guidance and evidence items of that control library.
 - **ISO/IEC 27001:2022 dataset:** control titles, paraphrased descriptions, ISO/IEC 27002:2022 attributes.
 - **PCI DSS v4.0.1 requirements:** requirement numbering and statements from the BSD-3-Clause [ComplianceAsCode](https://github.com/ComplianceAsCode/content) control file. The readiness checklist, SAQ wizard, tool text and the PCI DSS template library are original; the templates quote only the short requirement statements of that control file. The official standard and SAQs can be downloaded free from the [PCI Security Standards Council](https://www.pcisecuritystandards.org/document_library/); this portal is not affiliated with PCI SSC.
 - **Charts:** [Chart.js](https://www.chartjs.org/) (MIT).
