@@ -805,7 +805,7 @@ Imports and restores also recognise common synonyms (*Yes / Partial / No / N/A /
 - **UAE IA control library:** UAE Information Assurance Regulation V1.1, from the original *Open Compliance Hub, UAE IAR Dashboard* (V1.0) by Sajin Shivdas. The UAE IA template library is original; its templates quote the control statements, implementation guidance and evidence items of that control library.
 - **ISO/IEC 27001:2022 dataset:** control titles, paraphrased descriptions, ISO/IEC 27002:2022 attributes. Clause and control descriptions are based on the MIT-licensed [MCP-Server-for-ISO27001](https://github.com/sushegaad/MCP-Server-for-ISO27001) by Hemant Naik.
 - **PCI DSS v4.0.1 requirements:** requirement numbering and statements from the BSD-3-Clause [ComplianceAsCode](https://github.com/ComplianceAsCode/content) control file. The readiness checklist, SAQ wizard, tool text and the PCI DSS template library are original; the templates quote only the short requirement statements of that control file. The official standard and SAQs can be downloaded free from the [PCI Security Standards Council](https://www.pcisecuritystandards.org/document_library/); this portal is not affiliated with PCI SSC.
-- **ISO 9001:2015 requirements:** the requirement descriptions, guidance, gap questions, QMS Tools and the ISO 9001 template library are original paraphrases written for self-assessment, with no text from the standard. The data model of [bivex/congenial-parakeet-iso9001](https://github.com/bivex/congenial-parakeet-iso9001) (MIT) was studied as a reference; no code or text was copied.
+- **ISO 9001:2015 requirements:** the requirement descriptions, guidance, gap questions, QMS Tools and the ISO 9001 template library are original paraphrases written for self-assessment, with no text from the standard. 
 - **Charts:** [Chart.js](https://www.chartjs.org/) (MIT).
 **ISO copyright:** ISO/IEC 27001, ISO/IEC 27002 and ISO 9001 are copyrighted by ISO and IEC. This portal contains only control identifiers, titles and paraphrased descriptions, never the normative text of the standards. Buy the official standards from [iso.org](https://www.iso.org/standard/27001) or your national standards body.
 
@@ -829,6 +829,6 @@ Open Compliance Hub is a self-assessment and tracking aid. It does not give lega
 
 **Open Compliance Hub** · Open-Source Compliance Toolkit
 
-Made by [Sajin Shivdas](https://sajinshivdas.com/cybersecurity/)
+Made by [Sajin Shivdas](https://sajinshivdas.com/)
 
 </div>
