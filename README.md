@@ -92,7 +92,7 @@ NIST CSF, GDPR, SOC 2, UAE PDPL and ADHICS are listed as **coming soon**.
 | **My assessment** | Your own assessment, saved in your browser only. Edit status, SoA, evidence, owners, notes and action items; save score snapshots; back up and restore as `.json` |
 | **Risk register** | Likelihood × impact register with a 5 × 5 heatmap, treatment, owner, due date and linked controls (ISO 27001) |
 | **ISMS Tools** | Gap assessment, SoA workbench, asset inventory, policies and procedures, evidence register, internal audit, corrective actions, management review, KPIs, and a 482-template ISMS library in four document tiers, each template mapped to clauses and Annex A |
-| **PCI DSS Tools** | SAQ eligibility wizard, readiness checklist, requirement responses (In Place / CCW / N/A / Not Tested / Not in Place), CDE scope, account data discovery, targeted risk analyses, testing schedule, scripts, keys, third parties, policies, evidence requests, compensating controls, remediation, AOC milestones and official resources |
+| **PCI DSS Tools** | SAQ eligibility wizard, readiness checklist, requirement responses (In Place / CCW / N/A / Not Tested / Not in Place), CDE scope, account data discovery, targeted risk analyses, testing schedule, scripts, keys, third parties, policies, evidence requests, compensating controls, remediation, AOC milestones, official resources, and a 112-template PCI DSS library in four document tiers, covering all 280 requirements |
 | **Reports** | Executive summary, Statement of Applicability, complete control report, gap and remediation report, and the risk register; as PDF (print), styled Excel or CSV |
 | **Responsive** | Works on desktop, tablet and phone |
 
@@ -185,7 +185,7 @@ On the page you can:
 - **group by topic or by tier**, and expand or collapse every category
 - **download** a template straight from the list
 
-Every framework in the library is listed, including those without templates yet, so the tree always shows the whole library. Today the 482 ISO 27001 templates are published; templates for other frameworks appear here as they are added.
+Every framework in the library is listed, including those without templates yet, so the tree always shows the whole library. Today two libraries are published: **482 ISO 27001 templates** and **112 PCI DSS v4.0.1 templates**. Templates for other frameworks appear here as they are added.
 
 Each set of templates also stays in its framework's **Tools** tab, and the two link to each other: **Open in ISO 27001 tools →** from the library, and **📚 All frameworks** or the *Template library* note from the framework's template tool.
 
@@ -564,9 +564,36 @@ The **🧰 PCI DSS Tools** sub-tab groups its tools by **Scope → Assess → Op
 | **Operate & test** | 🧩 Payment page scripts · 🔑 Keys & certificates · 🤝 Third-party service providers · 📚 Policies & roles | The inventories and records that v4.0 asks for (6.4.3, 3.6 / 4.2.1.1, 12.8, x.1.1 / x.1.2) |
 | **Validate & report** | 📎 Evidence requests | A "provided by client" list, like the evidence portal of a QSA engagement: evidence, testing method, owner, due date and acceptance |
 | **Validate & report** | 🧱 Compensating controls worksheet · 🛠️ Remediation tracker · 🏁 Validation milestones & AOC | Everything you need to reach a signed Attestation of Compliance |
-| **Resources** | 🌐 Official resources & online tools | Links to the PCI SSC document library, SAQs, FAQs and the QSA, ASV and P2PE lists. It also gives examples of readiness checklists, data-discovery software and QSA audit portals |
+| **Resources & templates** | 🌐 Official resources & online tools | Links to the PCI SSC document library, SAQs, FAQs and the QSA, ASV and P2PE lists. It also gives examples of readiness checklists, data-discovery software and QSA audit portals |
+
+| **Resources & templates** | 📦 PCI DSS template library | 112 ready-to-adapt policies, standards, procedures, plans, registers and forms, organised by requirement and mapped to all 280 PCI DSS v4.0.1 requirements |
 
 Every register supports add, edit, delete, search, CSV import and export, and a PDF report.
+
+### PCI DSS template library
+
+The **📦 PCI DSS template library** is a documentation toolkit for PCI DSS v4.0.1. It has **112 templates**, all ready to download, and together they map to all 280 requirements. You find it in the PCI DSS Tools tab and in the [Template library](#template-library) under *Payments & Financial Services*.
+
+![Animated walkthrough: the PCI DSS template library in the Template library and in the PCI DSS Tools tab](docs/animations/pci-templates.webp)
+
+| Tier | Documents | Templates | Examples |
+|---|---|---|---|
+| **1** | Policies | 14 | Information Security Policy, Network Security Controls Policy, Cryptographic Key Management Policy |
+| **2** | Standards & programme documents | 22 | System Hardening Standard, PAN Masking and Protection Standard, Penetration Testing Methodology, Compliance Programme Charter |
+| **3** | Procedures & plans | 27 | NSC Rule Set Review, Key Management, Change Management, Payment Page Script Management, Incident Response Plan |
+| **4** | Records, registers & forms | 49 | System Component Inventory, Compliance Calendar, POI Device Inspection Checklist, Targeted Risk Analysis, Compensating Control Worksheet |
+
+The 18 categories follow the standard: **Programme, Scope & Governance**, one category for each of **Requirements 1 to 12** (with separate categories for key management, third-party service providers and incident response), **Appendices A1–A3**, and **Validation & Reporting** (SAQ selection, evidence requests, compensating controls, customized approach and an AOC readiness checklist).
+
+Every template carries:
+
+- a **template ID**, such as `PCI-KEY-004` or `PCI-TST-005`
+- its **type** and **document tier**
+- the **PCI DSS v4.0.1 requirements** it supports (search `3.7.8` to find the templates for that requirement)
+
+The policies, standards, procedures and forms are **Word documents**. Each has a control block (ID, owner, version, classification, requirement mapping), then purpose, scope, the requirements it covers, steps or checklists, roles, exceptions, records and an approval table. Registers and logs are **Excel workbooks** with ready-made columns, drop-down lists and a guide sheet. Replace the `[placeholders]` with your organisation's details.
+
+The full catalogue, with the tier, type, format and requirement mapping of every template, is in **[docs/pci-dss-template-library.md](docs/pci-dss-template-library.md)**.
 
 > SAQ guidance is indicative. Always read the eligibility criteria in the SAQ itself and confirm the right SAQ with your acquirer.
 
@@ -654,7 +681,7 @@ Imports and restores also recognise common synonyms (*Yes / Partial / No / N/A /
 
 - **UAE IA control library:** UAE Information Assurance Regulation V1.1, from the original *Open Compliance Hub, UAE IAR Dashboard* (V1.0) by Sajin Shivdas.
 - **ISO/IEC 27001:2022 dataset:** control titles, paraphrased descriptions, ISO/IEC 27002:2022 attributes.
-- **PCI DSS v4.0.1 requirements:** requirement numbering and statements from the BSD-3-Clause [ComplianceAsCode](https://github.com/ComplianceAsCode/content) control file. The readiness checklist, SAQ wizard and tool text are original. The official standard and SAQs can be downloaded free from the [PCI Security Standards Council](https://www.pcisecuritystandards.org/document_library/); this portal is not affiliated with PCI SSC.
+- **PCI DSS v4.0.1 requirements:** requirement numbering and statements from the BSD-3-Clause [ComplianceAsCode](https://github.com/ComplianceAsCode/content) control file. The readiness checklist, SAQ wizard, tool text and the PCI DSS template library are original; the templates quote only the short requirement statements of that control file. The official standard and SAQs can be downloaded free from the [PCI Security Standards Council](https://www.pcisecuritystandards.org/document_library/); this portal is not affiliated with PCI SSC.
 - **Charts:** [Chart.js](https://www.chartjs.org/) (MIT).
 **ISO copyright:** ISO/IEC 27001 and ISO/IEC 27002 are copyrighted by ISO and IEC. This portal contains only control identifiers, titles and paraphrased descriptions, never the normative text of the standards. Buy the official standards from [iso.org](https://www.iso.org/standard/27001) or your national standards body.
 
