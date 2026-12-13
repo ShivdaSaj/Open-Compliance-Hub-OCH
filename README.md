@@ -33,16 +33,19 @@
 12. [ISMS Tools (ISO 27001)](#isms-tools-iso-27001)
 13. [PCI DSS v4.0.1 tab](#pci-dss-v401-tab)
 14. [PCI DSS Tools](#pci-dss-tools)
-15. [Reports and exports](#reports-and-exports)
-16. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
-17. [Coming-soon frameworks](#coming-soon-frameworks)
-18. [Mobile and responsive design](#mobile-and-responsive-design)
-19. [Privacy and security](#privacy-and-security)
-20. [How the score is calculated](#how-the-score-is-calculated)
-21. [Status values](#status-values)
-22. [Credits, data sources and licences](#credits-data-sources-and-licences)
-23. [Licence](#licence)
-24. [Disclaimer](#disclaimer)
+15. [ISO 9001:2015 tab (Quality Management System)](#iso-90012015-tab-quality-management-system)
+16. [QMS Tools (ISO 9001)](#qms-tools-iso-9001)
+   - [ISO 9001 template library](#iso-9001-template-library)
+17. [Reports and exports](#reports-and-exports)
+18. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
+19. [Coming-soon frameworks](#coming-soon-frameworks)
+20. [Mobile and responsive design](#mobile-and-responsive-design)
+21. [Privacy and security](#privacy-and-security)
+22. [How the score is calculated](#how-the-score-is-calculated)
+23. [Status values](#status-values)
+24. [Credits, data sources and licences](#credits-data-sources-and-licences)
+25. [Licence](#licence)
+26. [Disclaimer](#disclaimer)
 
 > The short looping animations in this README show how to use each feature, with a caption for every step. They use **demo data** (a fictional "Demo Organisation LLC") and do not show any real organisation's compliance posture.
 
@@ -57,13 +60,14 @@ Open Compliance Hub is a web portal for tracking compliance with security regula
 - print-ready and Excel reports
 - a private **My assessment** mode, where anyone can run their own self-assessment in their browser
 
-Three frameworks are fully built today:
+Four frameworks are fully built today:
 
 | Framework | Content |
 |---|---|
 | 🇦🇪 **UAE IA**: UAE Information Assurance Regulation (V1.1) | 15 families (M1–M6 management, T1–T9 technical), 66 categories, **188 controls** with sub-controls, guidance, expected evidence, priority (P1–P4), compliance category, applicability and SoA |
 | 🌐 **ISO/IEC 27001:2022** | **30** ISMS clause requirements (clauses 4–10) and **93** Annex A controls in 4 themes, with ISO/IEC 27002:2022 attributes, the 2013 → 2022 transition map, a risk register and a full **ISMS Tools** suite |
 | 💳 **PCI DSS v4.0.1** | **280** requirements in Requirements 1–12 and Appendices A1–A3, flagged as new in v4.0 or carried over, by goal and by who they apply to, with a **PCI DSS Tools** suite: SAQ eligibility wizard, readiness checklist, requirement responses and assessment registers |
+| 🏆 **ISO 9001:2015** (with Amd 1:2024) | **65** quality management system requirements in clauses 4–10, with PDCA phase, quality management principles, documented-information attributes, clause 4.3 applicability, links to the matching ISO 27001 clauses and a full **QMS Tools** suite |
 
 NIST CSF, GDPR, SOC 2, UAE PDPL and ADHICS are listed as **coming soon**.
 
@@ -87,15 +91,16 @@ NIST CSF, GDPR, SOC 2, UAE PDPL and ADHICS are listed as **coming soon**.
 | **Landing page** | Animated hero (particle network), rotating framework names, animated counters, and a compliance library grouped by discipline, jurisdiction or type, with filters, search and tilt-on-hover cards |
 | **My frameworks** | Switch each framework on or off in the library; the counters, framework tabs and typed line follow only the frameworks you keep on. Your choice is saved in your browser |
 | **Template library** | Every framework's templates on one page: discipline › framework › category › template tree, breadcrumbs, and search and filters (jurisdiction, tier, type, availability) across all frameworks, linked both ways with each framework's own template tool |
-| **Framework tabs** | One tab per framework. Sub-tabs: Dashboard, Controls, Reports & tools, Overview; plus ISMS Tools, Risks and 2013 → 2022 for ISO 27001, PCI DSS Tools and Risks for PCI DSS, and UAE IA Tools and the V1.0 Original for UAE IA |
+| **Framework tabs** | One tab per framework. Sub-tabs: Dashboard, Controls, Reports & tools, Overview; plus ISMS Tools, Risks and 2013 → 2022 for ISO 27001, PCI DSS Tools and Risks for PCI DSS, QMS Tools and Risks for ISO 9001, and UAE IA Tools and the V1.0 Original for UAE IA |
 | **Live dashboards** | Compliance gauge, KPI tiles, programme health, status, family, priority, maturity radar, applicability, SoA, heatmap, priority gaps and recent changes. Updates arrive in real time over Server-Sent Events |
-| **Controls explorer** | Family → category → control tree with full-text search and filters for family, status, priority, compliance category, applicability, SoA, ISO 27002 attributes and PCI DSS attributes (v4.0 status, goal, applies to, SAQ A); CSV export |
+| **Controls explorer** | Family → category → control tree with full-text search and filters for family, status, priority, compliance category, applicability, SoA, ISO 27002 attributes, PCI DSS attributes (v4.0 status, goal, applies to, SAQ A) and ISO 9001 attributes (PDCA phase, quality principles, documented information); CSV export |
 | **My assessment** | Your own assessment, saved in your browser only. Edit status, SoA, evidence, owners, notes and action items; save score snapshots; back up and restore as `.json` |
 | **Risk register** | Likelihood × impact register with a 5 × 5 heatmap, treatment, owner, due date and linked controls (ISO 27001) |
 | **ISMS Tools** | Gap assessment, SoA workbench, asset inventory, policies and procedures, evidence register, internal audit, corrective actions, management review, KPIs, and a 482-template ISMS library in four document tiers, each template mapped to clauses and Annex A |
 | **PCI DSS Tools** | SAQ eligibility wizard, readiness checklist, requirement responses (In Place / CCW / N/A / Not Tested / Not in Place), CDE scope, account data discovery, targeted risk analyses, testing schedule, scripts, keys, third parties, policies, evidence requests, compensating controls, remediation, AOC milestones, official resources, and a 112-template PCI DSS library in four document tiers, covering all 280 requirements |
+| **QMS Tools** | Gap assessment of all 65 ISO 9001 requirements, clause 4.3 applicability, context, interested parties, processes, objectives, changes, competence, calibration, documented information, suppliers, design, nonconforming outputs, customer feedback, KPIs, internal audit, management review, corrective action and improvement, and a 111-template ISO 9001 library covering all 65 requirements |
 | **UAE IA Tools** | A 121-template UAE IA library in four document tiers (policies, standards and methodologies, procedures and plans, records and registers), covering all 188 UAE IA controls, with a pre-filled Statement of Applicability, gap workbook and evidence register |
-| **Reports** | Executive summary, Statement of Applicability, complete control report, gap and remediation report, and the risk register; as PDF (print), styled Excel or CSV |
+| **Reports** | Executive summary, Statement of Applicability (for ISO 9001: applicability under clause 4.3), complete control report, gap and remediation report, and the risk register; as PDF (print), styled Excel or CSV |
 | **Responsive** | Works on desktop, tablet and phone |
 
 ---
@@ -120,9 +125,9 @@ Below the hero, the **Compliance library** lists every framework as a card, grou
 
 | Group by | Groups | Built-in frameworks |
 |---|---|---|
-| **Discipline** (default): what it protects | Information Security & Cyber · Data Protection & Privacy · Payments & Financial Services · Cloud & Service Assurance · Sector-Specific Security · Resilience & Continuity · AI & Emerging Technology · Governance, Risk & Quality | UAE IA, ISO 27001, NIST CSF · GDPR, UAE PDPL · PCI DSS · SOC 2 · ADHICS |
-| **Jurisdiction**: where it applies | International · regions (European Union, GCC) · countries, with emirates, states and free zones under their country | ISO 27001, PCI DSS · GDPR · UAE IA, UAE PDPL, ADHICS (Abu Dhabi) · NIST CSF, SOC 2 |
-| **Type**: how binding it is | Laws & Regulations · Certifiable Standards · Industry & Contractual · Attestation Reports · Frameworks & Guidance | UAE IA, GDPR, UAE PDPL, ADHICS · ISO 27001 · PCI DSS · SOC 2 · NIST CSF |
+| **Discipline** (default): what it protects | Information Security & Cyber · Data Protection & Privacy · Payments & Financial Services · Cloud & Service Assurance · Sector-Specific Security · Resilience & Continuity · AI & Emerging Technology · Governance, Risk & Quality | UAE IA, ISO 27001, NIST CSF · GDPR, UAE PDPL · PCI DSS · SOC 2 · ADHICS · ISO 9001 |
+| **Jurisdiction**: where it applies | International · regions (European Union, GCC) · countries, with emirates, states and free zones under their country | ISO 27001, ISO 9001, PCI DSS · GDPR · UAE IA, UAE PDPL, ADHICS (Abu Dhabi) · NIST CSF, SOC 2 |
+| **Type**: how binding it is | Laws & Regulations · Certifiable Standards · Industry & Contractual · Attestation Reports · Frameworks & Guidance | UAE IA, GDPR, UAE PDPL, ADHICS · ISO 27001, ISO 9001 · PCI DSS · SOC 2 · NIST CSF |
 
 Only groups that hold a framework are shown. A row of jump links above the groups takes you to any group and shows how many frameworks it has.
 
@@ -134,6 +139,7 @@ Each framework has a library ID built as `<jurisdiction>-<issuer>-<instrument>-<
 |---|---|
 | ISO/IEC 27001:2022 | `int-iso-27001-2022` |
 | PCI DSS v4.0.1 | `int-pcissc-dss-4.0.1` |
+| ISO 9001:2015 | `int-iso-9001-2015` |
 | NIST CSF 2.0 | `us-nist-csf-2.0` |
 | GDPR | `eu-gdpr-2016-679` |
 | SOC 2 | `us-aicpa-soc2` |
@@ -141,7 +147,7 @@ Each framework has a library ID built as `<jurisdiction>-<issuer>-<instrument>-<
 | UAE PDPL | `ae-fed-pdpl-2021` |
 | ADHICS | `ae-az-doh-adhics` |
 
-A library ID also works as a link: `#/f/int-iso-27001-2022` opens the ISO 27001 tab.
+A library ID also works as a link: `#/f/int-iso-27001-2022` opens the ISO 27001 tab, and `#/f/qms` opens ISO 9001.
 
 ### Choose your frameworks
 
@@ -187,9 +193,9 @@ On the page you can:
 - **group by topic or by tier**, and expand or collapse every category
 - **download** a template straight from the list
 
-All templates in the library (ISO 27001, PCI DSS and UAE IA) are released under the same [MIT License](LICENSE) as the portal. The **📄 Licence** button in each framework's template tool opens it. Where templates reuse third-party control data (ISO 27001 and PCI DSS), the tool also links to the **third-party notices** that those data licences require.
+All templates in the library (ISO 27001, PCI DSS, UAE IA and ISO 9001) are released under the same [MIT License](LICENSE) as the portal. The **📄 Licence** button in each framework's template tool opens it. Where templates reuse third-party control data (ISO 27001 and PCI DSS), the tool also links to the **third-party notices** that those data licences require.
 
-Every framework in the library is listed, including those without templates yet, so the tree always shows the whole library. Today three libraries are published: **482 ISO 27001 templates**, **112 PCI DSS v4.0.1 templates** and **121 UAE IA templates**. Templates for other frameworks appear here as they are added.
+Every framework in the library is listed, including those without templates yet, so the tree always shows the whole library. Today four libraries are published: **482 ISO 27001 templates**, **112 PCI DSS v4.0.1 templates**, **121 UAE IA templates** and **111 ISO 9001 templates**. Templates for other frameworks appear here as they are added.
 
 Each set of templates also stays in its framework's **Tools** tab, and the two link to each other: **Open in ISO 27001 tools →** from the library, and **📚 All frameworks** or the *Template library* note from the framework's template tool.
 
@@ -214,16 +220,17 @@ Every framework page follows the same layout, so once you know one tab you know 
 - **Header:** icon, name, status pill (Live / Coming soon), category, jurisdiction, version and last-updated date.
 - **Data source switch:** 🌐 **Live portal** or ✏️ **My assessment** (see the next section).
 - **Live indicator:** shows "Live updates on" while the real-time connection is active. When the published data changes, the dashboard refreshes by itself.
-- **Scope switch:** view *All* controls or one group. For UAE IA the groups are *Management* and *Technical*; for ISO 27001 they are *ISMS clauses* and *Annex A*.
+- **Scope switch:** view *All* controls or one group. For UAE IA the groups are *Management* and *Technical*; for ISO 27001 they are *ISMS clauses* and *Annex A*; for ISO 9001 they are *Management system* (clauses 4–7, 9–10) and *Operation* (clause 8).
 - **Sub-tabs:**
 
 | Sub-tab | What it shows |
 |---|---|
 | 📊 Dashboard | KPIs and charts for the selected scope |
-| 🧾 Controls | Searchable controls explorer |
-| 🧰 ISMS Tools | ISO 27001 toolkit (ISO only) |
-| ⚠️ Risks | Risk register with heatmap (ISO only) |
-| 🔁 2013 → 2022 | Transition mapping (ISO only) |
+| 🧾 Controls | Searchable controls explorer (*Requirements* for ISO 9001) |
+| 🧰 ISMS Tools | ISO 27001 toolkit (ISO 27001 only) |
+| 🧰 QMS Tools | ISO 9001 toolkit (ISO 9001 only) |
+| ⚠️ Risks | Risk register with heatmap (ISO 27001, PCI DSS and ISO 9001) |
+| 🔁 2013 → 2022 | Transition mapping (ISO 27001 only) |
 | 📑 Reports & tools | Reports, exports, backup & restore |
 | 📘 Overview | Description of the framework |
 | 🧰 UAE IA Tools | The UAE IA template library (UAE IA only) |
@@ -639,6 +646,82 @@ The full catalogue, with the tier, type, format and requirement mapping of every
 
 ---
 
+## ISO 9001:2015 tab (Quality Management System)
+
+The **🏆 ISO 9001** tab covers **ISO 9001:2015 with Amendment 1:2024**, the international standard for a quality management system (QMS).
+
+![Animated walkthrough: the ISO 9001 dashboard, a requirement with its clause 4.3 applicability, the QMS Tools and the ISO 9001 template library](docs/animations/iso9001.webp)
+
+- **65 requirements** in clauses 4–10:
+
+| Clause | Requirements |
+|---|---|
+| 4 Context | 5 |
+| 5 Leadership | 5 |
+| 6 Planning | 5 |
+| 7 Support | 14 |
+| 8 Operation | 24 |
+| 9 Performance evaluation | 8 |
+| 10 Improvement | 4 |
+
+- Each requirement has a plain-language description, implementation guidance, expected evidence and a gap question.
+- Requirements that list several items have them as sub-items: the process criteria in 4.4.1, the leadership commitments in 5.1.1, the controlled conditions in 8.5.1 and the management review inputs in 9.3.2.
+- **Scope switch:** *Management system* (the clauses shared with ISO 27001 and other management-system standards) or *Operation* (clause 8).
+- **Requirement attributes** on the dashboard and as explorer filters:
+  - the **PDCA phase**
+  - the seven **quality management principles**
+  - the **documented information** required (maintain, retain or none)
+  - whether the clause is **shared with ISO 27001** or **specific to ISO 9001**
+  - the **2024 climate-change amendment** (4.1 and 4.2)
+- **Applicability under clause 4.3:** ISO 9001 has no Statement of Applicability. A requirement can be *not applicable* only when it cannot be applied within the QMS scope, and only if that does not affect product and service conformity or customer satisfaction.
+  - The tab, dashboard and reports say *Applicable* / *Not applicable* and *Justification (clause 4.3)*, and call controls *requirements* and families *clauses*.
+  - Requirements that are often justified as not applicable carry a *When it may not apply* note: measuring equipment, design and development, traceability, customer property and post-delivery activities.
+- **Links to ISO 27001:** each shared clause links to the same clause in the ISO 27001 tab, so you can run an integrated management system. Every requirement also has its own link, such as `#/f/iso9001/c:8.3.1`.
+- **Risks** and **My assessment** work as they do for ISO 27001.
+
+> The tab is built on ISO 9001:2015 including Amendment 1:2024. If your certification is against a later edition, check the changes with your certification body.
+
+---
+
+## QMS Tools (ISO 9001)
+
+The **🧰 QMS Tools** sub-tab groups 21 tools by **Plan → Support → Operate → Check → Act**, ending with the template library.
+
+| Phase | Tools |
+|---|---|
+| **Plan** | 📋 QMS gap assessment (65 questions, one per requirement) · ✅ Applicability of requirements (4.3) · context: internal and external issues (including the climate-change decision) · interested parties and their requirements · process register (4.4) · risks & opportunities · quality objectives and plans · planning of changes (6.3) |
+| **Support** | Competence and awareness matrix · monitoring & measuring equipment (calibration, 7.1.5) · documented information, pre-filled with every document and record ISO 9001 asks for |
+| **Operate** | External providers (8.4) · design & development projects (8.3) · nonconforming outputs (8.7) |
+| **Check** | Customer feedback & satisfaction (9.1.2) · monitoring & measurement KPIs (9.1) · internal audit programme across all clauses (9.2) · management review, with every required input (9.3) |
+| **Act** | Nonconformity & corrective action (10.2) · improvement opportunities (10.1, 10.3) |
+
+An out-of-tolerance instrument, a nonconforming output, a customer complaint or an audit finding raises a **corrective action** in one click. Every register supports add, edit, delete, search, CSV import and export, and a PDF report.
+
+### ISO 9001 template library
+
+The **📦 ISO 9001 template library** is a documentation toolkit for a QMS. It has **111 templates**, all ready to download, and together they map to all 65 ISO 9001 requirements. You find it in the QMS Tools tab and in the [Template library](#template-library) under *Governance, Risk & Quality*.
+
+| Tier | Documents | Templates | Examples |
+|---|---|---|---|
+| **1** | Quality Manual & Policies | 2 | Quality Manual, Quality Policy |
+| **2** | Standards & Methodologies | 11 | QMS Scope Statement, Process Map, Risk and Opportunity Assessment Methodology, Supplier Evaluation Criteria |
+| **3** | Procedures & Plans | 30 | Control of Documented Information, Calibration and Verification, Contract Review, Control of Nonconforming Outputs, Internal Audit |
+| **4** | Records, Registers & Forms | 68 | Context Analysis (SWOT and PESTLE), Climate Change Relevance Assessment, Turtle Diagram, Nonconformity Report, Corrective Action Request, Management Review Minutes |
+
+The 15 categories follow the clauses, from **4 · Context & QMS Scope** to **10 · Improvement & Corrective Action**, plus **Assessment & Certification**. That category holds pre-filled workbooks:
+
+- the **gap assessment** of all 65 requirements
+- the **clause 4.3 applicability record**
+- the **mandatory documented information checklist**
+- an **implementation plan** and a **certification readiness checklist**
+- an **integrated management system map** of ISO 9001 and ISO/IEC 27001
+
+Every template carries a **template ID** (such as `QMS-RES-008`), its type and tier, and the **ISO 9001 clauses** it supports (search `7.1.5` to find the calibration templates). Word documents and Excel workbooks follow the same layout as the other libraries. Replace the `[placeholders]` with your organisation's details.
+
+The full catalogue is in **[docs/iso9001-template-library.md](docs/iso9001-template-library.md)**.
+
+---
+
 ## Reports and exports
 
 The **📑 Reports & tools** sub-tab offers:
@@ -722,8 +805,9 @@ Imports and restores also recognise common synonyms (*Yes / Partial / No / N/A /
 - **UAE IA control library:** UAE Information Assurance Regulation V1.1, from the original *Open Compliance Hub, UAE IAR Dashboard* (V1.0) by Sajin Shivdas. The UAE IA template library is original; its templates quote the control statements, implementation guidance and evidence items of that control library.
 - **ISO/IEC 27001:2022 dataset:** control titles, paraphrased descriptions, ISO/IEC 27002:2022 attributes. Clause and control descriptions are based on the MIT-licensed [MCP-Server-for-ISO27001](https://github.com/sushegaad/MCP-Server-for-ISO27001) by Hemant Naik.
 - **PCI DSS v4.0.1 requirements:** requirement numbering and statements from the BSD-3-Clause [ComplianceAsCode](https://github.com/ComplianceAsCode/content) control file. The readiness checklist, SAQ wizard, tool text and the PCI DSS template library are original; the templates quote only the short requirement statements of that control file. The official standard and SAQs can be downloaded free from the [PCI Security Standards Council](https://www.pcisecuritystandards.org/document_library/); this portal is not affiliated with PCI SSC.
+- **ISO 9001:2015 requirements:** the requirement descriptions, guidance, gap questions, QMS Tools and the ISO 9001 template library are original paraphrases written for self-assessment, with no text from the standard. The data model of [bivex/congenial-parakeet-iso9001](https://github.com/bivex/congenial-parakeet-iso9001) (MIT) was studied as a reference; no code or text was copied.
 - **Charts:** [Chart.js](https://www.chartjs.org/) (MIT).
-**ISO copyright:** ISO/IEC 27001 and ISO/IEC 27002 are copyrighted by ISO and IEC. This portal contains only control identifiers, titles and paraphrased descriptions, never the normative text of the standards. Buy the official standards from [iso.org](https://www.iso.org/standard/27001) or your national standards body.
+**ISO copyright:** ISO/IEC 27001, ISO/IEC 27002 and ISO 9001 are copyrighted by ISO and IEC. This portal contains only control identifiers, titles and paraphrased descriptions, never the normative text of the standards. Buy the official standards from [iso.org](https://www.iso.org/standard/27001) or your national standards body.
 
 ---
 
