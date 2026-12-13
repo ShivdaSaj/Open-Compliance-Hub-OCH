@@ -137,6 +137,8 @@ Each framework has a library ID built as `<jurisdiction>-<issuer>-<instrument>-<
 | UAE PDPL | `ae-fed-pdpl-2021` |
 | ADHICS | `ae-az-doh-adhics` |
 
+A library ID also works as a link: `#/f/int-iso-27001-2022` opens the ISO 27001 tab.
+
 ### Choose your frameworks
 
 Not every organisation needs every framework. Each card in the library has an **On / Off** switch, so you can keep only the regulations and standards that apply to you.
