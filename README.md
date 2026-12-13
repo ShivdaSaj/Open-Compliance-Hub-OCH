@@ -187,6 +187,8 @@ On the page you can:
 - **group by topic or by tier**, and expand or collapse every category
 - **download** a template straight from the list
 
+All templates in the library (ISO 27001, PCI DSS and UAE IA) are released under the same [MIT License](LICENSE) as the portal. The **📄 Licence** button in each framework's template tool opens it. Where templates reuse third-party control data (ISO 27001 and PCI DSS), the tool also links to the **third-party notices** that those data licences require.
+
 Every framework in the library is listed, including those without templates yet, so the tree always shows the whole library. Today three libraries are published: **482 ISO 27001 templates**, **112 PCI DSS v4.0.1 templates** and **121 UAE IA templates**. Templates for other frameworks appear here as they are added.
 
 Each set of templates also stays in its framework's **Tools** tab, and the two link to each other: **Open in ISO 27001 tools →** from the library, and **📚 All frameworks** or the *Template library* note from the framework's template tool.
@@ -718,7 +720,7 @@ Imports and restores also recognise common synonyms (*Yes / Partial / No / N/A /
 ## Credits, data sources and licences
 
 - **UAE IA control library:** UAE Information Assurance Regulation V1.1, from the original *Open Compliance Hub, UAE IAR Dashboard* (V1.0) by Sajin Shivdas. The UAE IA template library is original; its templates quote the control statements, implementation guidance and evidence items of that control library.
-- **ISO/IEC 27001:2022 dataset:** control titles, paraphrased descriptions, ISO/IEC 27002:2022 attributes.
+- **ISO/IEC 27001:2022 dataset:** control titles, paraphrased descriptions, ISO/IEC 27002:2022 attributes. Clause and control descriptions are based on the MIT-licensed [MCP-Server-for-ISO27001](https://github.com/sushegaad/MCP-Server-for-ISO27001) by Hemant Naik.
 - **PCI DSS v4.0.1 requirements:** requirement numbering and statements from the BSD-3-Clause [ComplianceAsCode](https://github.com/ComplianceAsCode/content) control file. The readiness checklist, SAQ wizard, tool text and the PCI DSS template library are original; the templates quote only the short requirement statements of that control file. The official standard and SAQs can be downloaded free from the [PCI Security Standards Council](https://www.pcisecuritystandards.org/document_library/); this portal is not affiliated with PCI SSC.
 - **Charts:** [Chart.js](https://www.chartjs.org/) (MIT).
 **ISO copyright:** ISO/IEC 27001 and ISO/IEC 27002 are copyrighted by ISO and IEC. This portal contains only control identifiers, titles and paraphrased descriptions, never the normative text of the standards. Buy the official standards from [iso.org](https://www.iso.org/standard/27001) or your national standards body.
@@ -727,9 +729,9 @@ Imports and restores also recognise common synonyms (*Yes / Partial / No / N/A /
 
 ## Licence
 
-This project is released under the [MIT License](LICENSE) © 2026 Sajin Shivdas.
+This project is released under the [MIT License](LICENSE) © 2026 Sajin Shivdas. The same licence covers every template in the Template library.
 
-Third-party content keeps its own licence: Chart.js is MIT-licensed. ISO/IEC standards themselves remain the copyright of ISO and IEC.
+Third-party content keeps its own licence: Chart.js is MIT-licensed; reused ISO 27001 descriptions (MCP-Server-for-ISO27001, MIT) and PCI DSS requirement statements (ComplianceAsCode, BSD-3-Clause) keep their notices, which the portal serves as *third-party notices* next to the templates. ISO/IEC standards themselves remain the copyright of ISO and IEC.
 
 ---
 
