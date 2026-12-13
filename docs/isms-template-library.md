@@ -120,27 +120,27 @@ Back to the [README](../README.md#isms-template-library).
 
 ## 02.1 · Major ISMS Policies & Procedures
 
-> Consolidated policy-and-procedure documents, one per ISMS domain: the requirements and how to carry them out in one controlled document. Each carries the ID of its domain's lead template.
+> Consolidated policy-and-procedure documents, one per ISMS domain: the requirements and how to carry them out in one controlled document. Each has its own ISMS-PP-<domain>-001 ID, separate from the domain's lead template.
 
 | Status | ID | Template | Tier | Type | Clause | Annex A |
 |:---:|---|---|---|---|---|---|
-| ☑ | `ISMS-AST-001` | Asset Classification and Handling Policy and Procedure | T1 | Policy & Procedure | C8.1 | A.5.9-A.5.14 |
-| ☑ | `ISMS-BCM-001` | Backup, Business Continuity and Disaster Recovery Policy and Procedure | T1 | Policy & Procedure | C8.1, C9.1 | A.5.29-A.5.30, A.8.13-A.8.14 |
-| ☑ | `ISMS-CMP-001` | Compliance, Internal Audit and Corrective Action Policy and Procedure | T1 | Policy & Procedure | C9.1-C9.3, C10.1-C10.2 | A.5.31-A.5.36 |
-| ☑ | `ISMS-CRY-001` | Cryptography and Key Management Policy and Procedure | T1 | Policy & Procedure | C8.1 | A.8.24 |
-| ☑ | `ISMS-DAT-001` | Data Protection, Retention and Secure Disposal Policy and Procedure | T1 | Policy & Procedure | C4.2, C8.1 | A.5.31-A.5.34, A.8.10-A.8.12 |
-| ☑ | `ISMS-EXC-001` | Security Exception and Risk Acceptance Procedure | T3 | Procedure | C6.1.3, C8.1, C9.1 | A.5.36 |
-| ☑ | `ISMS-HR-001` | People Security, Awareness and Remote Working Policy and Procedure | T1 | Policy & Procedure | C7.2-C7.3, C8.1 | A.6.1-A.6.8 |
-| ☑ | `ISMS-IAM-001` | Access Control and Identity Management Policy and Procedure | T1 | Policy & Procedure | C8.1 | A.5.15-A.5.18, A.8.2, A.8.5 |
-| ☑ | `ISMS-INC-001` | Cybersecurity Incident Management Policy and Procedure | T1 | Policy & Procedure | C8.1, C10.1-C10.2 | A.5.24-A.5.28, A.6.8 |
-| ☑ | `ISMS-LOG-001` | Logging, Monitoring and Threat Intelligence Policy and Procedure | T1 | Policy & Procedure | C8.1, C9.1 | A.5.7, A.8.15-A.8.17 |
-| ☑ | `ISMS-NET-001` | Network, Endpoint and Malware Security Policy and Procedure | T1 | Policy & Procedure | C8.1 | A.8.1, A.8.7, A.8.20-A.8.23 |
-| ☑ | `ISMS-PHY-001` | Physical and Environmental Security Policy and Procedure | T1 | Policy & Procedure | C8.1, C9.1 | A.7.1-A.7.14 |
-| ☑ | `ISMS-POL-001` | Information Security Policy | T1 | Policy | C5.1-C5.3 | A.5.1-A.5.4 |
-| ☑ | `ISMS-RSK-001` | Information Security Risk Management Policy and Procedure | T1 | Policy & Procedure | C6.1, C8.2-C8.3 | All risk-driven |
-| ☑ | `ISMS-SDL-001` | Secure Development and Change Management Policy and Procedure | T1 | Policy & Procedure | C6.3, C8.1 | A.8.25-A.8.33 |
-| ☑ | `ISMS-TPR-001` | Supplier and Cloud Security Policy and Procedure | T1 | Policy & Procedure | C8.1 | A.5.19-A.5.23 |
-| ☑ | `ISMS-VUL-001` | Vulnerability, Patch and Configuration Management Policy and Procedure | T1 | Policy & Procedure | C8.1, C9.1 | A.8.8-A.8.9, A.8.19 |
+| ☑ | `ISMS-PP-AST-001` | Asset Classification and Handling Policy and Procedure | T1 | Policy & Procedure | C8.1 | A.5.9-A.5.14 |
+| ☑ | `ISMS-PP-BCM-001` | Backup, Business Continuity and Disaster Recovery Policy and Procedure | T1 | Policy & Procedure | C8.1, C9.1 | A.5.29-A.5.30, A.8.13-A.8.14 |
+| ☑ | `ISMS-PP-CMP-001` | Compliance, Internal Audit and Corrective Action Policy and Procedure | T1 | Policy & Procedure | C9.1-C9.3, C10.1-C10.2 | A.5.31-A.5.36 |
+| ☑ | `ISMS-PP-CRY-001` | Cryptography and Key Management Policy and Procedure | T1 | Policy & Procedure | C8.1 | A.8.24 |
+| ☑ | `ISMS-PP-DAT-001` | Data Protection, Retention and Secure Disposal Policy and Procedure | T1 | Policy & Procedure | C4.2, C8.1 | A.5.31-A.5.34, A.8.10-A.8.12 |
+| ☑ | `ISMS-PP-EXC-001` | Security Exception and Risk Acceptance Procedure | T3 | Procedure | C6.1.3, C8.1, C9.1 | A.5.36 |
+| ☑ | `ISMS-PP-HR-001` | People Security, Awareness and Remote Working Policy and Procedure | T1 | Policy & Procedure | C7.2-C7.3, C8.1 | A.6.1-A.6.8 |
+| ☑ | `ISMS-PP-IAM-001` | Access Control and Identity Management Policy and Procedure | T1 | Policy & Procedure | C8.1 | A.5.15-A.5.18, A.8.2, A.8.5 |
+| ☑ | `ISMS-PP-INC-001` | Cybersecurity Incident Management Policy and Procedure | T1 | Policy & Procedure | C8.1, C10.1-C10.2 | A.5.24-A.5.28, A.6.8 |
+| ☑ | `ISMS-PP-LOG-001` | Logging, Monitoring and Threat Intelligence Policy and Procedure | T1 | Policy & Procedure | C8.1, C9.1 | A.5.7, A.8.15-A.8.17 |
+| ☑ | `ISMS-PP-NET-001` | Network, Endpoint and Malware Security Policy and Procedure | T1 | Policy & Procedure | C8.1 | A.8.1, A.8.7, A.8.20-A.8.23 |
+| ☑ | `ISMS-PP-PHY-001` | Physical and Environmental Security Policy and Procedure | T1 | Policy & Procedure | C8.1, C9.1 | A.7.1-A.7.14 |
+| ☑ | `ISMS-PP-POL-001` | Information Security Policy | T1 | Policy | C5.1-C5.3 | A.5.1-A.5.4 |
+| ☑ | `ISMS-PP-RSK-001` | Information Security Risk Management Policy and Procedure | T1 | Policy & Procedure | C6.1, C8.2-C8.3 | All risk-driven |
+| ☑ | `ISMS-PP-SDL-001` | Secure Development and Change Management Policy and Procedure | T1 | Policy & Procedure | C6.3, C8.1 | A.8.25-A.8.33 |
+| ☑ | `ISMS-PP-TPR-001` | Supplier and Cloud Security Policy and Procedure | T1 | Policy & Procedure | C8.1 | A.5.19-A.5.23 |
+| ☑ | `ISMS-PP-VUL-001` | Vulnerability, Patch and Configuration Management Policy and Procedure | T1 | Policy & Procedure | C8.1, C9.1 | A.8.8-A.8.9, A.8.19 |
 
 ## 03 · Information Security Risk Management
 
@@ -450,7 +450,7 @@ Back to the [README](../README.md#isms-template-library).
 | ☑ | `ISMS-BCM-013` | Disaster Recovery Test Record | T4 | Record | C9.1 | A.5.30 |
 | ☑ | `ISMS-BCM-014` | ICT Resilience Assessment | T4 | Assessment | C6.1, C9.1 | A.5.30, A.8.14 |
 | ☑ | `ISMS-BCM-015` | BCP Corrective Action Register | T4 | Register | C10.2 | A.5.29-A.5.30 |
-| ☑ | `ISMS-CAP-001` | Capacity and Resource Management Standard | T2 | Standard | C7.1, C8.1, C9.1 | A.8.6, A.8.14 |
+| ☑ | `ISMS-CPM-001` | Capacity and Resource Management Standard | T2 | Standard | C7.1, C8.1, C9.1 | A.8.6, A.8.14 |
 
 ## 20 · Physical & Environmental Security
 

@@ -412,7 +412,7 @@ The library is a **controlled ISMS toolkit**: separate policies, standards, proc
 
 **By ISMS topic:** 37 categories, laid out as the folders of the toolkit (`00_Document_Control` to `27_Audit_Certification_Pack`), with:
 
-- **02.1 Major ISMS Policies & Procedures**: 17 consolidated documents, one per ISMS domain, that set the requirements and the way to carry them out in one controlled document (from the Information Security Policy to Supplier & Cloud Security)
+- **02.1 Major ISMS Policies & Procedures**: 17 consolidated documents, one per ISMS domain, that set the requirements and the way to carry them out in one controlled document (from the Information Security Policy to Supplier & Cloud Security), with their own ID series `ISMS-PP-<domain>-001` (for example `ISMS-PP-IAM-001`) next to the domain templates (`ISMS-IAM-001` …)
 - the physical-security series in eight sub-categories (20.1 Physical Access Control to 20.8 Physical Security Prevention)
 
 Every template carries:
