@@ -36,16 +36,19 @@
 15. [ISO 9001:2015 tab (Quality Management System)](#iso-90012015-tab-quality-management-system)
 16. [QMS Tools (ISO 9001)](#qms-tools-iso-9001)
    - [ISO 9001 template library](#iso-9001-template-library)
-17. [Reports and exports](#reports-and-exports)
-18. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
-19. [Coming-soon frameworks](#coming-soon-frameworks)
-20. [Mobile and responsive design](#mobile-and-responsive-design)
-21. [Privacy and security](#privacy-and-security)
-22. [How the score is calculated](#how-the-score-is-calculated)
-23. [Status values](#status-values)
-24. [Credits, data sources and licences](#credits-data-sources-and-licences)
-25. [Licence](#licence)
-26. [Disclaimer](#disclaimer)
+17. [ISO/IEC 42001:2023 tab (AI Management System)](#isoiec-420012023-tab-ai-management-system)
+18. [AIMS Tools (ISO 42001)](#aims-tools-iso-42001)
+   - [ISO 42001 template library](#iso-42001-template-library)
+19. [Reports and exports](#reports-and-exports)
+20. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
+21. [Coming-soon frameworks](#coming-soon-frameworks)
+22. [Mobile and responsive design](#mobile-and-responsive-design)
+23. [Privacy and security](#privacy-and-security)
+24. [How the score is calculated](#how-the-score-is-calculated)
+25. [Status values](#status-values)
+26. [Credits, data sources and licences](#credits-data-sources-and-licences)
+27. [Licence](#licence)
+28. [Disclaimer](#disclaimer)
 
 > The short looping animations in this README show how to use each feature, with a caption for every step. They use **demo data** (a fictional "Demo Organisation LLC") and do not show any real organisation's compliance posture.
 
@@ -68,6 +71,7 @@ Four frameworks are fully built today:
 | 🌐 **ISO/IEC 27001:2022** | **30** ISMS clause requirements (clauses 4–10) and **93** Annex A controls in 4 themes, with ISO/IEC 27002:2022 attributes, the 2013 → 2022 transition map, a risk register and a full **ISMS Tools** suite |
 | 💳 **PCI DSS v4.0.1** | **280** requirements in Requirements 1–12 and Appendices A1–A3, flagged as new in v4.0 or carried over, by goal and by who they apply to, with a **PCI DSS Tools** suite: SAQ eligibility wizard, readiness checklist, requirement responses and assessment registers |
 | 🏆 **ISO 9001:2015** (with Amd 1:2024) | **65** quality management system requirements in clauses 4–10, with PDCA phase, quality management principles, documented-information attributes, clause 4.3 applicability, links to the matching ISO 27001 clauses and a full **QMS Tools** suite |
+| 🤖 **ISO/IEC 42001:2023** | **32** AI management system requirements (clauses 4–10) and **38** Annex A AI controls, with AI life-cycle stage, Annex C AI objectives, NIST AI RMF function, AI role and indicative EU AI Act attributes, a Statement of Applicability, AI system impact assessment, links to ISO 27001 and ISO 9001, and a full **AIMS Tools** suite |
 
 NIST CSF, GDPR, SOC 2, UAE PDPL and ADHICS are listed as **coming soon**.
 
@@ -91,14 +95,15 @@ NIST CSF, GDPR, SOC 2, UAE PDPL and ADHICS are listed as **coming soon**.
 | **Landing page** | Animated hero (particle network), rotating framework names, animated counters, and a compliance library grouped by discipline, jurisdiction or type, with filters, search and tilt-on-hover cards |
 | **My frameworks** | Switch each framework on or off in the library; the counters, framework tabs and typed line follow only the frameworks you keep on. Your choice is saved in your browser |
 | **Template library** | Every framework's templates on one page: discipline › framework › category › template tree, breadcrumbs, and search and filters (jurisdiction, tier, type, availability) across all frameworks, linked both ways with each framework's own template tool |
-| **Framework tabs** | One tab per framework. Sub-tabs: Dashboard, Controls, Reports & tools, Overview; plus ISMS Tools, Risks and 2013 → 2022 for ISO 27001, PCI DSS Tools and Risks for PCI DSS, QMS Tools and Risks for ISO 9001, and UAE IA Tools and the V1.0 Original for UAE IA |
+| **Framework tabs** | One tab per framework. Sub-tabs: Dashboard, Controls, Reports & tools, Overview; plus ISMS Tools, Risks and 2013 → 2022 for ISO 27001, PCI DSS Tools and Risks for PCI DSS, QMS Tools and Risks for ISO 9001, AIMS Tools and Risks for ISO 42001, and UAE IA Tools and the V1.0 Original for UAE IA |
 | **Live dashboards** | Compliance gauge, KPI tiles, programme health, status, family, priority, maturity radar, applicability, SoA, heatmap, priority gaps and recent changes. Updates arrive in real time over Server-Sent Events |
-| **Controls explorer** | Family → category → control tree with full-text search and filters for family, status, priority, compliance category, applicability, SoA, ISO 27002 attributes, PCI DSS attributes (v4.0 status, goal, applies to, SAQ A) and ISO 9001 attributes (PDCA phase, quality principles, documented information); CSV export |
+| **Controls explorer** | Family → category → control tree with full-text search and filters for family, status, priority, compliance category, applicability, SoA, ISO 27002 attributes, PCI DSS attributes (v4.0 status, goal, applies to, SAQ A) ISO 9001 attributes (PDCA phase, quality principles, documented information) and ISO 42001 attributes (AI life-cycle stage, AI objectives, NIST AI RMF function, AI role); CSV export |
 | **My assessment** | Your own assessment, saved in your browser only. Edit status, SoA, evidence, owners, notes and action items; save score snapshots; back up and restore as `.json` |
 | **Risk register** | Likelihood × impact register with a 5 × 5 heatmap, treatment, owner, due date and linked controls (ISO 27001) |
 | **ISMS Tools** | Gap assessment, SoA workbench, asset inventory, policies and procedures, evidence register, internal audit, corrective actions, management review, KPIs, and a 482-template ISMS library in four document tiers, each template mapped to clauses and Annex A |
 | **PCI DSS Tools** | SAQ eligibility wizard, readiness checklist, requirement responses (In Place / CCW / N/A / Not Tested / Not in Place), CDE scope, account data discovery, targeted risk analyses, testing schedule, scripts, keys, third parties, policies, evidence requests, compensating controls, remediation, AOC milestones, official resources, and a 112-template PCI DSS library in four document tiers, covering all 280 requirements |
 | **QMS Tools** | Gap assessment of all 65 ISO 9001 requirements, clause 4.3 applicability, context, interested parties, processes, objectives, changes, competence, calibration, documented information, suppliers, design, nonconforming outputs, customer feedback, KPIs, internal audit, management review, corrective action and improvement, and a 111-template ISO 9001 library covering all 65 requirements |
+| **AIMS Tools** | Gap assessment of all 70 ISO 42001 requirements and controls, Statement of Applicability for the 38 Annex A controls, AI roles and intended purpose, interested parties, AI system inventory, AI objectives, AI system impact assessments, changes, competence and AI literacy, documented information, datasets, model releases, AI suppliers, information for users, AI incidents, KPIs, internal audit, management review, corrective action and improvement, and a 96-template ISO 42001 library covering all 70 items |
 | **UAE IA Tools** | A 121-template UAE IA library in four document tiers (policies, standards and methodologies, procedures and plans, records and registers), covering all 188 UAE IA controls, with a pre-filled Statement of Applicability, gap workbook and evidence register |
 | **Reports** | Executive summary, Statement of Applicability (for ISO 9001: applicability under clause 4.3), complete control report, gap and remediation report, and the risk register; as PDF (print), styled Excel or CSV |
 | **Responsive** | Works on desktop, tablet and phone |
@@ -125,9 +130,9 @@ Below the hero, the **Compliance library** lists every framework as a card, grou
 
 | Group by | Groups | Built-in frameworks |
 |---|---|---|
-| **Discipline** (default): what it protects | Information Security & Cyber · Data Protection & Privacy · Payments & Financial Services · Cloud & Service Assurance · Sector-Specific Security · Resilience & Continuity · AI & Emerging Technology · Governance, Risk & Quality | UAE IA, ISO 27001, NIST CSF · GDPR, UAE PDPL · PCI DSS · SOC 2 · ADHICS · ISO 9001 |
-| **Jurisdiction**: where it applies | International · regions (European Union, GCC) · countries, with emirates, states and free zones under their country | ISO 27001, ISO 9001, PCI DSS · GDPR · UAE IA, UAE PDPL, ADHICS (Abu Dhabi) · NIST CSF, SOC 2 |
-| **Type**: how binding it is | Laws & Regulations · Certifiable Standards · Industry & Contractual · Attestation Reports · Frameworks & Guidance | UAE IA, GDPR, UAE PDPL, ADHICS · ISO 27001, ISO 9001 · PCI DSS · SOC 2 · NIST CSF |
+| **Discipline** (default): what it protects | Information Security & Cyber · Data Protection & Privacy · Payments & Financial Services · Cloud & Service Assurance · Sector-Specific Security · Resilience & Continuity · AI & Emerging Technology · Governance, Risk & Quality | UAE IA, ISO 27001, NIST CSF · GDPR, UAE PDPL · PCI DSS · SOC 2 · ADHICS · ISO 42001 · ISO 9001 |
+| **Jurisdiction**: where it applies | International · regions (European Union, GCC) · countries, with emirates, states and free zones under their country | ISO 27001, ISO 9001, ISO 42001, PCI DSS · GDPR · UAE IA, UAE PDPL, ADHICS (Abu Dhabi) · NIST CSF, SOC 2 |
+| **Type**: how binding it is | Laws & Regulations · Certifiable Standards · Industry & Contractual · Attestation Reports · Frameworks & Guidance | UAE IA, GDPR, UAE PDPL, ADHICS · ISO 27001, ISO 9001, ISO 42001 · PCI DSS · SOC 2 · NIST CSF |
 
 Only groups that hold a framework are shown. A row of jump links above the groups takes you to any group and shows how many frameworks it has.
 
@@ -140,6 +145,7 @@ Each framework has a library ID built as `<jurisdiction>-<issuer>-<instrument>-<
 | ISO/IEC 27001:2022 | `int-iso-27001-2022` |
 | PCI DSS v4.0.1 | `int-pcissc-dss-4.0.1` |
 | ISO 9001:2015 | `int-iso-9001-2015` |
+| ISO/IEC 42001:2023 | `int-iso-42001-2023` |
 | NIST CSF 2.0 | `us-nist-csf-2.0` |
 | GDPR | `eu-gdpr-2016-679` |
 | SOC 2 | `us-aicpa-soc2` |
@@ -147,7 +153,7 @@ Each framework has a library ID built as `<jurisdiction>-<issuer>-<instrument>-<
 | UAE PDPL | `ae-fed-pdpl-2021` |
 | ADHICS | `ae-az-doh-adhics` |
 
-A library ID also works as a link: `#/f/int-iso-27001-2022` opens the ISO 27001 tab, and `#/f/qms` opens ISO 9001.
+A library ID also works as a link: `#/f/int-iso-27001-2022` opens the ISO 27001 tab, `#/f/qms` opens ISO 9001 and `#/f/aims` opens ISO 42001.
 
 ### Choose your frameworks
 
@@ -193,9 +199,9 @@ On the page you can:
 - **group by topic or by tier**, and expand or collapse every category
 - **download** a template straight from the list
 
-All templates in the library (ISO 27001, PCI DSS, UAE IA and ISO 9001) are released under the same [MIT License](LICENSE) as the portal. The **📄 Licence** button in each framework's template tool opens it. Where templates reuse third-party control data (ISO 27001 and PCI DSS), the tool also links to the **third-party notices** that those data licences require.
+All templates in the library (ISO 27001, PCI DSS, UAE IA, ISO 9001 and ISO 42001) are released under the same [MIT License](LICENSE) as the portal. The **📄 Licence** button in each framework's template tool opens it. Where templates reuse third-party control data (ISO 27001 and PCI DSS), the tool also links to the **third-party notices** that those data licences require.
 
-Every framework in the library is listed, including those without templates yet, so the tree always shows the whole library. Today four libraries are published: **482 ISO 27001 templates**, **112 PCI DSS v4.0.1 templates**, **121 UAE IA templates** and **111 ISO 9001 templates**. Templates for other frameworks appear here as they are added.
+Every framework in the library is listed, including those without templates yet, so the tree always shows the whole library. Today five libraries are published: **482 ISO 27001 templates**, **112 PCI DSS v4.0.1 templates**, **121 UAE IA templates**, **111 ISO 9001 templates** and **96 ISO 42001 templates**. Templates for other frameworks appear here as they are added.
 
 Each set of templates also stays in its framework's **Tools** tab, and the two link to each other: **Open in ISO 27001 tools →** from the library, and **📚 All frameworks** or the *Template library* note from the framework's template tool.
 
@@ -220,7 +226,7 @@ Every framework page follows the same layout, so once you know one tab you know 
 - **Header:** icon, name, status pill (Live / Coming soon), category, jurisdiction, version and last-updated date.
 - **Data source switch:** 🌐 **Live portal** or ✏️ **My assessment** (see the next section).
 - **Live indicator:** shows "Live updates on" while the real-time connection is active. When the published data changes, the dashboard refreshes by itself.
-- **Scope switch:** view *All* controls or one group. For UAE IA the groups are *Management* and *Technical*; for ISO 27001 they are *ISMS clauses* and *Annex A*; for ISO 9001 they are *Management system* (clauses 4–7, 9–10) and *Operation* (clause 8).
+- **Scope switch:** view *All* controls or one group. For UAE IA the groups are *Management* and *Technical*; for ISO 27001 they are *ISMS clauses* and *Annex A*; for ISO 9001 they are *Management system* (clauses 4–7, 9–10) and *Operation* (clause 8); for ISO 42001 they are *AIMS clauses* and *Annex A*.
 - **Sub-tabs:**
 
 | Sub-tab | What it shows |
@@ -229,7 +235,8 @@ Every framework page follows the same layout, so once you know one tab you know 
 | 🧾 Controls | Searchable controls explorer (*Requirements* for ISO 9001) |
 | 🧰 ISMS Tools | ISO 27001 toolkit (ISO 27001 only) |
 | 🧰 QMS Tools | ISO 9001 toolkit (ISO 9001 only) |
-| ⚠️ Risks | Risk register with heatmap (ISO 27001, PCI DSS and ISO 9001) |
+| 🧰 AIMS Tools | ISO 42001 toolkit (ISO 42001 only) |
+| ⚠️ Risks | Risk register with heatmap (ISO 27001, PCI DSS, ISO 9001 and ISO 42001) |
 | 🔁 2013 → 2022 | Transition mapping (ISO 27001 only) |
 | 📑 Reports & tools | Reports, exports, backup & restore |
 | 📘 Overview | Description of the framework |
@@ -722,6 +729,81 @@ The full catalogue is in **[docs/iso9001-template-library.md](docs/iso9001-templ
 
 ---
 
+## ISO/IEC 42001:2023 tab (AI Management System)
+
+The **🤖 ISO 42001** tab covers **ISO/IEC 42001:2023**, the international standard for an artificial intelligence management system (AIMS). It applies to any organisation that develops, provides or uses AI systems.
+
+![Animated walkthrough: the ISO 42001 dashboard and AI attributes, an Annex A control with its links, the AIMS Tools and the ISO 42001 template library](docs/animations/iso42001.webp)
+
+- **70 items:** 32 requirements in clauses 4–10 and the 38 reference controls of Annex A.
+
+| Part | Items | What it covers |
+|---|---|---|
+| 4 Context | 4 | Issues, the organisation's AI roles and intended purpose, interested parties, scope |
+| 5 Leadership | 3 | Leadership and commitment, AI policy, roles |
+| 6 Planning | 6 | AI risk assessment, risk treatment and Statement of Applicability, **AI system impact assessment**, AI objectives, changes |
+| 7 Support | 7 | Resources, competence, awareness, communication, documented information |
+| 8 Operation | 4 | Operational control, performing AI risk assessment, risk treatment and impact assessment |
+| 9 Performance evaluation | 6 | Monitoring, internal audit, management review |
+| 10 Improvement | 2 | Continual improvement, nonconformity and corrective action |
+| Annex A | 38 | AI policies (A.2), internal organisation (A.3), resources (A.4), impact assessment (A.5), AI system life cycle (A.6), data (A.7), information for interested parties (A.8), use of AI systems (A.9), third parties and customers (A.10) |
+
+- Each item has a plain-language description, implementation guidance, expected evidence and a gap question.
+- **Scope switch:** *AIMS clauses* or *Annex A*.
+- **AI attributes** on the dashboard (one chart each) and as explorer filters:
+  - the **AI system life-cycle stage** (inception, design and development, verification and validation, deployment, operation and monitoring, re-evaluation and retirement, or governance across all stages)
+  - the **AI objectives** of Annex C (accountability, AI expertise, data quality, environmental impact, fairness, maintainability, privacy, robustness, safety, security, transparency and explainability)
+  - the **NIST AI RMF function** (Govern, Map, Measure, Manage)
+  - the **AI role** it matters most to (developers and providers, users and deployers, providers supplying customers, or all)
+  - for many items, an **indicative EU AI Act article**. This is an orientation aid, not a legal mapping.
+  - clause requirements also show their **PDCA phase** and the **documented information** they require
+- **Statement of Applicability (6.1.3):** as in ISO 27001, Annex A controls are selected through AI risk treatment and recorded with a justification.
+- **Links to ISO 27001 and ISO 9001:** each shared clause links to the same clause in both tabs, and Annex A controls link to related ISO 27001 controls (for example A.6.2.8 event logs to 8.15 logging). Every item has its own link, such as `#/f/iso42001/c:A.5.4`.
+- **Risks** and **My assessment** work as they do for ISO 27001.
+
+> The tab is built on ISO/IEC 42001:2023, the first edition. If your certification body works with a later edition or amendment, check the changes with them.
+
+---
+
+## AIMS Tools (ISO 42001)
+
+The **🧰 AIMS Tools** sub-tab groups 22 tools by **Plan → Support → Operate → Check → Act**, ending with the template library.
+
+| Phase | Tools |
+|---|---|
+| **Plan** | 📋 AIMS gap assessment (70 questions) · ✅ Statement of Applicability (38 Annex A controls, with maturity) · context, AI roles and intended purpose · interested parties · AI system inventory (with indicative EU AI Act category) · AI objectives · AI risk register · AI system impact assessments · planning of changes (6.3) |
+| **Support** | Competence and AI literacy · documented information, pre-filled with every document and record ISO 42001 asks for |
+| **Operate** | Datasets (A.7) · model releases: verification, validation and deployment (A.6) · AI suppliers and third parties (A.10) · information for users and interested parties (A.8) · AI incidents and concerns |
+| **Check** | Monitoring of the AIMS and AI systems (9.1) · internal audit programme (9.2) · management review, with every required input (9.3) |
+| **Act** | Nonconformity & corrective action (10.2) · continual improvement (10.1) |
+
+An AI incident or concern raises a **corrective action** in one click. Every register supports add, edit, delete, search, CSV import and export, and a PDF report.
+
+### ISO 42001 template library
+
+The **📦 ISO 42001 template library** is a documentation toolkit for an AIMS. It has **96 templates**, all ready to download, and together they map to all 70 ISO 42001 requirements and controls. You find it in the AIMS Tools tab and in the [Template library](#template-library) under *AI & Emerging Technology*.
+
+| Tier | Documents | Templates | Examples |
+|---|---|---|---|
+| **1** | AIMS Manual & Policies | 2 | AI Management System Manual, AI Policy |
+| **2** | Standards & Methodologies | 11 | AI Risk Assessment Methodology, Responsible AI Development Standard, Acceptable Use of AI Tools, AI Event Logging Standard |
+| **3** | Procedures & Plans | 19 | AI System Impact Assessment, AI System Development Life Cycle, Data Management for AI, Human Oversight Plan, AI Incident Communication Plan |
+| **4** | Records, Registers & Forms | 64 | AI System Inventory, Intended Purpose Statement, Impact Assessment Report, Fairness and Bias Worksheet, Verification and Validation Report, AI Supplier Due Diligence Questionnaire |
+
+The 15 categories follow the clauses and Annex A areas, from **4 · Context, AI Roles & AIMS Scope** to **10 · Improvement & Corrective Action**, plus **Assessment, Mappings & Certification**. That category holds pre-filled workbooks:
+
+- the **gap assessment** of all 70 requirements and controls
+- the **mandatory documented information checklist**
+- an **implementation plan** and a **certification readiness checklist**
+- an **integrated management system map** of ISO/IEC 42001, ISO/IEC 27001 and ISO 9001, and an Annex A map to ISO/IEC 27001
+- indicative **EU AI Act** and **NIST AI RMF** orientation maps
+
+The pre-filled **Statement of Applicability** workbook for the 38 Annex A controls is in the AI risk category. Every template carries a **template ID** (such as `AIMS-IMP-003`), its type and tier, and the **ISO 42001 requirements and controls** it supports (search `A.5.4` to find the fairness templates). Replace the `[placeholders]` with your organisation's details.
+
+The full catalogue is in **[docs/iso42001-template-library.md](docs/iso42001-template-library.md)**.
+
+---
+
 ## Reports and exports
 
 The **📑 Reports & tools** sub-tab offers:
@@ -806,8 +888,9 @@ Imports and restores also recognise common synonyms (*Yes / Partial / No / N/A /
 - **ISO/IEC 27001:2022 dataset:** control titles, paraphrased descriptions, ISO/IEC 27002:2022 attributes. Clause and control descriptions are based on the MIT-licensed [MCP-Server-for-ISO27001](https://github.com/sushegaad/MCP-Server-for-ISO27001) by Hemant Naik.
 - **PCI DSS v4.0.1 requirements:** requirement numbering and statements from the BSD-3-Clause [ComplianceAsCode](https://github.com/ComplianceAsCode/content) control file. The readiness checklist, SAQ wizard, tool text and the PCI DSS template library are original; the templates quote only the short requirement statements of that control file. The official standard and SAQs can be downloaded free from the [PCI Security Standards Council](https://www.pcisecuritystandards.org/document_library/); this portal is not affiliated with PCI SSC.
 - **ISO 9001:2015 requirements:** the requirement descriptions, guidance, gap questions, QMS Tools and the ISO 9001 template library are original paraphrases written for self-assessment, with no text from the standard. 
+- **ISO/IEC 42001:2023 requirements and controls:** the descriptions, guidance, gap questions, AIMS Tools and the ISO 42001 template library are original paraphrases written for self-assessment, with no text from the standard. EU AI Act and NIST AI RMF links are indicative orientation aids. 
 - **Charts:** [Chart.js](https://www.chartjs.org/) (MIT).
-**ISO copyright:** ISO/IEC 27001, ISO/IEC 27002 and ISO 9001 are copyrighted by ISO and IEC. This portal contains only control identifiers, titles and paraphrased descriptions, never the normative text of the standards. Buy the official standards from [iso.org](https://www.iso.org/standard/27001) or your national standards body.
+**ISO copyright:** ISO/IEC 27001, ISO/IEC 27002, ISO 9001 and ISO/IEC 42001 are copyrighted by ISO and IEC. This portal contains only control identifiers, titles and paraphrased descriptions, never the normative text of the standards. Buy the official standards from [iso.org](https://www.iso.org/standard/27001) or your national standards body.
 
 ---
 
