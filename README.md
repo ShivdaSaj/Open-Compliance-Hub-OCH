@@ -10,7 +10,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![GitHub repo](https://img.shields.io/badge/GitHub-Open--Compliance--Hub--OCH-181717?logo=github)](https://github.com/ShivdaSaj/Open-Compliance-Hub-OCH)
 
-![Animated walkthrough: landing page, library filters and opening a framework](docs/animations/landing.webp)
+![Animated walkthrough: landing page, grouping the library by discipline, jurisdiction and type, filters and the breadcrumb](docs/animations/landing.webp)
 
 </div>
 
@@ -82,7 +82,7 @@ NIST CSF, GDPR, SOC 2, UAE PDPL and ADHICS are listed as **coming soon**.
 
 | Area | Highlights |
 |---|---|
-| **Landing page** | Animated hero (particle network), rotating framework names, animated counters, searchable and filterable compliance library with tilt-on-hover cards |
+| **Landing page** | Animated hero (particle network), rotating framework names, animated counters, and a compliance library grouped by discipline, jurisdiction or type, with filters, search and tilt-on-hover cards |
 | **My frameworks** | Switch each framework on or off in the library; the counters, framework tabs and typed line follow only the frameworks you keep on. Your choice is saved in your browser |
 | **Framework tabs** | One tab per framework. Sub-tabs: Dashboard, Controls, Reports & tools, Overview; plus ISMS Tools, Risks and 2013 → 2022 for ISO 27001, PCI DSS Tools and Risks for PCI DSS, and the V1.0 Original for UAE IA |
 | **Live dashboards** | Compliance gauge, KPI tiles, programme health, status, family, priority, maturity radar, applicability, SoA, heatmap, priority gaps and recent changes. Updates arrive in real time over Server-Sent Events |
@@ -104,14 +104,38 @@ The landing page opens with an animated hero:
 - a typewriter line that cycles through the framework names ("Track compliance for ISO/IEC 27001…")
 - animated counters for frameworks, live frameworks, controls tracked and the average score
 
-Below the hero, the **Compliance library** lists every framework as a card. Each card shows:
+Below the hero, the **Compliance library** lists every framework as a card, grouped so the library stays easy to browse as it grows. Each card shows:
 
 - the framework's icon, name and short description
+- its issuer and library ID (for example *ISO/IEC · `int-iso-27001-2022`*)
 - its live score ring
-- its status and region
+- its status, category and jurisdiction
 - its control count
 
-Filter the cards by type (Regulation, Standard, Framework), by status (Live, Coming soon), by your selection (My frameworks, Switched off), or by a free-text search.
+**Group by** one of three trees, or show all cards in one list:
+
+| Group by | Groups | Built-in frameworks |
+|---|---|---|
+| **Discipline** (default): what it protects | Information Security & Cyber · Data Protection & Privacy · Payments & Financial Services · Cloud & Service Assurance · Sector-Specific Security · Resilience & Continuity · AI & Emerging Technology · Governance, Risk & Quality | UAE IA, ISO 27001, NIST CSF · GDPR, UAE PDPL · PCI DSS · SOC 2 · ADHICS |
+| **Jurisdiction**: where it applies | International · regions (European Union, GCC) · countries, with emirates, states and free zones under their country | ISO 27001, PCI DSS · GDPR · UAE IA, UAE PDPL, ADHICS (Abu Dhabi) · NIST CSF, SOC 2 |
+| **Type**: how binding it is | Laws & Regulations · Certifiable Standards · Industry & Contractual · Attestation Reports · Frameworks & Guidance | UAE IA, GDPR, UAE PDPL, ADHICS · ISO 27001 · PCI DSS · SOC 2 · NIST CSF |
+
+Only groups that hold a framework are shown. A row of jump links above the groups takes you to any group and shows how many frameworks it has.
+
+Narrow the library with the filters (discipline, jurisdiction, type, sector and status: Live, Coming soon, My frameworks, Switched off) or a search over name, issuer and library ID. A framework for *All sectors* counts for every sector you pick. Your grouping and filters are saved in your browser.
+
+Each framework has a library ID built as `<jurisdiction>-<issuer>-<instrument>-<version>`, with ISO 3166 codes for the jurisdiction (`int` for international, `ae-az` for Abu Dhabi):
+
+| Framework | Library ID |
+|---|---|
+| ISO/IEC 27001:2022 | `int-iso-27001-2022` |
+| PCI DSS v4.0.1 | `int-pcissc-dss-4.0.1` |
+| NIST CSF 2.0 | `us-nist-csf-2.0` |
+| GDPR | `eu-gdpr-2016-679` |
+| SOC 2 | `us-aicpa-soc2` |
+| UAE IA | `ae-tdra-ia-1.1` |
+| UAE PDPL | `ae-fed-pdpl-2021` |
+| ADHICS | `ae-az-doh-adhics` |
 
 ### Choose your frameworks
 
@@ -130,7 +154,7 @@ When you switch a framework off:
 - the framework disappears from the tab bar at the top, and from the typed line in the hero
 - a note under the counters, such as *"Showing your 5 of 8 frameworks · 3 switched off"*, has a **Switch all on** link to undo everything
 
-Use the **My frameworks** and **Switched off** filters to see each group. Your selection is saved in your browser only, stays after a reload, and does not change what anyone else sees.
+Pick **My frameworks** or **Switched off** in the status filter to see each group. Your selection is saved in your browser only, stays after a reload, and does not change what anyone else sees.
 
 ---
 
@@ -138,7 +162,8 @@ Use the **My frameworks** and **Switched off** filters to see each group. Your s
 
 Every framework page follows the same layout, so once you know one tab you know them all:
 
-- **Header:** icon, name, status pill (Live / Coming soon), category, region, version and last-updated date.
+- **Breadcrumb:** *Library › discipline › type › jurisdiction › name*, for example *Library › Sector-Specific Security › Laws & Regulations › Abu Dhabi, United Arab Emirates › ADHICS*. Each step opens the library grouped that way, at that group.
+- **Header:** icon, name, status pill (Live / Coming soon), category, jurisdiction, version and last-updated date.
 - **Data source switch:** 🌐 **Live portal** or ✏️ **My assessment** (see the next section).
 - **Live indicator:** shows "Live updates on" while the real-time connection is active. When the published data changes, the dashboard refreshes by itself.
 - **Scope switch:** view *All* controls or one group. For UAE IA the groups are *Management* and *Technical*; for ISO 27001 they are *ISMS clauses* and *Annex A*.
