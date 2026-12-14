@@ -45,16 +45,19 @@
 21. [GDPR tab](#gdpr-tab)
 22. [GDPR Tools](#gdpr-tools)
    - [GDPR template library](#gdpr-template-library)
-23. [Reports and exports](#reports-and-exports)
-24. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
-25. [Coming-soon frameworks](#coming-soon-frameworks)
-26. [Mobile and responsive design](#mobile-and-responsive-design)
-27. [Privacy and security](#privacy-and-security)
-28. [How the score is calculated](#how-the-score-is-calculated)
-29. [Status values](#status-values)
-30. [Credits, data sources and licences](#credits-data-sources-and-licences)
-31. [Licence](#licence)
-32. [Disclaimer](#disclaimer)
+23. [UAE PDPL tab](#uae-pdpl-tab)
+24. [UAE PDPL Tools](#uae-pdpl-tools)
+   - [UAE PDPL template library](#uae-pdpl-template-library)
+25. [Reports and exports](#reports-and-exports)
+26. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
+27. [Coming-soon frameworks](#coming-soon-frameworks)
+28. [Mobile and responsive design](#mobile-and-responsive-design)
+29. [Privacy and security](#privacy-and-security)
+30. [How the score is calculated](#how-the-score-is-calculated)
+31. [Status values](#status-values)
+32. [Credits, data sources and licences](#credits-data-sources-and-licences)
+33. [Licence](#licence)
+34. [Disclaimer](#disclaimer)
 
 > The short looping animations in this README show how to use each feature, with a caption for every step. They use **demo data** (a fictional "Demo Organisation LLC") and do not show any real organisation's compliance posture.
 
@@ -80,8 +83,9 @@ Seven frameworks are fully built today:
 | 🤖 **ISO/IEC 42001:2023** | **32** AI management system requirements (clauses 4–10) and **38** Annex A AI controls, with AI life-cycle stage, Annex C AI objectives, NIST AI RMF function, AI role and indicative EU AI Act attributes, a Statement of Applicability, AI system impact assessment, links to ISO 27001 and ISO 9001, and a full **AIMS Tools** suite |
 | 🏛️ **NIST CSF 2.0** | **106** subcategories in 22 categories and 6 functions (Govern, Identify, Protect, Detect, Respond, Recover), with NIST's outcome statements and implementation examples, Organizational Profile (current and target Tier), the CSF 1.1 → 2.0 transition map, links to ISO 27001 and a full **CSF Tools** suite |
 | 🇪🇺 **GDPR** | **60** requirements of Regulation (EU) 2016/679 in 16 sections and 6 chapters (scope, principles, lawful bases, rights, controller and processor duties, security and breaches, DPIAs, the DPO, transfers, employment and research), each with the text of the article and a link to the official text, points to check, the Art. 83 fine tier, links to ISO 27001 and ISO 42001, and a full **GDPR Tools** suite with legal deadlines |
+| 🔐 **UAE PDPL** | **65** requirements of Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data in 14 sections and 7 areas (scope, lawful processing and consent, controller and processor duties, rights, security and impact assessment, cross-border transfers, the UAE Data Office), each with the text of the article in English, points to check, a comparison with the GDPR, the status of the Executive Regulations, links to the GDPR and ISO 27001, and a full **UAE PDPL Tools** suite |
 
-SOC 2, UAE PDPL and ADHICS are listed as **coming soon**.
+SOC 2 and ADHICS are listed as **coming soon**.
 
 ---
 
@@ -103,9 +107,9 @@ SOC 2, UAE PDPL and ADHICS are listed as **coming soon**.
 | **Landing page** | Animated hero (particle network), rotating framework names, animated counters, and a compliance library grouped by discipline, jurisdiction or type, with filters, search and tilt-on-hover cards |
 | **My frameworks** | Switch each framework on or off in the library; the counters, framework tabs and typed line follow only the frameworks you keep on. Your choice is saved in your browser |
 | **Template library** | Every framework's templates on one page: discipline › framework › category › template tree, breadcrumbs, and search and filters (jurisdiction, tier, type, availability) across all frameworks, linked both ways with each framework's own template tool |
-| **Framework tabs** | One tab per framework. Sub-tabs: Dashboard, Controls, Reports & tools, Overview; plus ISMS Tools, Risks and 2013 → 2022 for ISO 27001, PCI DSS Tools and Risks for PCI DSS, QMS Tools and Risks for ISO 9001, AIMS Tools and Risks for ISO 42001, CSF Tools, Risks and 1.1 → 2.0 for NIST CSF, GDPR Tools and Risks for GDPR, and UAE IA Tools and the V1.0 Original for UAE IA |
+| **Framework tabs** | One tab per framework. Sub-tabs: Dashboard, Controls, Reports & tools, Overview; plus ISMS Tools, Risks and 2013 → 2022 for ISO 27001, PCI DSS Tools and Risks for PCI DSS, QMS Tools and Risks for ISO 9001, AIMS Tools and Risks for ISO 42001, CSF Tools, Risks and 1.1 → 2.0 for NIST CSF, GDPR Tools and Risks for GDPR, UAE PDPL Tools and Risks for UAE PDPL, and UAE IA Tools and the V1.0 Original for UAE IA |
 | **Live dashboards** | Compliance gauge, KPI tiles, programme health, status, family, priority, maturity radar, applicability, SoA, heatmap, priority gaps and recent changes. Updates arrive in real time over Server-Sent Events |
-| **Controls explorer** | Family → category → control tree with full-text search and filters for family, status, priority, compliance category, applicability, SoA, ISO 27002 attributes, PCI DSS attributes (v4.0 status, goal, applies to, SAQ A) ISO 9001 attributes (PDCA phase, quality principles, documented information) and ISO 42001 attributes (AI life-cycle stage, AI objectives, NIST AI RMF function, AI role) NIST CSF attributes (change from CSF 1.1, risk party, ISO 27001 theme) and GDPR attributes (applies to, Art. 5 principles, documentation, fine tier); CSV export |
+| **Controls explorer** | Family → category → control tree with full-text search and filters for family, status, priority, compliance category, applicability, SoA, ISO 27002 attributes, PCI DSS attributes (v4.0 status, goal, applies to, SAQ A) ISO 9001 attributes (PDCA phase, quality principles, documented information) and ISO 42001 attributes (AI life-cycle stage, AI objectives, NIST AI RMF function, AI role) NIST CSF attributes (change from CSF 1.1, risk party, ISO 27001 theme) GDPR attributes (applies to, Art. 5 principles, documentation, fine tier) and UAE PDPL attributes (role, Art. 5 controls, documentation, comparison with the GDPR, Executive Regulations); CSV export |
 | **My assessment** | Your own assessment, saved in your browser only. Edit status, SoA, evidence, owners, notes and action items; save score snapshots; back up and restore as `.json` |
 | **Risk register** | Likelihood × impact register with a 5 × 5 heatmap, treatment, owner, due date and linked controls (ISO 27001) |
 | **ISMS Tools** | Gap assessment, SoA workbench, asset inventory, policies and procedures, evidence register, internal audit, corrective actions, management review, KPIs, and a 482-template ISMS library in four document tiers, each template mapped to clauses and Annex A |
@@ -114,8 +118,9 @@ SOC 2, UAE PDPL and ADHICS are listed as **coming soon**.
 | **AIMS Tools** | Gap assessment of all 70 ISO 42001 requirements and controls, Statement of Applicability for the 38 Annex A controls, AI roles and intended purpose, interested parties, AI system inventory, AI objectives, AI system impact assessments, changes, competence and AI literacy, documented information, datasets, model releases, AI suppliers, information for users, AI incidents, KPIs, internal audit, management review, corrective action and improvement, and a 96-template ISO 42001 library covering all 70 items |
 | **CSF Tools** | Self-assessment of all 106 NIST CSF 2.0 subcategories, Organizational Profile with current and target Tier per subcategory, Implementation Tiers, organizational context, legal requirements, risk appetite, roles, policies, oversight, supplier risk (C-SCRM), assets, threats, vulnerabilities, risks, changes, access reviews, training, backups, platform baselines, resilience, monitoring, incidents, communications, exercises, an action plan, and a 91-template NIST CSF library covering all 106 subcategories |
 | **GDPR Tools** | Gap assessment of all 60 GDPR requirements, applicability and maturity, privacy roles and the DPO, policies, training, supervisory authority and government requests, record of processing activities (Art. 30), legal bases and legitimate interests assessments, consent, privacy notices, retention, data subject requests with the one-month deadline (Art. 12(3)), automated decisions, DPIAs, privacy by design, security measures (Art. 32), processors and joint controllers, international transfers and TIAs, personal data breaches with the 72-hour deadline (Art. 33), audits, an action plan, and a 104-template GDPR library covering all 60 requirements |
+| **UAE PDPL Tools** | Gap assessment of all 65 UAE PDPL requirements, applicability and maturity, scope (free zones and sector laws), privacy roles and the DPO, policies, training, the UAE Data Office and grievances (30 days, Art. 25), record of personal data, processing grounds, consent, privacy notices, retention, rights requests and breaches on internal targets you can change (30 days, 72 hours), automated decisions, impact assessments, privacy by design, security measures, processors, cross-border transfers, audits, Executive Regulations readiness, an action plan, and a 96-template UAE PDPL library covering all 65 requirements |
 | **UAE IA Tools** | A 121-template UAE IA library in four document tiers (policies, standards and methodologies, procedures and plans, records and registers), covering all 188 UAE IA controls, with a pre-filled Statement of Applicability, gap workbook and evidence register |
-| **Reports** | Executive summary, Statement of Applicability (for ISO 9001: applicability under clause 4.3; for NIST CSF: the Organizational Profile; for GDPR: the applicability of GDPR requirements), complete control report, gap and remediation report, and the risk register; as PDF (print), styled Excel or CSV |
+| **Reports** | Executive summary, Statement of Applicability (for ISO 9001: applicability under clause 4.3; for NIST CSF: the Organizational Profile; for GDPR and UAE PDPL: the applicability of their requirements), complete control report, gap and remediation report, and the risk register; as PDF (print), styled Excel or CSV |
 | **Responsive** | Works on desktop, tablet and phone |
 
 ---
@@ -163,7 +168,7 @@ Each framework has a library ID built as `<jurisdiction>-<issuer>-<instrument>-<
 | UAE PDPL | `ae-fed-pdpl-2021` |
 | ADHICS | `ae-az-doh-adhics` |
 
-A library ID also works as a link: `#/f/int-iso-27001-2022` opens the ISO 27001 tab, `#/f/qms` opens ISO 9001, `#/f/aims` opens ISO 42001, `#/f/csf` opens NIST CSF and `#/f/eu-gdpr` opens GDPR.
+A library ID also works as a link: `#/f/int-iso-27001-2022` opens the ISO 27001 tab, `#/f/qms` opens ISO 9001, `#/f/aims` opens ISO 42001, `#/f/csf` opens NIST CSF, `#/f/eu-gdpr` opens GDPR and `#/f/pdpl` opens UAE PDPL.
 
 ### Choose your frameworks
 
@@ -209,9 +214,9 @@ On the page you can:
 - **group by topic or by tier**, and expand or collapse every category
 - **download** a template straight from the list
 
-All templates in the library (ISO 27001, PCI DSS, UAE IA, ISO 9001, ISO 42001, NIST CSF and GDPR) are released under the same [MIT License](LICENSE) as the portal. The **📄 Licence** button in each framework's template tool opens it. Where templates reuse third-party control data (ISO 27001 and PCI DSS), the tool also links to the **third-party notices** that those data licences require.
+All templates in the library (ISO 27001, PCI DSS, UAE IA, ISO 9001, ISO 42001, NIST CSF, GDPR and UAE PDPL) are released under the same [MIT License](LICENSE) as the portal. The **📄 Licence** button in each framework's template tool opens it. Where templates reuse third-party control data (ISO 27001 and PCI DSS), the tool also links to the **third-party notices** that those data licences require.
 
-Every framework in the library is listed, including those without templates yet, so the tree always shows the whole library. Today seven libraries are published: **482 ISO 27001 templates**, **112 PCI DSS v4.0.1 templates**, **121 UAE IA templates**, **111 ISO 9001 templates**, **96 ISO 42001 templates**, **91 NIST CSF templates** and **104 GDPR templates**. Templates for other frameworks appear here as they are added.
+Every framework in the library is listed, including those without templates yet, so the tree always shows the whole library. Today eight libraries are published: **482 ISO 27001 templates**, **112 PCI DSS v4.0.1 templates**, **121 UAE IA templates**, **111 ISO 9001 templates**, **96 ISO 42001 templates**, **91 NIST CSF templates**, **104 GDPR templates** and **96 UAE PDPL templates**. Templates for other frameworks appear here as they are added.
 
 Each set of templates also stays in its framework's **Tools** tab, and the two link to each other: **Open in ISO 27001 tools →** from the library, and **📚 All frameworks** or the *Template library* note from the framework's template tool.
 
@@ -242,13 +247,14 @@ Every framework page follows the same layout, so once you know one tab you know 
 | Sub-tab | What it shows |
 |---|---|
 | 📊 Dashboard | KPIs and charts for the selected scope |
-| 🧾 Controls | Searchable controls explorer (*Requirements* for ISO 9001 and GDPR, *Subcategories* for NIST CSF) |
+| 🧾 Controls | Searchable controls explorer (*Requirements* for ISO 9001, GDPR and UAE PDPL, *Subcategories* for NIST CSF) |
 | 🧰 ISMS Tools | ISO 27001 toolkit (ISO 27001 only) |
 | 🧰 QMS Tools | ISO 9001 toolkit (ISO 9001 only) |
 | 🧰 AIMS Tools | ISO 42001 toolkit (ISO 42001 only) |
 | 🧰 CSF Tools | NIST CSF toolkit (NIST CSF only) |
 | 🧰 GDPR Tools | GDPR toolkit (GDPR only) |
-| ⚠️ Risks | Risk register with heatmap (ISO 27001, PCI DSS, ISO 9001, ISO 42001, NIST CSF and GDPR) |
+| 🧰 UAE PDPL Tools | UAE PDPL toolkit (UAE PDPL only) |
+| ⚠️ Risks | Risk register with heatmap (ISO 27001, PCI DSS, ISO 9001, ISO 42001, NIST CSF, GDPR and UAE PDPL) |
 | 🔁 2013 → 2022 / 1.1 → 2.0 | Transition mapping (ISO 27001 and NIST CSF) |
 | 📑 Reports & tools | Reports, exports, backup & restore |
 | 📘 Overview | Description of the framework |
@@ -993,6 +999,82 @@ The full catalogue is in **[docs/gdpr-template-library.md](docs/gdpr-template-li
 
 ---
 
+## UAE PDPL tab
+
+The **🔐 UAE PDPL** tab covers the UAE **Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data**. It has been in force since 2 January 2022 and applies to processing of personal data of people who live or have a place of business in the UAE, and to controllers and processors in the UAE. It does not apply where another law already governs the data, such as government data, health and banking data under their own laws, and free zones with their own data protection law (DIFC, ADGM).
+
+![Animated walkthrough: the UAE PDPL dashboard and attributes, a requirement with the text of the article and its points to check, the rights request register with its 30-day internal target, the breach register with its 72-hour internal target and the UAE PDPL template library](docs/animations/uaepdpl.webp)
+
+- **65 requirements** that an organisation can be assessed against, in 14 sections and 7 areas. Articles that only define terms, give powers to the Cabinet or bring the law into force are explained in the overview instead. Where one article holds separate duties, it is split, so each Art. 5 control and each processor duty in Art. 8 is its own requirement:
+
+| Area | Sections | Requirements | What it covers |
+|---|---|---|---|
+| Scope | 1 | 3 | Who and what the law applies to, exclusions, cases where the Office may exempt |
+| Lawful processing | 2 | 10 | The 11 cases where consent is not needed (Art. 4), conditions for consent (Art. 6), the seven processing controls (Art. 5) |
+| Controller and processor | 4 | 25 | Controller duties, processor duties, breach reporting, the data protection officer |
+| Rights of the data subject | 3 | 15 | Information, portability, correction and erasure, restriction, stopping processing, automated decisions, complaints |
+| Security and impact assessment | 2 | 7 | Security of processing, impact assessments |
+| Cross-border transfers | 1 | 2 | Transfers to countries with adequate protection, and transfers without it |
+| The Office and transition | 1 | 3 | Grievances against the Office's decisions, the regularisation period |
+
+- Each requirement shows the **text of the article** (folded by default) in the hub's English working translation of the authentic Arabic text, a plain-language summary, **points to check** (such as the six items a breach report to the Office must contain), implementation guidance, expected evidence, a gap question and a link to the law on the official UAE Legislation portal.
+- **UAE PDPL attributes** on the dashboard (one chart each) and as explorer filters:
+  - **role**: controller, processor or both
+  - **Art. 5 controls**: the processing control the requirement serves
+  - **documentation**: the kind of evidence it produces
+  - **compared with the GDPR**: close to the GDPR (47), different (11), narrower (3) or no direct equivalent (4)
+  - **Executive Regulations**: set out in the Decree-Law (56) or with details left to the Executive Regulations (9)
+- **Applicability:** decide which requirements apply to you and why, with a maturity rating for each.
+- **Links to the GDPR and ISO 27001:** each requirement links to the related GDPR articles and ISO/IEC 27001:2022 controls, so an organisation that already works to the GDPR can see what carries over. These links are indicative. Every requirement has its own link, such as `#/f/uaepdpl/c:Art.9(1)`.
+- **Risks** and **My assessment** work as they do for ISO 27001.
+
+> The Executive Regulations (Art. 28) and the Cabinet decision on violations and penalties (Art. 26) had not been issued when the tab was built (December 2026). The overview explains what they will settle, and the tab will be updated when they are issued. The English text is the hub's working translation; the Arabic text is the authentic version.
+
+---
+
+## UAE PDPL Tools
+
+The **🧰 UAE PDPL Tools** sub-tab groups 24 tools into seven areas, plus the template library. They cover the records and evidence the Decree-Law expects you to keep, and they share their structure with the GDPR Tools, so one organisation can run both.
+
+| Area | Tools |
+|---|---|
+| **Governance** | 🧭 UAE PDPL gap assessment (65 questions in 14 sections) · ✅ applicability and maturity · scope (entities, free zones, sector laws) · privacy roles and the DPO · policies and procedures · awareness and training · the UAE Data Office and grievances |
+| **Records and lawful processing** | 📒 Record of personal data (Art. 7(4), 8(7)) · processing grounds (Art. 4) and purpose checks · consent mechanisms · privacy notices · retention schedule |
+| **Data subject rights** | 📨 Rights requests · automated decisions and profiling (Art. 18) |
+| **Risk, design and security** | Impact assessment register (Art. 21) · privacy by design reviews · security measures (Art. 20) · privacy risk register |
+| **Processors and transfers** | Processors and sub-processors (Art. 8) · cross-border transfers (Art. 22, 23) |
+| **Breaches** | 🚨 Personal data breach register |
+| **Monitor and improve** | Monitoring and audits · Executive Regulations readiness · action plan |
+
+- **Deadlines:** the Decree-Law does not yet set a response time for rights requests or a period for reporting a breach; it leaves them to the Executive Regulations. Until they are issued, the registers use **internal targets** you can change: **30 days** from receipt for a rights request, and **72 hours** from awareness for reporting a breach to the UAE Data Office, shown as *not required* when the breach has no effect on privacy. The grievance register counts down the **30 days** to challenge a decision of the Office (Art. 25), which the law does set. Each row shows the time left, *overdue*, *met* or *late*.
+- **Executive Regulations readiness** lists the topics the Regulations will settle (breach periods, DPO thresholds, transfer conditions, penalties and others) so you can track them and update your programme when they are issued.
+- A breach or an audit finding raises an entry in the **action plan** in one click. Every register supports add, edit, delete, search, CSV import and export, and a PDF report.
+
+### UAE PDPL template library
+
+The **📦 UAE PDPL template library** is a documentation toolkit for a privacy programme under the Decree-Law. It has **96 templates**, all ready to download, and together they map to all 65 requirements. You find it in the UAE PDPL Tools tab and in the [Template library](#template-library) under *Data Protection & Privacy*.
+
+| Tier | Documents | Templates | Examples |
+|---|---|---|---|
+| **1** | Policies | 9 | Personal Data Protection Policy, Lawful Processing and Consent Policy, Personal Data Breach Policy, Cross-Border Transfer Policy |
+| **2** | Standards, Methodologies & Charters | 8 | Privacy Governance Framework, DPO Charter and Terms of Reference, Consent Standard, Technical and Organisational Measures Standard |
+| **3** | Procedures & Plans | 18 | Rights Request Handling Procedure, Breach Response and Reporting Procedure, Impact Assessment Procedure |
+| **4** | Records, Registers, Notices & Forms | 61 | Record of Personal Data, Privacy Notice (Customers and Website), Data Processing Agreement, Breach Report to the UAE Data Office |
+
+The 12 categories run from **Governance and the data protection officer** to **Monitoring, the Office and complaints**, plus **Programme and assessment**. That category holds pre-filled workbooks:
+
+- the **gap assessment workbook** of all 65 requirements, with guidance and expected evidence
+- the **applicability and maturity workbook**
+- an indicative **map to the GDPR and ISO/IEC 27001:2022**
+- an **Executive Regulations readiness tracker**
+- a **GDPR-to-PDPL delta checklist** for organisations that already comply with the GDPR
+
+Every template carries a **template ID** (such as `PDPL-TRF-001`), its type and tier, and the **PDPL articles** it supports (search `Art.22` to find the transfer templates). Replace the `[placeholders]` with your organisation's details, and have privacy notices and contracts reviewed by UAE legal counsel before use.
+
+The full catalogue is in **[docs/uaepdpl-template-library.md](docs/uaepdpl-template-library.md)**.
+
+---
+
 ## Coming-soon frameworks
 
 Frameworks that are not built yet have an animated *Coming soon* page with a short description. They also appear in the library with a **Soon** badge.
@@ -1050,6 +1132,7 @@ Imports and restores also recognise common synonyms (*Yes / Partial / No / N/A /
 - **ISO/IEC 42001:2023 requirements and controls:** the descriptions, guidance, gap questions, AIMS Tools and the ISO 42001 template library are original paraphrases written for self-assessment, with no text from the standard. EU AI Act and NIST AI RMF links are indicative orientation aids. 
 - **NIST CSF 2.0:** functions, categories, subcategories, implementation examples and the CSF 1.1 → 2.0 links come from NIST's official OSCAL catalog in [usnistgov/oscal-content](https://github.com/usnistgov/oscal-content). NIST CSF is a work of the US Government and is not subject to copyright in the United States; it is used here with attribution. The evidence lists, questions, attributes, ISO 27001 links, CSF Tools and the NIST CSF template library are original. This portal is not affiliated with or endorsed by NIST.
 - **GDPR:** the text of Regulation (EU) 2016/679 is shown with attribution to the Official Journal of the European Union, which is the only authentic version; each requirement links to it on [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj). EU legal texts may be reused under Commission Decision 2011/833/EU. The working copy of the text was taken from [gdpr-info.eu](https://gdpr-info.eu/). The summaries, points to check, guidance, questions, attributes, ISO links, GDPR Tools and the GDPR template library are original. This portal is not legal advice.
+- **UAE PDPL:** the text of Federal Decree-Law No. 45 of 2021 is shown in the hub's own English working translation of the Arabic text published in the Official Gazette, which is the only authentic version; each requirement links to the law on the [UAE Legislation portal](https://uaelegislation.gov.ae/en/legislations/1972). The summaries, points to check, guidance, questions, attributes, GDPR and ISO links, UAE PDPL Tools and the UAE PDPL template library are original. This portal is not affiliated with the UAE Data Office and is not legal advice.
 - **Charts:** [Chart.js](https://www.chartjs.org/) (MIT).
 **ISO copyright:** ISO/IEC 27001, ISO/IEC 27002, ISO 9001 and ISO/IEC 42001 are copyrighted by ISO and IEC. This portal contains only control identifiers, titles and paraphrased descriptions, never the normative text of the standards. Buy the official standards from [iso.org](https://www.iso.org/standard/27001) or your national standards body.
 
