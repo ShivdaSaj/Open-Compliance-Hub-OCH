@@ -48,16 +48,19 @@
 23. [UAE PDPL tab](#uae-pdpl-tab)
 24. [UAE PDPL Tools](#uae-pdpl-tools)
    - [UAE PDPL template library](#uae-pdpl-template-library)
-25. [Reports and exports](#reports-and-exports)
-26. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
-27. [Coming-soon frameworks](#coming-soon-frameworks)
-28. [Mobile and responsive design](#mobile-and-responsive-design)
-29. [Privacy and security](#privacy-and-security)
-30. [How the score is calculated](#how-the-score-is-calculated)
-31. [Status values](#status-values)
-32. [Credits, data sources and licences](#credits-data-sources-and-licences)
-33. [Licence](#licence)
-34. [Disclaimer](#disclaimer)
+25. [ADHICS tab](#adhics-tab)
+26. [ADHICS Tools](#adhics-tools)
+   - [ADHICS template library](#adhics-template-library)
+27. [Reports and exports](#reports-and-exports)
+28. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
+29. [Coming-soon frameworks](#coming-soon-frameworks)
+30. [Mobile and responsive design](#mobile-and-responsive-design)
+31. [Privacy and security](#privacy-and-security)
+32. [How the score is calculated](#how-the-score-is-calculated)
+33. [Status values](#status-values)
+34. [Credits, data sources and licences](#credits-data-sources-and-licences)
+35. [Licence](#licence)
+36. [Disclaimer](#disclaimer)
 
 > The short looping animations in this README show how to use each feature, with a caption for every step. They use **demo data** (a fictional "Demo Organisation LLC") and do not show any real organisation's compliance posture.
 
@@ -84,8 +87,9 @@ Seven frameworks are fully built today:
 | 🏛️ **NIST CSF 2.0** | **106** subcategories in 22 categories and 6 functions (Govern, Identify, Protect, Detect, Respond, Recover), with NIST's outcome statements and implementation examples, Organizational Profile (current and target Tier), the CSF 1.1 → 2.0 transition map, links to ISO 27001 and a full **CSF Tools** suite |
 | 🇪🇺 **GDPR** | **60** requirements of Regulation (EU) 2016/679 in 16 sections and 6 chapters (scope, principles, lawful bases, rights, controller and processor duties, security and breaches, DPIAs, the DPO, transfers, employment and research), each with the text of the article and a link to the official text, points to check, the Art. 83 fine tier, links to ISO 27001 and ISO 42001, and a full **GDPR Tools** suite with legal deadlines |
 | 🔐 **UAE PDPL** | **65** requirements of Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data in 14 sections and 7 areas (scope, lawful processing and consent, controller and processor duties, rights, security and impact assessment, cross-border transfers, the UAE Data Office), each with the text of the article in English, points to check, a comparison with the GDPR, the status of the Executive Regulations, links to the GDPR and ISO 27001, and a full **UAE PDPL Tools** suite |
+| 🏥 **ADHICS V2** | **147** items of the Abu Dhabi Healthcare Information and Cyber Security Standard (Department of Health – Abu Dhabi): 16 Section A governance requirements and **131** Section B controls in 11 domains, each with the DoH control demands, a checklist, the control category (Basic, Transitional, Advanced, Service Provider), healthcare specifics, DoH's map to the UAE IA Regulation, links to the UAE PDPL and ISO 27001, and a full **ADHICS Tools** suite |
 
-SOC 2 and ADHICS are listed as **coming soon**.
+SOC 2 is listed as **coming soon**.
 
 ---
 
@@ -107,9 +111,9 @@ SOC 2 and ADHICS are listed as **coming soon**.
 | **Landing page** | Animated hero (particle network), rotating framework names, animated counters, and a compliance library grouped by discipline, jurisdiction or type, with filters, search and tilt-on-hover cards |
 | **My frameworks** | Switch each framework on or off in the library; the counters, framework tabs and typed line follow only the frameworks you keep on. Your choice is saved in your browser |
 | **Template library** | Every framework's templates on one page: discipline › framework › category › template tree, breadcrumbs, and search and filters (jurisdiction, tier, type, availability) across all frameworks, linked both ways with each framework's own template tool |
-| **Framework tabs** | One tab per framework. Sub-tabs: Dashboard, Controls, Reports & tools, Overview; plus ISMS Tools, Risks and 2013 → 2022 for ISO 27001, PCI DSS Tools and Risks for PCI DSS, QMS Tools and Risks for ISO 9001, AIMS Tools and Risks for ISO 42001, CSF Tools, Risks and 1.1 → 2.0 for NIST CSF, GDPR Tools and Risks for GDPR, UAE PDPL Tools and Risks for UAE PDPL, and UAE IA Tools and the V1.0 Original for UAE IA |
+| **Framework tabs** | One tab per framework. Sub-tabs: Dashboard, Controls, Reports & tools, Overview; plus ISMS Tools, Risks and 2013 → 2022 for ISO 27001, PCI DSS Tools and Risks for PCI DSS, QMS Tools and Risks for ISO 9001, AIMS Tools and Risks for ISO 42001, CSF Tools, Risks and 1.1 → 2.0 for NIST CSF, GDPR Tools and Risks for GDPR, UAE PDPL Tools and Risks for UAE PDPL, ADHICS Tools and Risks for ADHICS, and UAE IA Tools and the V1.0 Original for UAE IA |
 | **Live dashboards** | Compliance gauge, KPI tiles, programme health, status, family, priority, maturity radar, applicability, SoA, heatmap, priority gaps and recent changes. Updates arrive in real time over Server-Sent Events |
-| **Controls explorer** | Family → category → control tree with full-text search and filters for family, status, priority, compliance category, applicability, SoA, ISO 27002 attributes, PCI DSS attributes (v4.0 status, goal, applies to, SAQ A) ISO 9001 attributes (PDCA phase, quality principles, documented information) and ISO 42001 attributes (AI life-cycle stage, AI objectives, NIST AI RMF function, AI role) NIST CSF attributes (change from CSF 1.1, risk party, ISO 27001 theme) GDPR attributes (applies to, Art. 5 principles, documentation, fine tier) and UAE PDPL attributes (role, Art. 5 controls, documentation, comparison with the GDPR, Executive Regulations); CSV export |
+| **Controls explorer** | Family → category → control tree with full-text search and filters for family, status, priority, compliance category, applicability, SoA, ISO 27002 attributes, PCI DSS attributes (v4.0 status, goal, applies to, SAQ A) ISO 9001 attributes (PDCA phase, quality principles, documented information) and ISO 42001 attributes (AI life-cycle stage, AI objectives, NIST AI RMF function, AI role) NIST CSF attributes (change from CSF 1.1, risk party, ISO 27001 theme) GDPR attributes (applies to, Art. 5 principles, documentation, fine tier) UAE PDPL attributes (role, Art. 5 controls, documentation, comparison with the GDPR, Executive Regulations) and ADHICS attributes (control category, control type, healthcare specifics, Service Provider, standard reference); CSV export |
 | **My assessment** | Your own assessment, saved in your browser only. Edit status, SoA, evidence, owners, notes and action items; save score snapshots; back up and restore as `.json` |
 | **Risk register** | Likelihood × impact register with a 5 × 5 heatmap, treatment, owner, due date and linked controls (ISO 27001) |
 | **ISMS Tools** | Gap assessment, SoA workbench, asset inventory, policies and procedures, evidence register, internal audit, corrective actions, management review, KPIs, and a 482-template ISMS library in four document tiers, each template mapped to clauses and Annex A |
@@ -119,6 +123,7 @@ SOC 2 and ADHICS are listed as **coming soon**.
 | **CSF Tools** | Self-assessment of all 106 NIST CSF 2.0 subcategories, Organizational Profile with current and target Tier per subcategory, Implementation Tiers, organizational context, legal requirements, risk appetite, roles, policies, oversight, supplier risk (C-SCRM), assets, threats, vulnerabilities, risks, changes, access reviews, training, backups, platform baselines, resilience, monitoring, incidents, communications, exercises, an action plan, and a 91-template NIST CSF library covering all 106 subcategories |
 | **GDPR Tools** | Gap assessment of all 60 GDPR requirements, applicability and maturity, privacy roles and the DPO, policies, training, supervisory authority and government requests, record of processing activities (Art. 30), legal bases and legitimate interests assessments, consent, privacy notices, retention, data subject requests with the one-month deadline (Art. 12(3)), automated decisions, DPIAs, privacy by design, security measures (Art. 32), processors and joint controllers, international transfers and TIAs, personal data breaches with the 72-hour deadline (Art. 33), audits, an action plan, and a 104-template GDPR library covering all 60 requirements |
 | **UAE PDPL Tools** | Gap assessment of all 65 UAE PDPL requirements, applicability and maturity, scope (free zones and sector laws), privacy roles and the DPO, policies, training, the UAE Data Office and grievances (30 days, Art. 25), record of personal data, processing grounds, consent, privacy notices, retention, rights requests and breaches on internal targets you can change (30 days, 72 hours), automated decisions, impact assessments, privacy by design, security measures, processors, cross-border transfers, audits, Executive Regulations readiness, an action plan, and a 96-template UAE PDPL library covering all 65 requirements |
+| **ADHICS Tools** | Gap assessment of all 147 ADHICS items, Statement of Applicability, a control category wizard, the ISGC and HIIP Workgroup, compliance reports to DoH, the DoH baseline policies, assets, medical devices and IoMT, access, physical security, changes, backups (DoH Circular 191/2026), vulnerabilities, cloud, privacy records, third parties, incidents on the DoH Incident Notification Matrix, data breaches on the 72-hour clock, continuity, audits and DoH findings, KPIs, an action plan, and a 129-template ADHICS library covering all 147 items |
 | **UAE IA Tools** | A 121-template UAE IA library in four document tiers (policies, standards and methodologies, procedures and plans, records and registers), covering all 188 UAE IA controls, with a pre-filled Statement of Applicability, gap workbook and evidence register |
 | **Reports** | Executive summary, Statement of Applicability (for ISO 9001: applicability under clause 4.3; for NIST CSF: the Organizational Profile; for GDPR and UAE PDPL: the applicability of their requirements), complete control report, gap and remediation report, and the risk register; as PDF (print), styled Excel or CSV |
 | **Responsive** | Works on desktop, tablet and phone |
@@ -168,7 +173,7 @@ Each framework has a library ID built as `<jurisdiction>-<issuer>-<instrument>-<
 | UAE PDPL | `ae-fed-pdpl-2021` |
 | ADHICS | `ae-az-doh-adhics` |
 
-A library ID also works as a link: `#/f/int-iso-27001-2022` opens the ISO 27001 tab, `#/f/qms` opens ISO 9001, `#/f/aims` opens ISO 42001, `#/f/csf` opens NIST CSF, `#/f/eu-gdpr` opens GDPR and `#/f/pdpl` opens UAE PDPL.
+A library ID also works as a link: `#/f/int-iso-27001-2022` opens the ISO 27001 tab, `#/f/qms` opens ISO 9001, `#/f/aims` opens ISO 42001, `#/f/csf` opens NIST CSF, `#/f/eu-gdpr` opens GDPR, `#/f/pdpl` opens UAE PDPL and `#/f/adhics-v2` opens ADHICS.
 
 ### Choose your frameworks
 
@@ -214,9 +219,9 @@ On the page you can:
 - **group by topic or by tier**, and expand or collapse every category
 - **download** a template straight from the list
 
-All templates in the library (ISO 27001, PCI DSS, UAE IA, ISO 9001, ISO 42001, NIST CSF, GDPR and UAE PDPL) are released under the same [MIT License](LICENSE) as the portal. The **📄 Licence** button in each framework's template tool opens it. Where templates reuse third-party control data (ISO 27001 and PCI DSS), the tool also links to the **third-party notices** that those data licences require.
+All templates in the library (ISO 27001, PCI DSS, UAE IA, ISO 9001, ISO 42001, NIST CSF, GDPR, UAE PDPL and ADHICS) are released under the same [MIT License](LICENSE) as the portal. The **📄 Licence** button in each framework's template tool opens it. Where templates reuse third-party control data (ISO 27001 and PCI DSS), the tool also links to the **third-party notices** that those data licences require.
 
-Every framework in the library is listed, including those without templates yet, so the tree always shows the whole library. Today eight libraries are published: **482 ISO 27001 templates**, **112 PCI DSS v4.0.1 templates**, **121 UAE IA templates**, **111 ISO 9001 templates**, **96 ISO 42001 templates**, **91 NIST CSF templates**, **104 GDPR templates** and **96 UAE PDPL templates**. Templates for other frameworks appear here as they are added.
+Every framework in the library is listed, including those without templates yet, so the tree always shows the whole library. Today nine libraries are published: **482 ISO 27001 templates**, **112 PCI DSS v4.0.1 templates**, **121 UAE IA templates**, **111 ISO 9001 templates**, **96 ISO 42001 templates**, **91 NIST CSF templates**, **104 GDPR templates**, **96 UAE PDPL templates** and **129 ADHICS templates**. Templates for other frameworks appear here as they are added.
 
 Each set of templates also stays in its framework's **Tools** tab, and the two link to each other: **Open in ISO 27001 tools →** from the library, and **📚 All frameworks** or the *Template library* note from the framework's template tool.
 
@@ -241,7 +246,7 @@ Every framework page follows the same layout, so once you know one tab you know 
 - **Header:** icon, name, status pill (Live / Coming soon), category, jurisdiction, version and last-updated date.
 - **Data source switch:** 🌐 **Live portal** or ✏️ **My assessment** (see the next section).
 - **Live indicator:** shows "Live updates on" while the real-time connection is active. When the published data changes, the dashboard refreshes by itself.
-- **Scope switch:** view *All* controls or one group. For UAE IA the groups are *Management* and *Technical*; for ISO 27001 they are *ISMS clauses* and *Annex A*; for ISO 9001 they are *Management system* (clauses 4–7, 9–10) and *Operation* (clause 8); for ISO 42001 they are *AIMS clauses* and *Annex A*; for NIST CSF they are *Govern* and *Identify, Protect, Detect, Respond, Recover*.
+- **Scope switch:** view *All* controls or one group. For UAE IA the groups are *Management* and *Technical*; for ISO 27001 they are *ISMS clauses* and *Annex A*; for ISO 9001 they are *Management system* (clauses 4–7, 9–10) and *Operation* (clause 8); for ISO 42001 they are *AIMS clauses* and *Annex A*; for NIST CSF they are *Govern* and *Identify, Protect, Detect, Respond, Recover*; for ADHICS they are *Section A – Governance and framework* and *Section B – Control requirements*.
 - **Sub-tabs:**
 
 | Sub-tab | What it shows |
@@ -254,7 +259,8 @@ Every framework page follows the same layout, so once you know one tab you know 
 | 🧰 CSF Tools | NIST CSF toolkit (NIST CSF only) |
 | 🧰 GDPR Tools | GDPR toolkit (GDPR only) |
 | 🧰 UAE PDPL Tools | UAE PDPL toolkit (UAE PDPL only) |
-| ⚠️ Risks | Risk register with heatmap (ISO 27001, PCI DSS, ISO 9001, ISO 42001, NIST CSF, GDPR and UAE PDPL) |
+| 🧰 ADHICS Tools | ADHICS toolkit (ADHICS only) |
+| ⚠️ Risks | Risk register with heatmap (ISO 27001, PCI DSS, ISO 9001, ISO 42001, NIST CSF, GDPR, UAE PDPL and ADHICS) |
 | 🔁 2013 → 2022 / 1.1 → 2.0 | Transition mapping (ISO 27001 and NIST CSF) |
 | 📑 Reports & tools | Reports, exports, backup & restore |
 | 📘 Overview | Description of the framework |
@@ -1075,6 +1081,79 @@ The full catalogue is in **[docs/uaepdpl-template-library.md](docs/uaepdpl-templ
 
 ---
 
+## ADHICS tab
+
+The **🏥 ADHICS** tab covers the **Abu Dhabi Healthcare Information and Cyber Security Standard, version 2** (DOH/SD/ICSO/ADHICS/V2/2024), issued by the Department of Health – Abu Dhabi (DoH) under its AAMEN programme and in effect since August 2024. It applies to healthcare entities licensed by DoH and to the service providers that support them.
+
+![Animated walkthrough: the ADHICS dashboard and control attributes, a control with the DoH control demands and its checklist, the incident register on the DoH Incident Notification Matrix, the data breach register on the 72-hour clock and the ADHICS template library](docs/animations/adhics.webp)
+
+- **147 items** in 12 domains: the 16 governance requirements of **Section A** (programme, roles, risk, classification, control categories, compliance and audit) and the **131 controls** of **Section B**, with their **585 control demands**:
+
+| Domain | Controls | Domain | Controls |
+|---|---|---|---|
+| Governance and framework (Section A) | 16 | Data Privacy and Protection | 9 |
+| Human Resource Security | 12 | Cloud Security | 2 |
+| Asset Management | 19 | Third Party Security | 4 |
+| Physical and Environmental Security | 12 | Information Systems Acquisition, Development and Maintenance | 13 |
+| Access Control | 16 | Information Security Incident Management | 7 |
+| Communications and Operations Management | 33 | Information Systems Continuity Management | 4 |
+
+- Each control shows the **DoH control demands** (folded by default, quoted with attribution), a checklist of the demands to check, implementation guidance, expected evidence, a gap question and a link to the standard.
+- **ADHICS attributes** on the dashboard (one chart each) and as explorer filters:
+  - **control category**: Basic (58), Transitional (40), Advanced (33), plus Service Provider (70 controls), as in Appendix 1 of the standard
+  - **control type**: governance, policy, physical, technical or process
+  - **healthcare specifics**: patient health information, Malaffi, medical devices, reporting to DoH, keeping data in the UAE
+- **Priority** follows the category: Basic controls and Section A are P1, Transitional P2 and Advanced P3.
+- **Statement of Applicability**, with the business justification DoH expects for any control you leave out.
+- **Links:** each control links to the UAE IA Regulation controls that DoH maps it to in Appendix 2 of the standard, and, as indicative links, to ISO/IEC 27001:2022 and (for the privacy controls) the UAE PDPL. Every control has its own link, such as `#/f/adhics/c:CO 9.2`.
+- **Risks** and **My assessment** work as they do for ISO 27001.
+
+> ADHICS is © Department of Health – Abu Dhabi. The control demands are quoted so they can be assessed; the guidance, evidence, tools and templates are the hub's own work. The official standard, its Implementation Guideline and DoH's forms prevail. The overview tab links to all of them.
+
+---
+
+## ADHICS Tools
+
+The **🧰 ADHICS Tools** sub-tab groups 33 tools into six areas, plus the official DoH resources and the template library.
+
+| Area | Tools |
+|---|---|
+| **Governance and DoH** | 🧭 ADHICS gap assessment (147 questions in 51 sections) · ✅ Statement of Applicability · 🏥 control category wizard · ISGC, HIIP Workgroup and CISO meetings · governance roles · compliance reports to DoH · policies (the DoH baseline set) · legal and compliance register · awareness and training |
+| **Assets and access** | Information asset inventory · medical devices and IoMT · asset disposal · joiners, movers and leavers · access requests and reviews · secure areas, keys and visitors |
+| **Operations** | Change requests · technical security measures · information exchange, Malaffi and media · backups and restore tests · vulnerabilities and patches · cloud and hosting |
+| **Privacy and third parties** | Data processing inventory · data privacy impact assessments · consent and data subject requests · third parties and supply chain |
+| **Incidents and continuity** | 🚨 Incident register (DoH notification matrix) · data breaches (DoH Data Breach Form) · security violations · business impact analysis and continuity tests |
+| **Monitor and improve** | Risk register · audits and DoH findings · information security KPIs · action plan and roadmap |
+
+- **Control category wizard:** answer a few questions about the entity (facility type, size, services, whether you serve other entities) to see which categories apply and when they take effect, then mark the other controls *not applicable* in one click.
+- **Clocks:** the incident register counts down the time to notify the Abu Dhabi Health SOC under DoH's *Incident Notification Matrix*, with a **different clock for each priority** (P1 near real time, P2 1 hour, P3 2 hours, P4 24 hours from acknowledgement). The data breach register counts down the **72 hours** to send the Data Breach Form to DoH. Each row shows the time left, *overdue*, *met* or *late*.
+- **Backups and cloud** track DoH **Circular 191/2026** (no reliance on a single cloud provider and an on-site physical backup, mandatory from 1 January 2027).
+- Technical measures, backups, continuity tests and audit findings raise an entry in the **action plan** in one click. Every register supports add, edit, delete, search, CSV import and export, and a PDF report.
+
+### ADHICS template library
+
+The **📦 ADHICS template library** is a documentation toolkit for an ADHICS programme. It has **129 templates**, all ready to download, and together they map to all 147 items. You find it in the ADHICS Tools tab and in the [Template library](#template-library) under *Sector-Specific Security*.
+
+| Tier | Documents | Templates | Examples |
+|---|---|---|---|
+| **1** | Policies | 22 | Information Security High-Level Policy and the DoH baseline topic policies, such as the Acceptable Usage, BYOD and Clear Desk and Clear Screen policies |
+| **2** | Standards, Methodologies & Charters | 18 | ADHICS Governance Framework, ISGC Terms of Reference, HIIP Workgroup Charter, Teleworking and Telehealth Security Standard |
+| **3** | Procedures & Plans | 23 | ADHICS Control Adoption Roadmap, Background Verification Procedure, Medical Device Security Procedure, Incident Response Procedure |
+| **4** | Records, Registers & Forms | 66 | CISO Role Description and Appointment, Medical Device Inventory and Risk Log, Quarterly Progress and Compliance Report to DoH |
+
+The 15 categories run from **Governance and programme** to **Information systems continuity**, plus **Programme and assessment**. That category holds:
+
+- the **gap assessment workbook** of all 147 items, with the control category and DoH demands
+- a map to the **UAE IA Regulation** and ISO/IEC 27001:2022
+- an implementation roadmap
+- a document checklist
+
+Every template carries a **template ID** (such as `ADH-PRV-007`), its type and tier, and the **ADHICS controls** it supports (search `DP 1.7` to find the breach templates). Replace the `[placeholders]` with your entity's details. Where DoH publishes its own form, such as the Data Breach Form, use the DoH form.
+
+The full catalogue is in **[docs/adhics-template-library.md](docs/adhics-template-library.md)**.
+
+---
+
 ## Coming-soon frameworks
 
 Frameworks that are not built yet have an animated *Coming soon* page with a short description. They also appear in the library with a **Soon** badge.
@@ -1133,6 +1212,7 @@ Imports and restores also recognise common synonyms (*Yes / Partial / No / N/A /
 - **NIST CSF 2.0:** functions, categories, subcategories, implementation examples and the CSF 1.1 → 2.0 links come from NIST's official OSCAL catalog in [usnistgov/oscal-content](https://github.com/usnistgov/oscal-content). NIST CSF is a work of the US Government and is not subject to copyright in the United States; it is used here with attribution. The evidence lists, questions, attributes, ISO 27001 links, CSF Tools and the NIST CSF template library are original. This portal is not affiliated with or endorsed by NIST.
 - **GDPR:** the text of Regulation (EU) 2016/679 is shown with attribution to the Official Journal of the European Union, which is the only authentic version; each requirement links to it on [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj). EU legal texts may be reused under Commission Decision 2011/833/EU. The working copy of the text was taken from [gdpr-info.eu](https://gdpr-info.eu/). The summaries, points to check, guidance, questions, attributes, ISO links, GDPR Tools and the GDPR template library are original. This portal is not legal advice.
 - **UAE PDPL:** the text of Federal Decree-Law No. 45 of 2021 is shown in the hub's own English working translation of the Arabic text published in the Official Gazette, which is the only authentic version; each requirement links to the law on the [UAE Legislation portal](https://uaelegislation.gov.ae/en/legislations/1972). The summaries, points to check, guidance, questions, attributes, GDPR and ISO links, UAE PDPL Tools and the UAE PDPL template library are original. This portal is not affiliated with the UAE Data Office and is not legal advice.
+- **ADHICS V2:** the control demands of the Abu Dhabi Healthcare Information and Cyber Security Standard (DOH/SD/ICSO/ADHICS/V2/2024) are © Department of Health – Abu Dhabi and are quoted with attribution so they can be assessed; each control links to the [standard](https://www.doh.gov.ae/-/media/Feature/Resources/Standards/ADHICS-v2-standard.ashx). The control categories and the UAE IA mapping come from its appendices. The incident and breach clocks follow the [Implementation Guideline](https://www.doh.gov.ae/-/media/Feature/Resources/Guidelines/ADHICS-v2-implemetation-guideline.ashx), and the backup tracking follows DoH [Circular 191/2026](https://www.doh.gov.ae/-/media/FF8577BD1BFA4892AB35B6AAE235847C.ashx). See the [AAMEN programme](https://www.doh.gov.ae/en/programs-initiatives/Aamen) for all official documents. The guidance, questions, attributes, ISO and PDPL links, ADHICS Tools and the ADHICS template library are original. This portal is not affiliated with DoH.
 - **Charts:** [Chart.js](https://www.chartjs.org/) (MIT).
 **ISO copyright:** ISO/IEC 27001, ISO/IEC 27002, ISO 9001 and ISO/IEC 42001 are copyrighted by ISO and IEC. This portal contains only control identifiers, titles and paraphrased descriptions, never the normative text of the standards. Buy the official standards from [iso.org](https://www.iso.org/standard/27001) or your national standards body.
 
