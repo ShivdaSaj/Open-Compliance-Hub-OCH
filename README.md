@@ -51,16 +51,19 @@
 25. [ADHICS tab](#adhics-tab)
 26. [ADHICS Tools](#adhics-tools)
    - [ADHICS template library](#adhics-template-library)
-27. [Reports and exports](#reports-and-exports)
-28. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
-29. [Coming-soon frameworks](#coming-soon-frameworks)
-30. [Mobile and responsive design](#mobile-and-responsive-design)
-31. [Privacy and security](#privacy-and-security)
-32. [How the score is calculated](#how-the-score-is-calculated)
-33. [Status values](#status-values)
-34. [Credits, data sources and licences](#credits-data-sources-and-licences)
-35. [Licence](#licence)
-36. [Disclaimer](#disclaimer)
+27. [SOC 2 tab](#soc-2-tab)
+28. [SOC 2 Tools](#soc-2-tools)
+   - [SOC 2 template library](#soc-2-template-library)
+29. [Reports and exports](#reports-and-exports)
+30. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
+31. [Coming-soon frameworks](#coming-soon-frameworks)
+32. [Mobile and responsive design](#mobile-and-responsive-design)
+33. [Privacy and security](#privacy-and-security)
+34. [How the score is calculated](#how-the-score-is-calculated)
+35. [Status values](#status-values)
+36. [Credits, data sources and licences](#credits-data-sources-and-licences)
+37. [Licence](#licence)
+38. [Disclaimer](#disclaimer)
 
 > The short looping animations in this README show how to use each feature, with a caption for every step. They use **demo data** (a fictional "Demo Organisation LLC") and do not show any real organisation's compliance posture.
 
@@ -88,8 +91,9 @@ Seven frameworks are fully built today:
 | 🇪🇺 **GDPR** | **60** requirements of Regulation (EU) 2016/679 in 16 sections and 6 chapters (scope, principles, lawful bases, rights, controller and processor duties, security and breaches, DPIAs, the DPO, transfers, employment and research), each with the text of the article and a link to the official text, points to check, the Art. 83 fine tier, links to ISO 27001 and ISO 42001, and a full **GDPR Tools** suite with legal deadlines |
 | 🔐 **UAE PDPL** | **65** requirements of Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data in 14 sections and 7 areas (scope, lawful processing and consent, controller and processor duties, rights, security and impact assessment, cross-border transfers, the UAE Data Office), each with the text of the article in English, points to check, a comparison with the GDPR, the status of the Executive Regulations, links to the GDPR and ISO 27001, and a full **UAE PDPL Tools** suite |
 | 🏥 **ADHICS V2** | **147** items of the Abu Dhabi Healthcare Information and Cyber Security Standard (Department of Health – Abu Dhabi): 16 Section A governance requirements and **131** Section B controls in 11 domains, each with the DoH control demands, a checklist, the control category (Basic, Transitional, Advanced, Service Provider), healthcare specifics, DoH's map to the UAE IA Regulation, links to the UAE PDPL and ISO 27001, and a full **ADHICS Tools** suite |
+| ✅ **SOC 2** | **61** AICPA Trust Services Criteria (2017, with the revised points of focus of 2022): the common criteria CC1–CC9 (Security) and the criteria for Availability, Confidentiality, Processing Integrity and Privacy, each with the criterion statement, **325** points of focus to consider, the COSO component and principle, a scoping wizard for the categories and the report type (Type 1 or Type 2), links to ISO 27001, NIST CSF and the GDPR, and a full **SOC 2 Tools** suite |
 
-SOC 2 is listed as **coming soon**.
+New frameworks appear in the library with a **Soon** badge until their content is published.
 
 ---
 
@@ -111,9 +115,9 @@ SOC 2 is listed as **coming soon**.
 | **Landing page** | Animated hero (particle network), rotating framework names, animated counters, and a compliance library grouped by discipline, jurisdiction or type, with filters, search and tilt-on-hover cards |
 | **My frameworks** | Switch each framework on or off in the library; the counters, framework tabs and typed line follow only the frameworks you keep on. Your choice is saved in your browser |
 | **Template library** | Every framework's templates on one page: discipline › framework › category › template tree, breadcrumbs, and search and filters (jurisdiction, tier, type, availability) across all frameworks, linked both ways with each framework's own template tool |
-| **Framework tabs** | One tab per framework. Sub-tabs: Dashboard, Controls, Reports & tools, Overview; plus ISMS Tools, Risks and 2013 → 2022 for ISO 27001, PCI DSS Tools and Risks for PCI DSS, QMS Tools and Risks for ISO 9001, AIMS Tools and Risks for ISO 42001, CSF Tools, Risks and 1.1 → 2.0 for NIST CSF, GDPR Tools and Risks for GDPR, UAE PDPL Tools and Risks for UAE PDPL, ADHICS Tools and Risks for ADHICS, and UAE IA Tools and the V1.0 Original for UAE IA |
+| **Framework tabs** | One tab per framework. Sub-tabs: Dashboard, Controls, Reports & tools, Overview; plus ISMS Tools, Risks and 2013 → 2022 for ISO 27001, PCI DSS Tools and Risks for PCI DSS, QMS Tools and Risks for ISO 9001, AIMS Tools and Risks for ISO 42001, CSF Tools, Risks and 1.1 → 2.0 for NIST CSF, GDPR Tools and Risks for GDPR, UAE PDPL Tools and Risks for UAE PDPL, ADHICS Tools and Risks for ADHICS, SOC 2 Tools and Risks for SOC 2, and UAE IA Tools and the V1.0 Original for UAE IA |
 | **Live dashboards** | Compliance gauge, KPI tiles, programme health, status, family, priority, maturity radar, applicability, SoA, heatmap, priority gaps and recent changes. Updates arrive in real time over Server-Sent Events |
-| **Controls explorer** | Family → category → control tree with full-text search and filters for family, status, priority, compliance category, applicability, SoA, ISO 27002 attributes, PCI DSS attributes (v4.0 status, goal, applies to, SAQ A) ISO 9001 attributes (PDCA phase, quality principles, documented information) and ISO 42001 attributes (AI life-cycle stage, AI objectives, NIST AI RMF function, AI role) NIST CSF attributes (change from CSF 1.1, risk party, ISO 27001 theme) GDPR attributes (applies to, Art. 5 principles, documentation, fine tier) UAE PDPL attributes (role, Art. 5 controls, documentation, comparison with the GDPR, Executive Regulations) and ADHICS attributes (control category, control type, healthcare specifics, Service Provider, standard reference); CSV export |
+| **Controls explorer** | Family → category → control tree with full-text search and filters for family, status, priority, compliance category, applicability, SoA, ISO 27002 attributes, PCI DSS attributes (v4.0 status, goal, applies to, SAQ A) ISO 9001 attributes (PDCA phase, quality principles, documented information) and ISO 42001 attributes (AI life-cycle stage, AI objectives, NIST AI RMF function, AI role) NIST CSF attributes (change from CSF 1.1, risk party, ISO 27001 theme) GDPR attributes (applies to, Art. 5 principles, documentation, fine tier) UAE PDPL attributes (role, Art. 5 controls, documentation, comparison with the GDPR, Executive Regulations) ADHICS attributes (control category, control type, healthcare specifics, Service Provider, standard reference) and SOC 2 attributes (trust services category, COSO component and principle, control type, 2022 points of focus); CSV export |
 | **My assessment** | Your own assessment, saved in your browser only. Edit status, SoA, evidence, owners, notes and action items; save score snapshots; back up and restore as `.json` |
 | **Risk register** | Likelihood × impact register with a 5 × 5 heatmap, treatment, owner, due date and linked controls (ISO 27001) |
 | **ISMS Tools** | Gap assessment, SoA workbench, asset inventory, policies and procedures, evidence register, internal audit, corrective actions, management review, KPIs, and a 482-template ISMS library in four document tiers, each template mapped to clauses and Annex A |
@@ -124,6 +128,7 @@ SOC 2 is listed as **coming soon**.
 | **GDPR Tools** | Gap assessment of all 60 GDPR requirements, applicability and maturity, privacy roles and the DPO, policies, training, supervisory authority and government requests, record of processing activities (Art. 30), legal bases and legitimate interests assessments, consent, privacy notices, retention, data subject requests with the one-month deadline (Art. 12(3)), automated decisions, DPIAs, privacy by design, security measures (Art. 32), processors and joint controllers, international transfers and TIAs, personal data breaches with the 72-hour deadline (Art. 33), audits, an action plan, and a 104-template GDPR library covering all 60 requirements |
 | **UAE PDPL Tools** | Gap assessment of all 65 UAE PDPL requirements, applicability and maturity, scope (free zones and sector laws), privacy roles and the DPO, policies, training, the UAE Data Office and grievances (30 days, Art. 25), record of personal data, processing grounds, consent, privacy notices, retention, rights requests and breaches on internal targets you can change (30 days, 72 hours), automated decisions, impact assessments, privacy by design, security measures, processors, cross-border transfers, audits, Executive Regulations readiness, an action plan, and a 96-template UAE PDPL library covering all 65 requirements |
 | **ADHICS Tools** | Gap assessment of all 147 ADHICS items, Statement of Applicability, a control category wizard, the ISGC and HIIP Workgroup, compliance reports to DoH, the DoH baseline policies, assets, medical devices and IoMT, access, physical security, changes, backups (DoH Circular 191/2026), vulnerabilities, cloud, privacy records, third parties, incidents on the DoH Incident Notification Matrix, data breaches on the 72-hour clock, continuity, audits and DoH findings, KPIs, an action plan, and a 129-template ADHICS library covering all 147 items |
+| **SOC 2 Tools** | A scoping wizard, readiness assessment of all 61 criteria, criteria in scope, the system description (DC 200), control matrix, evidence requests (PBC list), Type 2 test samples, exceptions and management responses, CUECs, subservice organisations, SOC reports and bridge letters, the operational records auditors sample, incidents, privacy requests and breaches on internal clocks, a watch list for the proposed 2027 criteria, audits, KPIs, an action plan, and a 132-template SOC 2 library covering all 61 criteria |
 | **UAE IA Tools** | A 121-template UAE IA library in four document tiers (policies, standards and methodologies, procedures and plans, records and registers), covering all 188 UAE IA controls, with a pre-filled Statement of Applicability, gap workbook and evidence register |
 | **Reports** | Executive summary, Statement of Applicability (for ISO 9001: applicability under clause 4.3; for NIST CSF: the Organizational Profile; for GDPR and UAE PDPL: the applicability of their requirements), complete control report, gap and remediation report, and the risk register; as PDF (print), styled Excel or CSV |
 | **Responsive** | Works on desktop, tablet and phone |
@@ -173,7 +178,7 @@ Each framework has a library ID built as `<jurisdiction>-<issuer>-<instrument>-<
 | UAE PDPL | `ae-fed-pdpl-2021` |
 | ADHICS | `ae-az-doh-adhics` |
 
-A library ID also works as a link: `#/f/int-iso-27001-2022` opens the ISO 27001 tab, `#/f/qms` opens ISO 9001, `#/f/aims` opens ISO 42001, `#/f/csf` opens NIST CSF, `#/f/eu-gdpr` opens GDPR, `#/f/pdpl` opens UAE PDPL and `#/f/adhics-v2` opens ADHICS.
+A library ID also works as a link: `#/f/int-iso-27001-2022` opens the ISO 27001 tab, `#/f/qms` opens ISO 9001, `#/f/aims` opens ISO 42001, `#/f/csf` opens NIST CSF, `#/f/eu-gdpr` opens GDPR, `#/f/pdpl` opens UAE PDPL, `#/f/adhics-v2` opens ADHICS and `#/f/tsc` opens SOC 2.
 
 ### Choose your frameworks
 
@@ -219,9 +224,9 @@ On the page you can:
 - **group by topic or by tier**, and expand or collapse every category
 - **download** a template straight from the list
 
-All templates in the library (ISO 27001, PCI DSS, UAE IA, ISO 9001, ISO 42001, NIST CSF, GDPR, UAE PDPL and ADHICS) are released under the same [MIT License](LICENSE) as the portal. The **📄 Licence** button in each framework's template tool opens it. Where templates reuse third-party control data (ISO 27001 and PCI DSS), the tool also links to the **third-party notices** that those data licences require.
+All templates in the library (ISO 27001, PCI DSS, UAE IA, ISO 9001, ISO 42001, NIST CSF, GDPR, UAE PDPL, ADHICS and SOC 2) are released under the same [MIT License](LICENSE) as the portal. The **📄 Licence** button in each framework's template tool opens it. Where templates reuse third-party control data (ISO 27001 and PCI DSS), the tool also links to the **third-party notices** that those data licences require.
 
-Every framework in the library is listed, including those without templates yet, so the tree always shows the whole library. Today nine libraries are published: **482 ISO 27001 templates**, **112 PCI DSS v4.0.1 templates**, **121 UAE IA templates**, **111 ISO 9001 templates**, **96 ISO 42001 templates**, **91 NIST CSF templates**, **104 GDPR templates**, **96 UAE PDPL templates** and **129 ADHICS templates**. Templates for other frameworks appear here as they are added.
+Every framework in the library is listed, including those without templates yet, so the tree always shows the whole library. Today ten libraries are published: **482 ISO 27001 templates**, **112 PCI DSS v4.0.1 templates**, **121 UAE IA templates**, **111 ISO 9001 templates**, **96 ISO 42001 templates**, **91 NIST CSF templates**, **104 GDPR templates**, **96 UAE PDPL templates**, **129 ADHICS templates** and **132 SOC 2 templates**. Templates for other frameworks appear here as they are added.
 
 Each set of templates also stays in its framework's **Tools** tab, and the two link to each other: **Open in ISO 27001 tools →** from the library, and **📚 All frameworks** or the *Template library* note from the framework's template tool.
 
@@ -246,7 +251,7 @@ Every framework page follows the same layout, so once you know one tab you know 
 - **Header:** icon, name, status pill (Live / Coming soon), category, jurisdiction, version and last-updated date.
 - **Data source switch:** 🌐 **Live portal** or ✏️ **My assessment** (see the next section).
 - **Live indicator:** shows "Live updates on" while the real-time connection is active. When the published data changes, the dashboard refreshes by itself.
-- **Scope switch:** view *All* controls or one group. For UAE IA the groups are *Management* and *Technical*; for ISO 27001 they are *ISMS clauses* and *Annex A*; for ISO 9001 they are *Management system* (clauses 4–7, 9–10) and *Operation* (clause 8); for ISO 42001 they are *AIMS clauses* and *Annex A*; for NIST CSF they are *Govern* and *Identify, Protect, Detect, Respond, Recover*; for ADHICS they are *Section A – Governance and framework* and *Section B – Control requirements*.
+- **Scope switch:** view *All* controls or one group. For UAE IA the groups are *Management* and *Technical*; for ISO 27001 they are *ISMS clauses* and *Annex A*; for ISO 9001 they are *Management system* (clauses 4–7, 9–10) and *Operation* (clause 8); for ISO 42001 they are *AIMS clauses* and *Annex A*; for NIST CSF they are *Govern* and *Identify, Protect, Detect, Respond, Recover*; for ADHICS they are *Section A – Governance and framework* and *Section B – Control requirements*; for SOC 2 they are *Common criteria (Security)* and *Additional criteria*.
 - **Sub-tabs:**
 
 | Sub-tab | What it shows |
@@ -260,7 +265,8 @@ Every framework page follows the same layout, so once you know one tab you know 
 | 🧰 GDPR Tools | GDPR toolkit (GDPR only) |
 | 🧰 UAE PDPL Tools | UAE PDPL toolkit (UAE PDPL only) |
 | 🧰 ADHICS Tools | ADHICS toolkit (ADHICS only) |
-| ⚠️ Risks | Risk register with heatmap (ISO 27001, PCI DSS, ISO 9001, ISO 42001, NIST CSF, GDPR, UAE PDPL and ADHICS) |
+| 🧰 SOC 2 Tools | SOC 2 toolkit (SOC 2 only) |
+| ⚠️ Risks | Risk register with heatmap (ISO 27001, PCI DSS, ISO 9001, ISO 42001, NIST CSF, GDPR, UAE PDPL, ADHICS and SOC 2) |
 | 🔁 2013 → 2022 / 1.1 → 2.0 | Transition mapping (ISO 27001 and NIST CSF) |
 | 📑 Reports & tools | Reports, exports, backup & restore |
 | 📘 Overview | Description of the framework |
@@ -828,6 +834,93 @@ The full catalogue is in **[docs/iso42001-template-library.md](docs/iso42001-tem
 
 ---
 
+## SOC 2 tab
+
+The **✅ SOC 2** tab covers the **AICPA 2017 Trust Services Criteria (with Revised Points of Focus – 2022)**, the criteria a service auditor uses in a SOC 2® examination of a service organisation's controls. Use it to scope the examination, check readiness and keep the evidence the auditor samples.
+
+![Animated walkthrough: the SOC 2 dashboard and criteria attributes, a criterion with its statement and points of focus, the scoping wizard choosing the categories and the report type, the control matrix and the SOC 2 template library](docs/animations/soc2.webp)
+
+- **61 criteria** in five trust services categories:
+
+| Category | Criteria | Category | Criteria |
+|---|---|---|---|
+| Security: common criteria CC1–CC9 | 33 | Processing Integrity (PI1) | 5 |
+| Availability (A1) | 3 | Privacy (P1–P8) | 18 |
+| Confidentiality (C1) | 2 | | |
+
+- The common criteria follow the five COSO components: control environment (CC1), information and communication (CC2), risk assessment (CC3), monitoring (CC4) and control activities (CC5), plus logical and physical access (CC6), system operations (CC7), change management (CC8) and risk mitigation (CC9).
+- Each criterion shows the **AICPA criterion statement** (folded by default, quoted with attribution) and its **points of focus to consider**, 325 in all, listed by title and flagged where they are new or reworded in 2022. Points of focus help you design controls; they are not separate requirements.
+- It also adds implementation guidance, expected evidence and a readiness question.
+- **SOC 2 attributes** on the dashboard (one chart each) and as explorer filters:
+  - **trust services category**
+  - **COSO component** and **COSO principle**
+  - **control type**
+  - **2022 points of focus**: added or reworded, unchanged, or checked against the 2017 edition
+- **Priority** follows the category: Security P1, Availability and Confidentiality P2, Processing Integrity and Privacy P3.
+- **Criteria in scope** replaces the Statement of Applicability, with a scoping rationale for each criterion.
+- **Links:** indicative links from each criterion to ISO/IEC 27001:2022, NIST CSF 2.0 and the GDPR. Every criterion has its own link, such as `#/f/soc2/c:CC6.1`.
+- The **overview** explains Type 1 and Type 2 reports, the contents of a SOC 2 report, SOC 3, subservice organisations (carve-out or inclusive) and complementary user entity controls (CUECs). It also notes the **proposed 2027 criteria**: the AICPA issued exposure drafts on 16 November 2026, and until final criteria take effect examinations use the 2017 criteria, as this tab does.
+- **Risks** and **My assessment** work as they do for ISO 27001.
+
+> The Trust Services Criteria are © AICPA, and SOC 2® is a registered trademark of the AICPA. Criterion statements are quoted with attribution so they can be assessed, and points of focus are listed by title only. The guidance, evidence, mappings, tools and templates are the hub's own work. The official criteria prevail, and your service auditor decides what evidence is enough.
+
+---
+
+## SOC 2 Tools
+
+The **🧰 SOC 2 Tools** sub-tab groups 36 tools into nine areas, plus the official AICPA resources and the template library.
+
+| Area | Tools |
+|---|---|
+| **Scope and readiness** | 🎯 SOC 2 scoping wizard · 🧭 readiness assessment (61 questions) · ✅ criteria in scope · system description (DC 200) |
+| **Examination** | Control matrix · evidence requests (PBC list) · Type 2 test samples · exceptions and management responses · complementary user entity controls (CUECs) · subservice organisations and CSOCs · SOC reports, assertions and bridge letters |
+| **Control environment** | Board and governance meetings · policies and procedures · security awareness and training · joiners, movers and leavers |
+| **Security operations** | System inventory · access requests and reviews · physical access · change management · vulnerabilities and penetration tests · security monitoring and alerts · 🚨 security incidents |
+| **Availability** | Backups and recovery tests · capacity and availability |
+| **Vendors** | Vendors and business partners |
+| **Confidentiality and processing integrity** | Confidential information and disposal · processing integrity checks and errors |
+| **Privacy** | Personal information inventory · data subject requests · disclosures and breaches · privacy and security complaints |
+| **Risk, monitoring and improvement** | Risk assessment · internal audits and evaluations · control KPIs · 🔭 TSC update watch · readiness action plan |
+
+- **Scoping wizard:** Security is always in. Answer one question for each other category, then whether this is the first report and whether you rely on other service organisations. You get:
+  - the categories in scope and the number of criteria
+  - Type 1 first or a Type 2 period
+  - how to treat subservice organisations (carve-out or inclusive)
+
+  One click marks the criteria outside the scope as *out of scope*.
+- **System description:** the description items of DC 200 (services, commitments, components, boundaries, incidents, CUECs, subservice organisations, criteria not relevant, changes), ready to draft and track.
+- **Clocks:** the criteria set no deadlines, so the registers count down **internal targets** you can change:
+  - incidents: contain by severity (Critical 4 hours, High 24 hours, Medium 72 hours, Low 7 days)
+  - evidence requests: answered within 14 days
+  - data subject requests: answered within 30 days
+  - breaches: notified within 72 hours (authorised disclosures are not on the clock)
+  - subservice organisations: the next SOC report is due 12 months after their period ends
+
+  Each row shows the time left, *overdue*, *met* or *late*.
+- The control matrix, test samples, exceptions, access reviews, vulnerabilities, backups, capacity, processing errors and audit findings raise an entry in the **action plan** in one click. Every register supports add, edit, delete, search, CSV import and export, and a PDF report.
+
+### SOC 2 template library
+
+The **📦 SOC 2 template library** is a documentation toolkit for a SOC 2 programme. It has **132 templates**, all ready to download, and together they map to all 61 criteria. You find it in the SOC 2 Tools tab and in the [Template library](#template-library) under *Cloud & Service Assurance*.
+
+| Tier | Documents | Templates | Examples |
+|---|---|---|---|
+| **1** | Policies | 15 | Information Security Policy, Code of Conduct, Access Control Policy, Incident Response Policy, and the System Description (DC 200) |
+| **2** | Standards, Statements & Charters | 20 | Board / Audit Committee Charter, Encryption and Key Management Standard, Management's Assertion (draft), Bridge (Gap) Letter |
+| **3** | Procedures & Plans | 22 | User Access Provisioning and De-provisioning Procedure, Incident Response Plan, Background Check Procedure |
+| **4** | Records, Registers & Forms | 75 | SOC 2 Control Matrix, Evidence Request List (PBC), Type 2 Sample Testing Worksheet, CUEC list, access review records |
+
+The 17 categories run from **Governance and control environment** to **Privacy**, plus:
+
+- **SOC 2 report and audit:** a scoping memo, the system description, management's assertion, the control matrix, the PBC list, test and exception worksheets, CUEC and subservice registers, a bridge letter, a service auditor selection checklist and a readiness report
+- **Programme and assessment:** a readiness workbook of all 61 criteria, a checklist of all 325 points of focus, a map to ISO/IEC 27001:2022, NIST CSF 2.0 and the GDPR, a roadmap and a scoping workbook
+
+Every template carries a **template ID** (such as `SOC-AUD-004`), its type and tier, and the **criteria** it supports (search `CC6.1` to find the access templates). Replace the `[placeholders]` with your organisation's details.
+
+The full catalogue is in **[docs/soc2-template-library.md](docs/soc2-template-library.md)**.
+
+---
+
 ## Reports and exports
 
 The **📑 Reports & tools** sub-tab offers:
@@ -1213,6 +1306,7 @@ Imports and restores also recognise common synonyms (*Yes / Partial / No / N/A /
 - **GDPR:** the text of Regulation (EU) 2016/679 is shown with attribution to the Official Journal of the European Union, which is the only authentic version; each requirement links to it on [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj). EU legal texts may be reused under Commission Decision 2011/833/EU. The working copy of the text was taken from [gdpr-info.eu](https://gdpr-info.eu/). The summaries, points to check, guidance, questions, attributes, ISO links, GDPR Tools and the GDPR template library are original. This portal is not legal advice.
 - **UAE PDPL:** the text of Federal Decree-Law No. 45 of 2021 is shown in the hub's own English working translation of the Arabic text published in the Official Gazette, which is the only authentic version; each requirement links to the law on the [UAE Legislation portal](https://uaelegislation.gov.ae/en/legislations/1972). The summaries, points to check, guidance, questions, attributes, GDPR and ISO links, UAE PDPL Tools and the UAE PDPL template library are original. This portal is not affiliated with the UAE Data Office and is not legal advice.
 - **ADHICS V2:** the control demands of the Abu Dhabi Healthcare Information and Cyber Security Standard (DOH/SD/ICSO/ADHICS/V2/2024) are © Department of Health – Abu Dhabi and are quoted with attribution so they can be assessed; each control links to the [standard](https://www.doh.gov.ae/-/media/Feature/Resources/Standards/ADHICS-v2-standard.ashx). The control categories and the UAE IA mapping come from its appendices. The incident and breach clocks follow the [Implementation Guideline](https://www.doh.gov.ae/-/media/Feature/Resources/Guidelines/ADHICS-v2-implemetation-guideline.ashx), and the backup tracking follows DoH [Circular 191/2026](https://www.doh.gov.ae/-/media/FF8577BD1BFA4892AB35B6AAE235847C.ashx). See the [AAMEN programme](https://www.doh.gov.ae/en/programs-initiatives/Aamen) for all official documents. The guidance, questions, attributes, ISO and PDPL links, ADHICS Tools and the ADHICS template library are original. This portal is not affiliated with DoH.
+- **SOC 2:** the criterion statements of the [2017 Trust Services Criteria (with Revised Points of Focus – 2022)](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022) are © AICPA and are quoted with attribution so they can be assessed; points of focus are listed by title only. The criteria structure and point-of-focus titles were checked against the open data of [CISO Assistant](https://github.com/intuitem/ciso-assistant-community) and [OpenGRC](https://github.com/LeeMangold/OpenGRC). The system description tool follows the [2018 Description Criteria (DC 200)](https://www.aicpa-cima.com/resources/download/get-description-criteria-for-your-organizations-soc-2-r-report); see the [AICPA SOC 2 page](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2) and the [proposed 2027 criteria](https://www.aicpa-cima.com/resources/download/aicpa-exposure-drafts-proposed-2027-soc-2-trust-services-criteria-and-description-criteria). SOC 2® is a registered trademark of the AICPA. The guidance, questions, attributes, ISO, CSF and GDPR links, SOC 2 Tools and the SOC 2 template library are original. This portal is not affiliated with the AICPA.
 - **Charts:** [Chart.js](https://www.chartjs.org/) (MIT).
 **ISO copyright:** ISO/IEC 27001, ISO/IEC 27002, ISO 9001 and ISO/IEC 42001 are copyrighted by ISO and IEC. This portal contains only control identifiers, titles and paraphrased descriptions, never the normative text of the standards. Buy the official standards from [iso.org](https://www.iso.org/standard/27001) or your national standards body.
 
