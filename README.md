@@ -39,16 +39,19 @@
 17. [ISO/IEC 42001:2023 tab (AI Management System)](#isoiec-420012023-tab-ai-management-system)
 18. [AIMS Tools (ISO 42001)](#aims-tools-iso-42001)
    - [ISO 42001 template library](#iso-42001-template-library)
-19. [Reports and exports](#reports-and-exports)
-20. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
-21. [Coming-soon frameworks](#coming-soon-frameworks)
-22. [Mobile and responsive design](#mobile-and-responsive-design)
-23. [Privacy and security](#privacy-and-security)
-24. [How the score is calculated](#how-the-score-is-calculated)
-25. [Status values](#status-values)
-26. [Credits, data sources and licences](#credits-data-sources-and-licences)
-27. [Licence](#licence)
-28. [Disclaimer](#disclaimer)
+19. [NIST CSF 2.0 tab](#nist-csf-20-tab)
+20. [CSF Tools (NIST CSF)](#csf-tools-nist-csf)
+   - [NIST CSF template library](#nist-csf-template-library)
+21. [Reports and exports](#reports-and-exports)
+22. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
+23. [Coming-soon frameworks](#coming-soon-frameworks)
+24. [Mobile and responsive design](#mobile-and-responsive-design)
+25. [Privacy and security](#privacy-and-security)
+26. [How the score is calculated](#how-the-score-is-calculated)
+27. [Status values](#status-values)
+28. [Credits, data sources and licences](#credits-data-sources-and-licences)
+29. [Licence](#licence)
+30. [Disclaimer](#disclaimer)
 
 > The short looping animations in this README show how to use each feature, with a caption for every step. They use **demo data** (a fictional "Demo Organisation LLC") and do not show any real organisation's compliance posture.
 
@@ -63,7 +66,7 @@ Open Compliance Hub is a web portal for tracking compliance with security regula
 - print-ready and Excel reports
 - a private **My assessment** mode, where anyone can run their own self-assessment in their browser
 
-Four frameworks are fully built today:
+Six frameworks are fully built today:
 
 | Framework | Content |
 |---|---|
@@ -72,8 +75,9 @@ Four frameworks are fully built today:
 | 💳 **PCI DSS v4.0.1** | **280** requirements in Requirements 1–12 and Appendices A1–A3, flagged as new in v4.0 or carried over, by goal and by who they apply to, with a **PCI DSS Tools** suite: SAQ eligibility wizard, readiness checklist, requirement responses and assessment registers |
 | 🏆 **ISO 9001:2015** (with Amd 1:2024) | **65** quality management system requirements in clauses 4–10, with PDCA phase, quality management principles, documented-information attributes, clause 4.3 applicability, links to the matching ISO 27001 clauses and a full **QMS Tools** suite |
 | 🤖 **ISO/IEC 42001:2023** | **32** AI management system requirements (clauses 4–10) and **38** Annex A AI controls, with AI life-cycle stage, Annex C AI objectives, NIST AI RMF function, AI role and indicative EU AI Act attributes, a Statement of Applicability, AI system impact assessment, links to ISO 27001 and ISO 9001, and a full **AIMS Tools** suite |
+| 🏛️ **NIST CSF 2.0** | **106** subcategories in 22 categories and 6 functions (Govern, Identify, Protect, Detect, Respond, Recover), with NIST's outcome statements and implementation examples, Organizational Profile (current and target Tier), the CSF 1.1 → 2.0 transition map, links to ISO 27001 and a full **CSF Tools** suite |
 
-NIST CSF, GDPR, SOC 2, UAE PDPL and ADHICS are listed as **coming soon**.
+GDPR, SOC 2, UAE PDPL and ADHICS are listed as **coming soon**.
 
 ---
 
@@ -95,17 +99,18 @@ NIST CSF, GDPR, SOC 2, UAE PDPL and ADHICS are listed as **coming soon**.
 | **Landing page** | Animated hero (particle network), rotating framework names, animated counters, and a compliance library grouped by discipline, jurisdiction or type, with filters, search and tilt-on-hover cards |
 | **My frameworks** | Switch each framework on or off in the library; the counters, framework tabs and typed line follow only the frameworks you keep on. Your choice is saved in your browser |
 | **Template library** | Every framework's templates on one page: discipline › framework › category › template tree, breadcrumbs, and search and filters (jurisdiction, tier, type, availability) across all frameworks, linked both ways with each framework's own template tool |
-| **Framework tabs** | One tab per framework. Sub-tabs: Dashboard, Controls, Reports & tools, Overview; plus ISMS Tools, Risks and 2013 → 2022 for ISO 27001, PCI DSS Tools and Risks for PCI DSS, QMS Tools and Risks for ISO 9001, AIMS Tools and Risks for ISO 42001, and UAE IA Tools and the V1.0 Original for UAE IA |
+| **Framework tabs** | One tab per framework. Sub-tabs: Dashboard, Controls, Reports & tools, Overview; plus ISMS Tools, Risks and 2013 → 2022 for ISO 27001, PCI DSS Tools and Risks for PCI DSS, QMS Tools and Risks for ISO 9001, AIMS Tools and Risks for ISO 42001, CSF Tools, Risks and 1.1 → 2.0 for NIST CSF, and UAE IA Tools and the V1.0 Original for UAE IA |
 | **Live dashboards** | Compliance gauge, KPI tiles, programme health, status, family, priority, maturity radar, applicability, SoA, heatmap, priority gaps and recent changes. Updates arrive in real time over Server-Sent Events |
-| **Controls explorer** | Family → category → control tree with full-text search and filters for family, status, priority, compliance category, applicability, SoA, ISO 27002 attributes, PCI DSS attributes (v4.0 status, goal, applies to, SAQ A) ISO 9001 attributes (PDCA phase, quality principles, documented information) and ISO 42001 attributes (AI life-cycle stage, AI objectives, NIST AI RMF function, AI role); CSV export |
+| **Controls explorer** | Family → category → control tree with full-text search and filters for family, status, priority, compliance category, applicability, SoA, ISO 27002 attributes, PCI DSS attributes (v4.0 status, goal, applies to, SAQ A) ISO 9001 attributes (PDCA phase, quality principles, documented information) and ISO 42001 attributes (AI life-cycle stage, AI objectives, NIST AI RMF function, AI role) and NIST CSF attributes (change from CSF 1.1, risk party, ISO 27001 theme); CSV export |
 | **My assessment** | Your own assessment, saved in your browser only. Edit status, SoA, evidence, owners, notes and action items; save score snapshots; back up and restore as `.json` |
 | **Risk register** | Likelihood × impact register with a 5 × 5 heatmap, treatment, owner, due date and linked controls (ISO 27001) |
 | **ISMS Tools** | Gap assessment, SoA workbench, asset inventory, policies and procedures, evidence register, internal audit, corrective actions, management review, KPIs, and a 482-template ISMS library in four document tiers, each template mapped to clauses and Annex A |
 | **PCI DSS Tools** | SAQ eligibility wizard, readiness checklist, requirement responses (In Place / CCW / N/A / Not Tested / Not in Place), CDE scope, account data discovery, targeted risk analyses, testing schedule, scripts, keys, third parties, policies, evidence requests, compensating controls, remediation, AOC milestones, official resources, and a 112-template PCI DSS library in four document tiers, covering all 280 requirements |
 | **QMS Tools** | Gap assessment of all 65 ISO 9001 requirements, clause 4.3 applicability, context, interested parties, processes, objectives, changes, competence, calibration, documented information, suppliers, design, nonconforming outputs, customer feedback, KPIs, internal audit, management review, corrective action and improvement, and a 111-template ISO 9001 library covering all 65 requirements |
 | **AIMS Tools** | Gap assessment of all 70 ISO 42001 requirements and controls, Statement of Applicability for the 38 Annex A controls, AI roles and intended purpose, interested parties, AI system inventory, AI objectives, AI system impact assessments, changes, competence and AI literacy, documented information, datasets, model releases, AI suppliers, information for users, AI incidents, KPIs, internal audit, management review, corrective action and improvement, and a 96-template ISO 42001 library covering all 70 items |
+| **CSF Tools** | Self-assessment of all 106 NIST CSF 2.0 subcategories, Organizational Profile with current and target Tier per subcategory, Implementation Tiers, organizational context, legal requirements, risk appetite, roles, policies, oversight, supplier risk (C-SCRM), assets, threats, vulnerabilities, risks, changes, access reviews, training, backups, platform baselines, resilience, monitoring, incidents, communications, exercises, an action plan, and a 91-template NIST CSF library covering all 106 subcategories |
 | **UAE IA Tools** | A 121-template UAE IA library in four document tiers (policies, standards and methodologies, procedures and plans, records and registers), covering all 188 UAE IA controls, with a pre-filled Statement of Applicability, gap workbook and evidence register |
-| **Reports** | Executive summary, Statement of Applicability (for ISO 9001: applicability under clause 4.3), complete control report, gap and remediation report, and the risk register; as PDF (print), styled Excel or CSV |
+| **Reports** | Executive summary, Statement of Applicability (for ISO 9001: applicability under clause 4.3; for NIST CSF: the Organizational Profile), complete control report, gap and remediation report, and the risk register; as PDF (print), styled Excel or CSV |
 | **Responsive** | Works on desktop, tablet and phone |
 
 ---
@@ -153,7 +158,7 @@ Each framework has a library ID built as `<jurisdiction>-<issuer>-<instrument>-<
 | UAE PDPL | `ae-fed-pdpl-2021` |
 | ADHICS | `ae-az-doh-adhics` |
 
-A library ID also works as a link: `#/f/int-iso-27001-2022` opens the ISO 27001 tab, `#/f/qms` opens ISO 9001 and `#/f/aims` opens ISO 42001.
+A library ID also works as a link: `#/f/int-iso-27001-2022` opens the ISO 27001 tab, `#/f/qms` opens ISO 9001, `#/f/aims` opens ISO 42001 and `#/f/csf` opens NIST CSF.
 
 ### Choose your frameworks
 
@@ -199,9 +204,9 @@ On the page you can:
 - **group by topic or by tier**, and expand or collapse every category
 - **download** a template straight from the list
 
-All templates in the library (ISO 27001, PCI DSS, UAE IA, ISO 9001 and ISO 42001) are released under the same [MIT License](LICENSE) as the portal. The **📄 Licence** button in each framework's template tool opens it. Where templates reuse third-party control data (ISO 27001 and PCI DSS), the tool also links to the **third-party notices** that those data licences require.
+All templates in the library (ISO 27001, PCI DSS, UAE IA, ISO 9001, ISO 42001 and NIST CSF) are released under the same [MIT License](LICENSE) as the portal. The **📄 Licence** button in each framework's template tool opens it. Where templates reuse third-party control data (ISO 27001 and PCI DSS), the tool also links to the **third-party notices** that those data licences require.
 
-Every framework in the library is listed, including those without templates yet, so the tree always shows the whole library. Today five libraries are published: **482 ISO 27001 templates**, **112 PCI DSS v4.0.1 templates**, **121 UAE IA templates**, **111 ISO 9001 templates** and **96 ISO 42001 templates**. Templates for other frameworks appear here as they are added.
+Every framework in the library is listed, including those without templates yet, so the tree always shows the whole library. Today six libraries are published: **482 ISO 27001 templates**, **112 PCI DSS v4.0.1 templates**, **121 UAE IA templates**, **111 ISO 9001 templates**, **96 ISO 42001 templates** and **91 NIST CSF templates**. Templates for other frameworks appear here as they are added.
 
 Each set of templates also stays in its framework's **Tools** tab, and the two link to each other: **Open in ISO 27001 tools →** from the library, and **📚 All frameworks** or the *Template library* note from the framework's template tool.
 
@@ -226,18 +231,19 @@ Every framework page follows the same layout, so once you know one tab you know 
 - **Header:** icon, name, status pill (Live / Coming soon), category, jurisdiction, version and last-updated date.
 - **Data source switch:** 🌐 **Live portal** or ✏️ **My assessment** (see the next section).
 - **Live indicator:** shows "Live updates on" while the real-time connection is active. When the published data changes, the dashboard refreshes by itself.
-- **Scope switch:** view *All* controls or one group. For UAE IA the groups are *Management* and *Technical*; for ISO 27001 they are *ISMS clauses* and *Annex A*; for ISO 9001 they are *Management system* (clauses 4–7, 9–10) and *Operation* (clause 8); for ISO 42001 they are *AIMS clauses* and *Annex A*.
+- **Scope switch:** view *All* controls or one group. For UAE IA the groups are *Management* and *Technical*; for ISO 27001 they are *ISMS clauses* and *Annex A*; for ISO 9001 they are *Management system* (clauses 4–7, 9–10) and *Operation* (clause 8); for ISO 42001 they are *AIMS clauses* and *Annex A*; for NIST CSF they are *Govern* and *Identify, Protect, Detect, Respond, Recover*.
 - **Sub-tabs:**
 
 | Sub-tab | What it shows |
 |---|---|
 | 📊 Dashboard | KPIs and charts for the selected scope |
-| 🧾 Controls | Searchable controls explorer (*Requirements* for ISO 9001) |
+| 🧾 Controls | Searchable controls explorer (*Requirements* for ISO 9001, *Subcategories* for NIST CSF) |
 | 🧰 ISMS Tools | ISO 27001 toolkit (ISO 27001 only) |
 | 🧰 QMS Tools | ISO 9001 toolkit (ISO 9001 only) |
 | 🧰 AIMS Tools | ISO 42001 toolkit (ISO 42001 only) |
-| ⚠️ Risks | Risk register with heatmap (ISO 27001, PCI DSS, ISO 9001 and ISO 42001) |
-| 🔁 2013 → 2022 | Transition mapping (ISO 27001 only) |
+| 🧰 CSF Tools | NIST CSF toolkit (NIST CSF only) |
+| ⚠️ Risks | Risk register with heatmap (ISO 27001, PCI DSS, ISO 9001, ISO 42001 and NIST CSF) |
+| 🔁 2013 → 2022 / 1.1 → 2.0 | Transition mapping (ISO 27001 and NIST CSF) |
 | 📑 Reports & tools | Reports, exports, backup & restore |
 | 📘 Overview | Description of the framework |
 | 🧰 UAE IA Tools | The UAE IA template library (UAE IA only) |
@@ -834,6 +840,80 @@ The **📑 Reports & tools** sub-tab offers:
 
 ---
 
+## NIST CSF 2.0 tab
+
+The **🏛️ NIST CSF** tab covers the **NIST Cybersecurity Framework (CSF) 2.0**, published by the US National Institute of Standards and Technology in February 2024. It is voluntary guidance that any organisation, of any size or sector, can use to understand, assess, prioritise and communicate its cybersecurity risks.
+
+![Animated walkthrough: the NIST CSF dashboard and attributes, a subcategory with its NIST examples and ISO 27001 links, the 1.1 → 2.0 transition, the Organizational Profile with target Tiers and the NIST CSF template library](docs/animations/nistcsf.webp)
+
+- **106 subcategories** in 22 categories and 6 functions, taken from NIST's own machine-readable CSF 2.0 catalog:
+
+| Function | Categories | Subcategories | What it covers |
+|---|---|---|---|
+| GV Govern | 6 | 31 | Organizational context, risk management strategy, roles and responsibilities, policy, oversight, cybersecurity supply chain risk management |
+| ID Identify | 3 | 21 | Asset management, risk assessment, improvement |
+| PR Protect | 5 | 22 | Identity management, authentication and access control, awareness and training, data security, platform security, technology infrastructure resilience |
+| DE Detect | 2 | 11 | Continuous monitoring, adverse event analysis |
+| RS Respond | 4 | 13 | Incident management, analysis, reporting and communication, mitigation |
+| RC Recover | 2 | 8 | Incident recovery plan execution, recovery communication |
+
+- Each subcategory shows **NIST's outcome statement and implementation examples**, plus expected evidence and a self-assessment question.
+- **Scope switch:** *Govern* (new in CSF 2.0) or *Identify, Protect, Detect, Respond, Recover*.
+- **CSF attributes** on the dashboard (one chart each) and as explorer filters:
+  - **change from CSF 1.1**: new in 2.0 (20), same ID as 1.1 (18) or reorganised (68)
+  - **risk party**: NIST's own marking of first-party and third-party (supply chain) risk
+  - **ISO/IEC 27001 theme**: the ISMS clauses or Annex A theme the subcategory links to
+- **Organizational Profile:** CSF has no "shall" requirements. You choose the outcomes you target, so the portal speaks of *In Target Profile* and *Profile rationale* instead of a Statement of Applicability.
+- **🔁 1.1 → 2.0:** shows where every CSF 1.1 subcategory went in 2.0 (retained, incorporated or moved) and lists the 20 new subcategories. Search by a CSF 1.1 ID such as `PR.AC-1` to find its 2.0 home.
+- **Links to ISO 27001:** each subcategory links to related ISO/IEC 27001:2022 clauses and Annex A controls (for example GV.SC-07 to 5.22 supplier monitoring). These links are indicative and are not NIST's official informative references. Every subcategory has its own link, such as `#/f/nistcsf/c:GV.SC-07`.
+- **Risks** and **My assessment** work as they do for ISO 27001.
+
+> The tab is built on NIST CSF 2.0 (CSWP 29). When NIST publishes an update, the transition view can map it in the same way.
+
+---
+
+## CSF Tools (NIST CSF)
+
+The **🧰 CSF Tools** sub-tab groups 26 tools by the six CSF functions, then **Improve** and the template library. They follow NIST's own approach: build a Current and a Target **Organizational Profile**, rate your **Tiers**, analyse the gaps and keep an action plan.
+
+| Phase | Tools |
+|---|---|
+| **Govern** | 📋 CSF 2.0 self-assessment (106 questions in 22 sections) · 🎯 Organizational Profile (Current & Target) · Implementation Tiers · mission, stakeholders and dependencies · legal, regulatory and contractual requirements · risk appetite and tolerance · roles and resources · policies · oversight reviews and metrics · supplier and third-party register (C-SCRM) |
+| **Identify** | Asset inventory · threats and threat intelligence · vulnerabilities and disclosures · cybersecurity risk register · changes and exceptions |
+| **Protect** | Access reviews · awareness and training · backups and restore tests · platform security baselines · infrastructure resilience |
+| **Detect** | Monitoring coverage and detection use cases |
+| **Respond** | Incident register · incident and recovery communications |
+| **Recover** | Plans, tests and exercises |
+| **Improve** | Action plan and improvements |
+
+- **Organizational Profile:** for each subcategory, choose whether it is in your Target Profile, write the rationale or target outcome, and set the **current** and **target Tier** (1 Partial, 2 Risk Informed, 3 Repeatable, 4 Adaptive). A **gap** marker shows where the current Tier is below the target, and the current Tier sets the subcategory's status. Export it as CSV, PDF or Excel.
+- **Tiers:** rate how rigorous your cybersecurity risk governance, risk management and third-party risk management are.
+- An incident or an exercise with open actions raises an entry in the **action plan** in one click. Every register supports add, edit, delete, search, CSV import and export, and a PDF report.
+
+### NIST CSF template library
+
+The **📦 NIST CSF template library** is a documentation toolkit for a CSF programme. It has **91 templates**, all ready to download, and together they map to all 106 NIST CSF 2.0 subcategories. You find it in the CSF Tools tab and in the [Template library](#template-library) under *Information Security & Cyber*.
+
+| Tier | Documents | Templates | Examples |
+|---|---|---|---|
+| **1** | Policies & Strategy | 5 | Cybersecurity Risk Management Strategy, Cybersecurity Policy, Supply Chain Risk Management Policy and Strategy, Vulnerability Disclosure Policy |
+| **2** | Standards & Methodologies | 12 | Risk Appetite and Tolerance Statement, Cybersecurity Risk Assessment Methodology, Authentication Standard, Data Protection Standard |
+| **3** | Procedures & Plans | 30 | Vulnerability Management Procedure, Asset Life-cycle and Secure Disposal Procedure, Incident Response Plan, Incident Recovery Plan |
+| **4** | Records, Registers & Forms | 44 | Organizational Context Analysis, Business Impact Analysis, Roles and Responsibilities Matrix (RACI), Cybersecurity Performance Dashboard |
+
+The 16 categories follow the CSF categories, from **GV.OC / GV.RM · Context & Risk Management Strategy** to **RC · Recover: Recovery & Communication**, plus **Profiles, Tiers & Assessment**. That category holds pre-filled workbooks:
+
+- the **Organizational Profile workbook** (Current and Target) and the **Implementation Tiers assessment**
+- the **self-assessment workbook** of all 106 subcategories
+- the **CSF 1.1 → 2.0 transition map** and an indicative **CSF 2.0 → ISO/IEC 27001:2022 map**
+- a **CSF implementation roadmap**
+
+Every template carries a **template ID** (such as `CSF-DAT-003`), its type and tier, and the **CSF subcategories** it supports (search `PR.DS-11` to find the backup templates). Replace the `[placeholders]` with your organisation's details.
+
+The full catalogue is in **[docs/nistcsf-template-library.md](docs/nistcsf-template-library.md)**.
+
+---
+
 ## Coming-soon frameworks
 
 Frameworks that are not built yet have an animated *Coming soon* page with a short description. They also appear in the library with a **Soon** badge.
@@ -889,6 +969,7 @@ Imports and restores also recognise common synonyms (*Yes / Partial / No / N/A /
 - **PCI DSS v4.0.1 requirements:** requirement numbering and statements from the BSD-3-Clause [ComplianceAsCode](https://github.com/ComplianceAsCode/content) control file. The readiness checklist, SAQ wizard, tool text and the PCI DSS template library are original; the templates quote only the short requirement statements of that control file. The official standard and SAQs can be downloaded free from the [PCI Security Standards Council](https://www.pcisecuritystandards.org/document_library/); this portal is not affiliated with PCI SSC.
 - **ISO 9001:2015 requirements:** the requirement descriptions, guidance, gap questions, QMS Tools and the ISO 9001 template library are original paraphrases written for self-assessment, with no text from the standard. 
 - **ISO/IEC 42001:2023 requirements and controls:** the descriptions, guidance, gap questions, AIMS Tools and the ISO 42001 template library are original paraphrases written for self-assessment, with no text from the standard. EU AI Act and NIST AI RMF links are indicative orientation aids. 
+- **NIST CSF 2.0:** functions, categories, subcategories, implementation examples and the CSF 1.1 → 2.0 links come from NIST's official OSCAL catalog in [usnistgov/oscal-content](https://github.com/usnistgov/oscal-content). NIST CSF is a work of the US Government and is not subject to copyright in the United States; it is used here with attribution. The evidence lists, questions, attributes, ISO 27001 links, CSF Tools and the NIST CSF template library are original. This portal is not affiliated with or endorsed by NIST.
 - **Charts:** [Chart.js](https://www.chartjs.org/) (MIT).
 **ISO copyright:** ISO/IEC 27001, ISO/IEC 27002, ISO 9001 and ISO/IEC 42001 are copyrighted by ISO and IEC. This portal contains only control identifiers, titles and paraphrased descriptions, never the normative text of the standards. Buy the official standards from [iso.org](https://www.iso.org/standard/27001) or your national standards body.
 
