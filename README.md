@@ -42,16 +42,19 @@
 19. [NIST CSF 2.0 tab](#nist-csf-20-tab)
 20. [CSF Tools (NIST CSF)](#csf-tools-nist-csf)
    - [NIST CSF template library](#nist-csf-template-library)
-21. [Reports and exports](#reports-and-exports)
-22. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
-23. [Coming-soon frameworks](#coming-soon-frameworks)
-24. [Mobile and responsive design](#mobile-and-responsive-design)
-25. [Privacy and security](#privacy-and-security)
-26. [How the score is calculated](#how-the-score-is-calculated)
-27. [Status values](#status-values)
-28. [Credits, data sources and licences](#credits-data-sources-and-licences)
-29. [Licence](#licence)
-30. [Disclaimer](#disclaimer)
+21. [GDPR tab](#gdpr-tab)
+22. [GDPR Tools](#gdpr-tools)
+   - [GDPR template library](#gdpr-template-library)
+23. [Reports and exports](#reports-and-exports)
+24. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
+25. [Coming-soon frameworks](#coming-soon-frameworks)
+26. [Mobile and responsive design](#mobile-and-responsive-design)
+27. [Privacy and security](#privacy-and-security)
+28. [How the score is calculated](#how-the-score-is-calculated)
+29. [Status values](#status-values)
+30. [Credits, data sources and licences](#credits-data-sources-and-licences)
+31. [Licence](#licence)
+32. [Disclaimer](#disclaimer)
 
 > The short looping animations in this README show how to use each feature, with a caption for every step. They use **demo data** (a fictional "Demo Organisation LLC") and do not show any real organisation's compliance posture.
 
@@ -66,7 +69,7 @@ Open Compliance Hub is a web portal for tracking compliance with security regula
 - print-ready and Excel reports
 - a private **My assessment** mode, where anyone can run their own self-assessment in their browser
 
-Six frameworks are fully built today:
+Seven frameworks are fully built today:
 
 | Framework | Content |
 |---|---|
@@ -76,8 +79,9 @@ Six frameworks are fully built today:
 | 🏆 **ISO 9001:2015** (with Amd 1:2024) | **65** quality management system requirements in clauses 4–10, with PDCA phase, quality management principles, documented-information attributes, clause 4.3 applicability, links to the matching ISO 27001 clauses and a full **QMS Tools** suite |
 | 🤖 **ISO/IEC 42001:2023** | **32** AI management system requirements (clauses 4–10) and **38** Annex A AI controls, with AI life-cycle stage, Annex C AI objectives, NIST AI RMF function, AI role and indicative EU AI Act attributes, a Statement of Applicability, AI system impact assessment, links to ISO 27001 and ISO 9001, and a full **AIMS Tools** suite |
 | 🏛️ **NIST CSF 2.0** | **106** subcategories in 22 categories and 6 functions (Govern, Identify, Protect, Detect, Respond, Recover), with NIST's outcome statements and implementation examples, Organizational Profile (current and target Tier), the CSF 1.1 → 2.0 transition map, links to ISO 27001 and a full **CSF Tools** suite |
+| 🇪🇺 **GDPR** | **60** requirements of Regulation (EU) 2016/679 in 16 sections and 6 chapters (scope, principles, lawful bases, rights, controller and processor duties, security and breaches, DPIAs, the DPO, transfers, employment and research), each with the text of the article and a link to the official text, points to check, the Art. 83 fine tier, links to ISO 27001 and ISO 42001, and a full **GDPR Tools** suite with legal deadlines |
 
-GDPR, SOC 2, UAE PDPL and ADHICS are listed as **coming soon**.
+SOC 2, UAE PDPL and ADHICS are listed as **coming soon**.
 
 ---
 
@@ -99,9 +103,9 @@ GDPR, SOC 2, UAE PDPL and ADHICS are listed as **coming soon**.
 | **Landing page** | Animated hero (particle network), rotating framework names, animated counters, and a compliance library grouped by discipline, jurisdiction or type, with filters, search and tilt-on-hover cards |
 | **My frameworks** | Switch each framework on or off in the library; the counters, framework tabs and typed line follow only the frameworks you keep on. Your choice is saved in your browser |
 | **Template library** | Every framework's templates on one page: discipline › framework › category › template tree, breadcrumbs, and search and filters (jurisdiction, tier, type, availability) across all frameworks, linked both ways with each framework's own template tool |
-| **Framework tabs** | One tab per framework. Sub-tabs: Dashboard, Controls, Reports & tools, Overview; plus ISMS Tools, Risks and 2013 → 2022 for ISO 27001, PCI DSS Tools and Risks for PCI DSS, QMS Tools and Risks for ISO 9001, AIMS Tools and Risks for ISO 42001, CSF Tools, Risks and 1.1 → 2.0 for NIST CSF, and UAE IA Tools and the V1.0 Original for UAE IA |
+| **Framework tabs** | One tab per framework. Sub-tabs: Dashboard, Controls, Reports & tools, Overview; plus ISMS Tools, Risks and 2013 → 2022 for ISO 27001, PCI DSS Tools and Risks for PCI DSS, QMS Tools and Risks for ISO 9001, AIMS Tools and Risks for ISO 42001, CSF Tools, Risks and 1.1 → 2.0 for NIST CSF, GDPR Tools and Risks for GDPR, and UAE IA Tools and the V1.0 Original for UAE IA |
 | **Live dashboards** | Compliance gauge, KPI tiles, programme health, status, family, priority, maturity radar, applicability, SoA, heatmap, priority gaps and recent changes. Updates arrive in real time over Server-Sent Events |
-| **Controls explorer** | Family → category → control tree with full-text search and filters for family, status, priority, compliance category, applicability, SoA, ISO 27002 attributes, PCI DSS attributes (v4.0 status, goal, applies to, SAQ A) ISO 9001 attributes (PDCA phase, quality principles, documented information) and ISO 42001 attributes (AI life-cycle stage, AI objectives, NIST AI RMF function, AI role) and NIST CSF attributes (change from CSF 1.1, risk party, ISO 27001 theme); CSV export |
+| **Controls explorer** | Family → category → control tree with full-text search and filters for family, status, priority, compliance category, applicability, SoA, ISO 27002 attributes, PCI DSS attributes (v4.0 status, goal, applies to, SAQ A) ISO 9001 attributes (PDCA phase, quality principles, documented information) and ISO 42001 attributes (AI life-cycle stage, AI objectives, NIST AI RMF function, AI role) NIST CSF attributes (change from CSF 1.1, risk party, ISO 27001 theme) and GDPR attributes (applies to, Art. 5 principles, documentation, fine tier); CSV export |
 | **My assessment** | Your own assessment, saved in your browser only. Edit status, SoA, evidence, owners, notes and action items; save score snapshots; back up and restore as `.json` |
 | **Risk register** | Likelihood × impact register with a 5 × 5 heatmap, treatment, owner, due date and linked controls (ISO 27001) |
 | **ISMS Tools** | Gap assessment, SoA workbench, asset inventory, policies and procedures, evidence register, internal audit, corrective actions, management review, KPIs, and a 482-template ISMS library in four document tiers, each template mapped to clauses and Annex A |
@@ -109,8 +113,9 @@ GDPR, SOC 2, UAE PDPL and ADHICS are listed as **coming soon**.
 | **QMS Tools** | Gap assessment of all 65 ISO 9001 requirements, clause 4.3 applicability, context, interested parties, processes, objectives, changes, competence, calibration, documented information, suppliers, design, nonconforming outputs, customer feedback, KPIs, internal audit, management review, corrective action and improvement, and a 111-template ISO 9001 library covering all 65 requirements |
 | **AIMS Tools** | Gap assessment of all 70 ISO 42001 requirements and controls, Statement of Applicability for the 38 Annex A controls, AI roles and intended purpose, interested parties, AI system inventory, AI objectives, AI system impact assessments, changes, competence and AI literacy, documented information, datasets, model releases, AI suppliers, information for users, AI incidents, KPIs, internal audit, management review, corrective action and improvement, and a 96-template ISO 42001 library covering all 70 items |
 | **CSF Tools** | Self-assessment of all 106 NIST CSF 2.0 subcategories, Organizational Profile with current and target Tier per subcategory, Implementation Tiers, organizational context, legal requirements, risk appetite, roles, policies, oversight, supplier risk (C-SCRM), assets, threats, vulnerabilities, risks, changes, access reviews, training, backups, platform baselines, resilience, monitoring, incidents, communications, exercises, an action plan, and a 91-template NIST CSF library covering all 106 subcategories |
+| **GDPR Tools** | Gap assessment of all 60 GDPR requirements, applicability and maturity, privacy roles and the DPO, policies, training, supervisory authority and government requests, record of processing activities (Art. 30), legal bases and legitimate interests assessments, consent, privacy notices, retention, data subject requests with the one-month deadline (Art. 12(3)), automated decisions, DPIAs, privacy by design, security measures (Art. 32), processors and joint controllers, international transfers and TIAs, personal data breaches with the 72-hour deadline (Art. 33), audits, an action plan, and a 104-template GDPR library covering all 60 requirements |
 | **UAE IA Tools** | A 121-template UAE IA library in four document tiers (policies, standards and methodologies, procedures and plans, records and registers), covering all 188 UAE IA controls, with a pre-filled Statement of Applicability, gap workbook and evidence register |
-| **Reports** | Executive summary, Statement of Applicability (for ISO 9001: applicability under clause 4.3; for NIST CSF: the Organizational Profile), complete control report, gap and remediation report, and the risk register; as PDF (print), styled Excel or CSV |
+| **Reports** | Executive summary, Statement of Applicability (for ISO 9001: applicability under clause 4.3; for NIST CSF: the Organizational Profile; for GDPR: the applicability of GDPR requirements), complete control report, gap and remediation report, and the risk register; as PDF (print), styled Excel or CSV |
 | **Responsive** | Works on desktop, tablet and phone |
 
 ---
@@ -158,7 +163,7 @@ Each framework has a library ID built as `<jurisdiction>-<issuer>-<instrument>-<
 | UAE PDPL | `ae-fed-pdpl-2021` |
 | ADHICS | `ae-az-doh-adhics` |
 
-A library ID also works as a link: `#/f/int-iso-27001-2022` opens the ISO 27001 tab, `#/f/qms` opens ISO 9001, `#/f/aims` opens ISO 42001 and `#/f/csf` opens NIST CSF.
+A library ID also works as a link: `#/f/int-iso-27001-2022` opens the ISO 27001 tab, `#/f/qms` opens ISO 9001, `#/f/aims` opens ISO 42001, `#/f/csf` opens NIST CSF and `#/f/eu-gdpr` opens GDPR.
 
 ### Choose your frameworks
 
@@ -204,9 +209,9 @@ On the page you can:
 - **group by topic or by tier**, and expand or collapse every category
 - **download** a template straight from the list
 
-All templates in the library (ISO 27001, PCI DSS, UAE IA, ISO 9001, ISO 42001 and NIST CSF) are released under the same [MIT License](LICENSE) as the portal. The **📄 Licence** button in each framework's template tool opens it. Where templates reuse third-party control data (ISO 27001 and PCI DSS), the tool also links to the **third-party notices** that those data licences require.
+All templates in the library (ISO 27001, PCI DSS, UAE IA, ISO 9001, ISO 42001, NIST CSF and GDPR) are released under the same [MIT License](LICENSE) as the portal. The **📄 Licence** button in each framework's template tool opens it. Where templates reuse third-party control data (ISO 27001 and PCI DSS), the tool also links to the **third-party notices** that those data licences require.
 
-Every framework in the library is listed, including those without templates yet, so the tree always shows the whole library. Today six libraries are published: **482 ISO 27001 templates**, **112 PCI DSS v4.0.1 templates**, **121 UAE IA templates**, **111 ISO 9001 templates**, **96 ISO 42001 templates** and **91 NIST CSF templates**. Templates for other frameworks appear here as they are added.
+Every framework in the library is listed, including those without templates yet, so the tree always shows the whole library. Today seven libraries are published: **482 ISO 27001 templates**, **112 PCI DSS v4.0.1 templates**, **121 UAE IA templates**, **111 ISO 9001 templates**, **96 ISO 42001 templates**, **91 NIST CSF templates** and **104 GDPR templates**. Templates for other frameworks appear here as they are added.
 
 Each set of templates also stays in its framework's **Tools** tab, and the two link to each other: **Open in ISO 27001 tools →** from the library, and **📚 All frameworks** or the *Template library* note from the framework's template tool.
 
@@ -237,12 +242,13 @@ Every framework page follows the same layout, so once you know one tab you know 
 | Sub-tab | What it shows |
 |---|---|
 | 📊 Dashboard | KPIs and charts for the selected scope |
-| 🧾 Controls | Searchable controls explorer (*Requirements* for ISO 9001, *Subcategories* for NIST CSF) |
+| 🧾 Controls | Searchable controls explorer (*Requirements* for ISO 9001 and GDPR, *Subcategories* for NIST CSF) |
 | 🧰 ISMS Tools | ISO 27001 toolkit (ISO 27001 only) |
 | 🧰 QMS Tools | ISO 9001 toolkit (ISO 9001 only) |
 | 🧰 AIMS Tools | ISO 42001 toolkit (ISO 42001 only) |
 | 🧰 CSF Tools | NIST CSF toolkit (NIST CSF only) |
-| ⚠️ Risks | Risk register with heatmap (ISO 27001, PCI DSS, ISO 9001, ISO 42001 and NIST CSF) |
+| 🧰 GDPR Tools | GDPR toolkit (GDPR only) |
+| ⚠️ Risks | Risk register with heatmap (ISO 27001, PCI DSS, ISO 9001, ISO 42001, NIST CSF and GDPR) |
 | 🔁 2013 → 2022 / 1.1 → 2.0 | Transition mapping (ISO 27001 and NIST CSF) |
 | 📑 Reports & tools | Reports, exports, backup & restore |
 | 📘 Overview | Description of the framework |
@@ -914,6 +920,79 @@ The full catalogue is in **[docs/nistcsf-template-library.md](docs/nistcsf-templ
 
 ---
 
+## GDPR tab
+
+The **🇪🇺 GDPR** tab covers the **General Data Protection Regulation**, Regulation (EU) 2016/679. It has applied since 25 May 2018 to organisations established in the EU and to organisations elsewhere that offer goods or services to people in the EU or monitor their behaviour there.
+
+![Animated walkthrough: the GDPR dashboard and attributes, a requirement with the text of the article and the official-text link, the data subject request register with its one-month deadline, the breach register with its 72-hour deadline and the GDPR template library](docs/animations/gdpr.webp)
+
+- **60 requirements** that an organisation can be assessed against, in 16 sections and 6 chapters. Articles that address Member States, supervisory authorities or the EDPB are explained in the overview instead. Where one article holds separate duties, it is split, so each Art. 5(1) principle and Art. 28(1), (2) and (3) is its own requirement:
+
+| Chapter | Sections | Requirements | What it covers |
+|---|---|---|---|
+| I General provisions | 1 | 3 | Material and territorial scope, definitions, controller or processor |
+| II Principles | 4 | 14 | The Art. 5 principles and accountability, legal bases, consent, children, special category and criminal offence data, processing without identification |
+| III Rights of the data subject | 4 | 11 | Transparency, information, access, rectification, erasure, restriction, notification of recipients, portability, objection, automated decisions |
+| IV Controller and processor | 5 | 24 | Responsibility, privacy by design and by default, joint controllers, EU representative, processors, records of processing, cooperation, security, breach notification, DPIA and prior consultation, the DPO, codes and certification |
+| V Transfers | 1 | 6 | General principle, adequacy, appropriate safeguards, binding corporate rules, foreign authority requests, derogations |
+| IX Specific situations | 1 | 2 | Employment, research, archiving and statistics |
+
+- Each requirement shows the **text of the article** (folded by default), a plain-language summary, **points to check** (such as each item a privacy notice must contain, or each term a processor contract must cover), implementation guidance, expected evidence, a gap question and a link to the article in the **official text** on EUR-Lex.
+- **GDPR attributes** on the dashboard (one chart each) and as explorer filters:
+  - **applies to**: controller, processor or both
+  - **Art. 5 principles**: the principle the requirement serves
+  - **documentation**: the kind of evidence it produces (records, policies, notices, assessments, contracts, registers, notifications)
+  - **fine tier (Art. 83)**: up to €20 million or 4% (30 requirements), up to €10 million or 2% (24), or not listed (6)
+- **Applicability:** decide which requirements apply to you (for example, no processors or no transfers) and why, with a maturity rating for each.
+- **Links to ISO 27001 and ISO 42001:** each requirement links to related ISO/IEC 27001:2022 and ISO/IEC 42001:2023 clauses and controls, so you can reuse evidence. These links are indicative. Every requirement has its own link, such as `#/f/gdpr/c:Art.33(1)`.
+- **Risks** and **My assessment** work as they do for ISO 27001.
+
+> The tab follows the GDPR as it applies today. Regulation (EU) 2025/2518 adds procedural rules for cross-border cases from April 2027, and the European Commission's *Digital Omnibus* proposal of November 2025 would amend parts of the GDPR. Both are explained in the overview and will be added when they apply.
+
+---
+
+## GDPR Tools
+
+The **🧰 GDPR Tools** sub-tab groups 23 tools into seven areas, plus the template library. They cover the records and evidence the GDPR expects you to keep, and they follow how data protection authorities organise accountability work.
+
+| Area | Tools |
+|---|---|
+| **Governance** | 🧭 GDPR gap assessment (60 questions in 16 sections) · ✅ applicability and maturity · privacy roles and the DPO · policies and procedures · awareness and training · supervisory authority and government requests |
+| **Records and lawful processing** | 📒 Record of processing activities (Art. 30) · legal bases and legitimate interests assessments · consent mechanisms · privacy notices · retention schedule |
+| **Data subject rights** | 📨 Data subject requests · automated decisions and profiling |
+| **Risk, design and security** | DPIA register · privacy by design reviews · technical and organisational measures (Art. 32) · privacy risk register |
+| **Processors and transfers** | Processors, sub-processors and joint controllers · international transfers and transfer impact assessments |
+| **Breaches** | 🚨 Personal data breach register |
+| **Monitor and improve** | Monitoring and audits · action plan |
+
+- **Legal deadlines:** the data subject request register counts down **one month** from receipt, or three months when you record an extension (Art. 12(3)). The breach register counts down **72 hours** from the moment you became aware (Art. 33(1)), and shows *not required* for a breach unlikely to result in a risk. Each row shows the time left, *overdue*, *met* or *late*, and the summary counts overdue items. The deadlines are also in the CSV export and the PDF report.
+- **Ready-made rows:** the record of processing, notices, retention schedule, roles, policies and security measures start with typical entries you can adapt.
+- A breach or an audit finding raises an entry in the **action plan** in one click. Every register supports add, edit, delete, search, CSV import and export, and a PDF report.
+
+### GDPR template library
+
+The **📦 GDPR template library** is a documentation toolkit for a privacy programme. It has **104 templates**, all ready to download, and together they map to all 60 GDPR requirements. You find it in the GDPR Tools tab and in the [Template library](#template-library) under *Data Protection & Privacy*.
+
+| Tier | Documents | Templates | Examples |
+|---|---|---|---|
+| **1** | Policies | 11 | Data Protection Policy, Lawful Basis Policy, Records Retention Policy, Personal Data Breach Policy, International Data Transfer Policy |
+| **2** | Standards, Methodologies & Notices | 15 | Consent Standard, Transparency Standard, Privacy Notice (Customers and Website), Employee Privacy Notice, DPO Charter |
+| **3** | Procedures & Plans | 18 | Rights Request Handling Procedure, DPIA Procedure, Breach Response and Notification Procedure, Government Access Request Procedure |
+| **4** | Records, Registers & Forms | 60 | Record of Processing Activities, Legitimate Interests Assessment, Data Protection Impact Assessment, Data Processing Agreement (Art. 28), Transfer Impact Assessment |
+
+The 13 categories run from **Governance and accountability** to **Monitoring, audit and supervisory authorities**, plus **Programme and assessment**. That category holds pre-filled workbooks:
+
+- the **gap assessment workbook** of all 60 requirements, with guidance and expected evidence
+- the **applicability and maturity workbook**
+- an indicative **map to ISO/IEC 27001:2022 and ISO/IEC 42001:2023**
+- a **GDPR implementation roadmap**
+
+Every template carries a **template ID** (such as `GDPR-VEN-003`), its type and tier, and the **GDPR articles** it supports (search `Art.28` to find the processor templates). Replace the `[placeholders]` with your organisation's details, and have privacy notices and contracts reviewed by legal counsel before use.
+
+The full catalogue is in **[docs/gdpr-template-library.md](docs/gdpr-template-library.md)**.
+
+---
+
 ## Coming-soon frameworks
 
 Frameworks that are not built yet have an animated *Coming soon* page with a short description. They also appear in the library with a **Soon** badge.
@@ -970,6 +1049,7 @@ Imports and restores also recognise common synonyms (*Yes / Partial / No / N/A /
 - **ISO 9001:2015 requirements:** the requirement descriptions, guidance, gap questions, QMS Tools and the ISO 9001 template library are original paraphrases written for self-assessment, with no text from the standard. 
 - **ISO/IEC 42001:2023 requirements and controls:** the descriptions, guidance, gap questions, AIMS Tools and the ISO 42001 template library are original paraphrases written for self-assessment, with no text from the standard. EU AI Act and NIST AI RMF links are indicative orientation aids. 
 - **NIST CSF 2.0:** functions, categories, subcategories, implementation examples and the CSF 1.1 → 2.0 links come from NIST's official OSCAL catalog in [usnistgov/oscal-content](https://github.com/usnistgov/oscal-content). NIST CSF is a work of the US Government and is not subject to copyright in the United States; it is used here with attribution. The evidence lists, questions, attributes, ISO 27001 links, CSF Tools and the NIST CSF template library are original. This portal is not affiliated with or endorsed by NIST.
+- **GDPR:** the text of Regulation (EU) 2016/679 is shown with attribution to the Official Journal of the European Union, which is the only authentic version; each requirement links to it on [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj). EU legal texts may be reused under Commission Decision 2011/833/EU. The working copy of the text was taken from [gdpr-info.eu](https://gdpr-info.eu/). The summaries, points to check, guidance, questions, attributes, ISO links, GDPR Tools and the GDPR template library are original. This portal is not legal advice.
 - **Charts:** [Chart.js](https://www.chartjs.org/) (MIT).
 **ISO copyright:** ISO/IEC 27001, ISO/IEC 27002, ISO 9001 and ISO/IEC 42001 are copyrighted by ISO and IEC. This portal contains only control identifiers, titles and paraphrased descriptions, never the normative text of the standards. Buy the official standards from [iso.org](https://www.iso.org/standard/27001) or your national standards body.
 
