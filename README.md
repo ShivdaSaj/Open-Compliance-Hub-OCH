@@ -55,16 +55,19 @@
 28. [SOC 2 tab](#soc-2-tab)
 29. [SOC 2 Tools](#soc-2-tools)
    - [SOC 2 template library](#soc-2-template-library)
-30. [Reports and exports](#reports-and-exports)
-31. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
-32. [Coming-soon frameworks](#coming-soon-frameworks)
-33. [Mobile and responsive design](#mobile-and-responsive-design)
-34. [Privacy and security](#privacy-and-security)
-35. [How the score is calculated](#how-the-score-is-calculated)
-36. [Status values](#status-values)
-37. [Credits, data sources and licences](#credits-data-sources-and-licences)
-38. [Licence](#licence)
-39. [Disclaimer](#disclaimer)
+30. [HIPAA tab](#hipaa-tab)
+31. [HIPAA Tools](#hipaa-tools)
+   - [HIPAA template library](#hipaa-template-library)
+32. [Reports and exports](#reports-and-exports)
+33. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
+34. [Coming-soon frameworks](#coming-soon-frameworks)
+35. [Mobile and responsive design](#mobile-and-responsive-design)
+36. [Privacy and security](#privacy-and-security)
+37. [How the score is calculated](#how-the-score-is-calculated)
+38. [Status values](#status-values)
+39. [Credits, data sources and licences](#credits-data-sources-and-licences)
+40. [Licence](#licence)
+41. [Disclaimer](#disclaimer)
 
 > The short looping animations in this README show how to use each feature, with a caption for every step. They use **demo data** (a fictional "Demo Organisation LLC") and do not show any real organisation's compliance posture.
 
@@ -79,7 +82,7 @@ Open Compliance Hub is a web portal for tracking compliance with security regula
 - print-ready and Excel reports
 - a private **My assessment** mode, where anyone can run their own self-assessment in their browser
 
-Ten frameworks are fully built today:
+Eleven frameworks are fully built today:
 
 | Framework | Content |
 |---|---|
@@ -93,6 +96,7 @@ Ten frameworks are fully built today:
 | 🔐 **UAE PDPL** | **65** requirements of Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data in 14 sections and 7 areas (scope, lawful processing and consent, controller and processor duties, rights, security and impact assessment, cross-border transfers, the UAE Data Office), each with the text of the article in English, points to check, a comparison with the GDPR, the status of the Executive Regulations, links to the GDPR and ISO 27001, and a full **UAE PDPL Tools** suite |
 | 🏥 **ADHICS V2** | **147** items of the Abu Dhabi Healthcare Information and Cyber Security Standard (Department of Health – Abu Dhabi): 16 Section A governance requirements and **131** Section B controls in 11 domains, each with the DoH control demands, a checklist, the control category (Basic, Transitional, Advanced, Service Provider), healthcare specifics, DoH's map to the UAE IA Regulation, links to the UAE PDPL and ISO 27001, and a full **ADHICS Tools** suite |
 | ✅ **SOC 2** | **61** AICPA Trust Services Criteria (2017, with the revised points of focus of 2022): the common criteria CC1–CC9 (Security) and the criteria for Availability, Confidentiality, Processing Integrity and Privacy, each with the criterion statement, **325** points of focus to consider, the COSO component and principle, a scoping wizard for the categories and the report type (Type 1 or Type 2), links to ISO 27001, NIST CSF and the GDPR, and a full **SOC 2 Tools** suite |
+| 🩺 **HIPAA** | **121** requirements of the HIPAA Privacy, Security and Breach Notification Rules (45 CFR Parts 160 and 164) under 46 standards, with the regulation text, the **2026 Privacy Rule** changes that apply from 19 July 2027, required and addressable Security Rule specifications, who each requirement applies to, an applicability wizard for covered entities and business associates, links to ISO 27001, NIST CSF and the GDPR, and a full **HIPAA Tools** suite |
 
 New frameworks appear in the library with a **Soon** badge until their content is published.
 
@@ -109,7 +113,7 @@ The landing page explains what sets the hub apart, below the compliance library.
 - frameworks in the library
 - disciplines
 - jurisdictions
-- templates you can download (1,474 today)
+- templates you can download (1,587 today)
 
 **What makes it different:**
 
@@ -119,7 +123,7 @@ The landing page explains what sets the hub apart, below the compliance library.
 | 🗂️ | **Organised your way** | Group the library by discipline, jurisdiction or type, filter it by industry, and [switch off](#choose-your-frameworks) the frameworks you do not need. |
 | 🔒 | **Private by design** | [My assessment](#two-modes-live-portal-and-my-assessment) stays in your browser. No account, no upload and no tracking scripts; back it up as a file whenever you like. |
 | 📊 | **Live dashboards** | Scores, heatmaps and charts for every framework, built on its own attributes and updated the moment the published posture changes. |
-| 🧭 | **Scoping wizards** | Answer a few questions to find what applies (PCI DSS SAQ, ADHICS control categories, SOC 2 trust services categories and more), then scope the controls in one click. |
+| 🧭 | **Scoping wizards** | Answer a few questions to find what applies (PCI DSS SAQ, ADHICS control categories, SOC 2 trust services categories, HIPAA covered entity or business associate and more), then scope the controls in one click. |
 | 🧰 | **Toolkits per framework** | Gap assessments, Statements of Applicability, registers and questionnaires, with legal and internal deadline clocks and an action plan. |
 | 📦 | **Template library** | Over 1,000 ready-to-download policies, procedures, registers and forms in four document tiers, each mapped to the controls it supports ([Template library](#template-library)). |
 | 🔗 | **Connected frameworks** | Controls link across ISO 27001, NIST CSF, GDPR, UAE IA and more, so one piece of work counts towards several obligations. |
@@ -139,7 +143,7 @@ Every framework is a pack described along four dimensions. The **Modular by desi
 | ⚖️ **Type** | How binding it is | Laws & Regulations · Certifiable Standards · Industry & Contractual · Attestation Reports · Frameworks & Guidance | opens the library grouped by type, at that group |
 | 🏭 **Industry** | Who it is aimed at | Cloud & service providers · Critical infrastructure · Financial services · Government · Healthcare · Payments | filters the library to that industry: the frameworks aimed at it plus those for all sectors |
 
-For example, the **Healthcare** tile shows ADHICS plus the six frameworks that apply to all sectors. The **Attestation Reports** tile takes you to SOC 2. Tiles are built from the framework metadata, so a new framework appears in them without any extra work.
+For example, the **Healthcare** tile shows ADHICS and HIPAA plus the six frameworks that apply to all sectors. The **Attestation Reports** tile takes you to SOC 2. Tiles are built from the framework metadata, so a new framework appears in them without any extra work.
 
 ### How it works
 
@@ -168,9 +172,9 @@ For example, the **Healthcare** tile shows ADHICS plus the six frameworks that a
 | **Why OCH** | Live numbers, twelve differentiators, a **Modular by design** explorer by discipline, jurisdiction, type and industry whose tiles open the library grouped or filtered that way, and the five steps of how it works |
 | **My frameworks** | Switch each framework on or off in the library; the counters, framework tabs and typed line follow only the frameworks you keep on. Your choice is saved in your browser |
 | **Template library** | Every framework's templates on one page: discipline › framework › category › template tree, breadcrumbs, and search and filters (jurisdiction, tier, type, availability) across all frameworks, linked both ways with each framework's own template tool |
-| **Framework tabs** | One tab per framework. Sub-tabs: Dashboard, Controls, Reports & tools, Overview; plus ISMS Tools, Risks and 2013 → 2022 for ISO 27001, PCI DSS Tools and Risks for PCI DSS, QMS Tools and Risks for ISO 9001, AIMS Tools and Risks for ISO 42001, CSF Tools, Risks and 1.1 → 2.0 for NIST CSF, GDPR Tools and Risks for GDPR, UAE PDPL Tools and Risks for UAE PDPL, ADHICS Tools and Risks for ADHICS, SOC 2 Tools and Risks for SOC 2, and UAE IA Tools and the V1.0 Original for UAE IA |
+| **Framework tabs** | One tab per framework. Sub-tabs: Dashboard, Controls, Reports & tools, Overview; plus ISMS Tools, Risks and 2013 → 2022 for ISO 27001, PCI DSS Tools and Risks for PCI DSS, QMS Tools and Risks for ISO 9001, AIMS Tools and Risks for ISO 42001, CSF Tools, Risks and 1.1 → 2.0 for NIST CSF, GDPR Tools and Risks for GDPR, UAE PDPL Tools and Risks for UAE PDPL, ADHICS Tools and Risks for ADHICS, SOC 2 Tools and Risks for SOC 2, HIPAA Tools and Risks for HIPAA, and UAE IA Tools and the V1.0 Original for UAE IA |
 | **Live dashboards** | Compliance gauge, KPI tiles, programme health, status, family, priority, maturity radar, applicability, SoA, heatmap, priority gaps and recent changes. Updates arrive in real time over Server-Sent Events |
-| **Controls explorer** | Family → category → control tree with full-text search and filters for family, status, priority, compliance category, applicability, SoA, ISO 27002 attributes, PCI DSS attributes (v4.0 status, goal, applies to, SAQ A) ISO 9001 attributes (PDCA phase, quality principles, documented information) and ISO 42001 attributes (AI life-cycle stage, AI objectives, NIST AI RMF function, AI role) NIST CSF attributes (change from CSF 1.1, risk party, ISO 27001 theme) GDPR attributes (applies to, Art. 5 principles, documentation, fine tier) UAE PDPL attributes (role, Art. 5 controls, documentation, comparison with the GDPR, Executive Regulations) ADHICS attributes (control category, control type, healthcare specifics, Service Provider, standard reference) and SOC 2 attributes (trust services category, COSO component and principle, control type, 2022 points of focus); CSV export |
+| **Controls explorer** | Family → category → control tree with full-text search and filters for family, status, priority, compliance category, applicability, SoA, ISO 27002 attributes, PCI DSS attributes (v4.0 status, goal, applies to, SAQ A) ISO 9001 attributes (PDCA phase, quality principles, documented information) and ISO 42001 attributes (AI life-cycle stage, AI objectives, NIST AI RMF function, AI role) NIST CSF attributes (change from CSF 1.1, risk party, ISO 27001 theme) GDPR attributes (applies to, Art. 5 principles, documentation, fine tier) UAE PDPL attributes (role, Art. 5 controls, documentation, comparison with the GDPR, Executive Regulations) ADHICS attributes (control category, control type, healthcare specifics, Service Provider, standard reference) SOC 2 attributes (trust services category, COSO component and principle, control type, 2022 points of focus) and HIPAA attributes (rule, standard or required/addressable specification, applies to, documentation, 2025–2027 rulemaking); CSV export |
 | **My assessment** | Your own assessment, saved in your browser only. Edit status, SoA, evidence, owners, notes and action items; save score snapshots; back up and restore as `.json` |
 | **Risk register** | Likelihood × impact register with a 5 × 5 heatmap, treatment, owner, due date and linked controls (ISO 27001) |
 | **ISMS Tools** | Gap assessment, SoA workbench, asset inventory, policies and procedures, evidence register, internal audit, corrective actions, management review, KPIs, and a 482-template ISMS library in four document tiers, each template mapped to clauses and Annex A |
@@ -182,6 +186,7 @@ For example, the **Healthcare** tile shows ADHICS plus the six frameworks that a
 | **UAE PDPL Tools** | Gap assessment of all 65 UAE PDPL requirements, applicability and maturity, scope (free zones and sector laws), privacy roles and the DPO, policies, training, the UAE Data Office and grievances (30 days, Art. 25), record of personal data, processing grounds, consent, privacy notices, retention, rights requests and breaches on internal targets you can change (30 days, 72 hours), automated decisions, impact assessments, privacy by design, security measures, processors, cross-border transfers, audits, Executive Regulations readiness, an action plan, and a 96-template UAE PDPL library covering all 65 requirements |
 | **ADHICS Tools** | Gap assessment of all 147 ADHICS items, Statement of Applicability, a control category wizard, the ISGC and HIIP Workgroup, compliance reports to DoH, the DoH baseline policies, assets, medical devices and IoMT, access, physical security, changes, backups (DoH Circular 191/2026), vulnerabilities, cloud, privacy records, third parties, incidents on the DoH Incident Notification Matrix, data breaches on the 72-hour clock, continuity, audits and DoH findings, KPIs, an action plan, and a 129-template ADHICS library covering all 147 items |
 | **SOC 2 Tools** | A scoping wizard, readiness assessment of all 61 criteria, criteria in scope, the system description (DC 200), control matrix, evidence requests (PBC list), Type 2 test samples, exceptions and management responses, CUECs, subservice organisations, SOC reports and bridge letters, the operational records auditors sample, incidents, privacy requests and breaches on internal clocks, a watch list for the proposed 2027 criteria, audits, KPIs, an action plan, and a 132-template SOC 2 library covering all 61 criteria |
+| **HIPAA Tools** | An applicability wizard, readiness assessment of all 121 requirements, applicability with addressable decisions, the security risk analysis and ePHI inventory, safeguards, contingency tests and security incidents, breaches on the 60-day clocks, rights requests on the access, amendment and accounting clocks, business associate agreements, officials, policies, training, evaluations, a HIPAA Rules update watch, a remediation plan, and a 113-template HIPAA library covering all 121 requirements |
 | **UAE IA Tools** | A 121-template UAE IA library in four document tiers (policies, standards and methodologies, procedures and plans, records and registers), covering all 188 UAE IA controls, with a pre-filled Statement of Applicability, gap workbook and evidence register |
 | **Reports** | Executive summary, Statement of Applicability (for ISO 9001: applicability under clause 4.3; for NIST CSF: the Organizational Profile; for GDPR and UAE PDPL: the applicability of their requirements), complete control report, gap and remediation report, and the risk register; as PDF (print), styled Excel or CSV |
 | **Responsive** | Works on desktop, tablet and phone |
@@ -208,9 +213,9 @@ Below the hero, the **Compliance library** lists every framework as a card, grou
 
 | Group by | Groups | Built-in frameworks |
 |---|---|---|
-| **Discipline** (default): what it protects | Information Security & Cyber · Data Protection & Privacy · Payments & Financial Services · Cloud & Service Assurance · Sector-Specific Security · Resilience & Continuity · AI & Emerging Technology · Governance, Risk & Quality | UAE IA, ISO 27001, NIST CSF · GDPR, UAE PDPL · PCI DSS · SOC 2 · ADHICS · ISO 42001 · ISO 9001 |
-| **Jurisdiction**: where it applies | International · regions (European Union, GCC) · countries, with emirates, states and free zones under their country | ISO 27001, ISO 9001, ISO 42001, PCI DSS · GDPR · UAE IA, UAE PDPL, ADHICS (Abu Dhabi) · NIST CSF, SOC 2 |
-| **Type**: how binding it is | Laws & Regulations · Certifiable Standards · Industry & Contractual · Attestation Reports · Frameworks & Guidance | UAE IA, GDPR, UAE PDPL, ADHICS · ISO 27001, ISO 9001, ISO 42001 · PCI DSS · SOC 2 · NIST CSF |
+| **Discipline** (default): what it protects | Information Security & Cyber · Data Protection & Privacy · Payments & Financial Services · Cloud & Service Assurance · Sector-Specific Security · Resilience & Continuity · AI & Emerging Technology · Governance, Risk & Quality | UAE IA, ISO 27001, NIST CSF · GDPR, UAE PDPL, HIPAA · PCI DSS · SOC 2 · ADHICS · ISO 42001 · ISO 9001 |
+| **Jurisdiction**: where it applies | International · regions (European Union, GCC) · countries, with emirates, states and free zones under their country | ISO 27001, ISO 9001, ISO 42001, PCI DSS · GDPR · UAE IA, UAE PDPL, ADHICS (Abu Dhabi) · NIST CSF, SOC 2, HIPAA |
+| **Type**: how binding it is | Laws & Regulations · Certifiable Standards · Industry & Contractual · Attestation Reports · Frameworks & Guidance | UAE IA, GDPR, UAE PDPL, ADHICS, HIPAA · ISO 27001, ISO 9001, ISO 42001 · PCI DSS · SOC 2 · NIST CSF |
 
 Only groups that hold a framework are shown. A row of jump links above the groups takes you to any group and shows how many frameworks it has.
 
@@ -229,11 +234,12 @@ Each framework has a library ID built as `<jurisdiction>-<issuer>-<instrument>-<
 | NIST CSF 2.0 | `us-nist-csf-2.0` |
 | GDPR | `eu-gdpr-2016-679` |
 | SOC 2 | `us-aicpa-soc2` |
+| HIPAA | `us-hhs-hipaa` |
 | UAE IA | `ae-tdra-ia-1.1` |
 | UAE PDPL | `ae-fed-pdpl-2021` |
 | ADHICS | `ae-az-doh-adhics` |
 
-A library ID also works as a link: `#/f/int-iso-27001-2022` opens the ISO 27001 tab, `#/f/qms` opens ISO 9001, `#/f/aims` opens ISO 42001, `#/f/csf` opens NIST CSF, `#/f/eu-gdpr` opens GDPR, `#/f/pdpl` opens UAE PDPL, `#/f/adhics-v2` opens ADHICS and `#/f/tsc` opens SOC 2.
+A library ID also works as a link: `#/f/int-iso-27001-2022` opens the ISO 27001 tab, `#/f/qms` opens ISO 9001, `#/f/aims` opens ISO 42001, `#/f/csf` opens NIST CSF, `#/f/eu-gdpr` opens GDPR, `#/f/pdpl` opens UAE PDPL, `#/f/adhics-v2` opens ADHICS, `#/f/tsc` opens SOC 2 and `#/f/45-cfr-164` opens HIPAA.
 
 ### Choose your frameworks
 
@@ -279,9 +285,9 @@ On the page you can:
 - **group by topic or by tier**, and expand or collapse every category
 - **download** a template straight from the list
 
-All templates in the library (ISO 27001, PCI DSS, UAE IA, ISO 9001, ISO 42001, NIST CSF, GDPR, UAE PDPL, ADHICS and SOC 2) are released under the same [MIT License](LICENSE) as the portal. The **📄 Licence** button in each framework's template tool opens it. Where templates reuse third-party control data (ISO 27001 and PCI DSS), the tool also links to the **third-party notices** that those data licences require.
+All templates in the library (ISO 27001, PCI DSS, UAE IA, ISO 9001, ISO 42001, NIST CSF, GDPR, UAE PDPL, ADHICS, SOC 2 and HIPAA) are released under the same [MIT License](LICENSE) as the portal. The **📄 Licence** button in each framework's template tool opens it. Where templates reuse third-party control data (ISO 27001 and PCI DSS), the tool also links to the **third-party notices** that those data licences require.
 
-Every framework in the library is listed, including those without templates yet, so the tree always shows the whole library. Today ten libraries are published: **482 ISO 27001 templates**, **112 PCI DSS v4.0.1 templates**, **121 UAE IA templates**, **111 ISO 9001 templates**, **96 ISO 42001 templates**, **91 NIST CSF templates**, **104 GDPR templates**, **96 UAE PDPL templates**, **129 ADHICS templates** and **132 SOC 2 templates**. Templates for other frameworks appear here as they are added.
+Every framework in the library is listed, including those without templates yet, so the tree always shows the whole library. Today eleven libraries are published: **482 ISO 27001 templates**, **112 PCI DSS v4.0.1 templates**, **121 UAE IA templates**, **111 ISO 9001 templates**, **96 ISO 42001 templates**, **91 NIST CSF templates**, **104 GDPR templates**, **96 UAE PDPL templates**, **129 ADHICS templates**, **132 SOC 2 templates** and **113 HIPAA templates**. Templates for other frameworks appear here as they are added.
 
 Each set of templates also stays in its framework's **Tools** tab, and the two link to each other: **Open in ISO 27001 tools →** from the library, and **📚 All frameworks** or the *Template library* note from the framework's template tool.
 
@@ -306,7 +312,7 @@ Every framework page follows the same layout, so once you know one tab you know 
 - **Header:** icon, name, status pill (Live / Coming soon), category, jurisdiction, version and last-updated date.
 - **Data source switch:** 🌐 **Live portal** or ✏️ **My assessment** (see the next section).
 - **Live indicator:** shows "Live updates on" while the real-time connection is active. When the published data changes, the dashboard refreshes by itself.
-- **Scope switch:** view *All* controls or one group. For UAE IA the groups are *Management* and *Technical*; for ISO 27001 they are *ISMS clauses* and *Annex A*; for ISO 9001 they are *Management system* (clauses 4–7, 9–10) and *Operation* (clause 8); for ISO 42001 they are *AIMS clauses* and *Annex A*; for NIST CSF they are *Govern* and *Identify, Protect, Detect, Respond, Recover*; for ADHICS they are *Section A – Governance and framework* and *Section B – Control requirements*; for SOC 2 they are *Common criteria (Security)* and *Additional criteria*.
+- **Scope switch:** view *All* controls or one group. For UAE IA the groups are *Management* and *Technical*; for ISO 27001 they are *ISMS clauses* and *Annex A*; for ISO 9001 they are *Management system* (clauses 4–7, 9–10) and *Operation* (clause 8); for ISO 42001 they are *AIMS clauses* and *Annex A*; for NIST CSF they are *Govern* and *Identify, Protect, Detect, Respond, Recover*; for ADHICS they are *Section A – Governance and framework* and *Section B – Control requirements*; for SOC 2 they are *Common criteria (Security)* and *Additional criteria*; for HIPAA they are the rules (*General provisions*, *Security Rule*, *Breach Notification Rule*, *Privacy Rule*).
 - **Sub-tabs:**
 
 | Sub-tab | What it shows |
@@ -321,7 +327,8 @@ Every framework page follows the same layout, so once you know one tab you know 
 | 🧰 UAE PDPL Tools | UAE PDPL toolkit (UAE PDPL only) |
 | 🧰 ADHICS Tools | ADHICS toolkit (ADHICS only) |
 | 🧰 SOC 2 Tools | SOC 2 toolkit (SOC 2 only) |
-| ⚠️ Risks | Risk register with heatmap (ISO 27001, PCI DSS, ISO 9001, ISO 42001, NIST CSF, GDPR, UAE PDPL, ADHICS and SOC 2) |
+| 🧰 HIPAA Tools | HIPAA toolkit (HIPAA only) |
+| ⚠️ Risks | Risk register with heatmap (ISO 27001, PCI DSS, ISO 9001, ISO 42001, NIST CSF, GDPR, UAE PDPL, ADHICS, SOC 2 and HIPAA) |
 | 🔁 2013 → 2022 / 1.1 → 2.0 | Transition mapping (ISO 27001 and NIST CSF) |
 | 📑 Reports & tools | Reports, exports, backup & restore |
 | 📘 Overview | Description of the framework |
@@ -1272,6 +1279,96 @@ The full catalogue is in **[docs/soc2-template-library.md](docs/soc2-template-li
 
 ---
 
+## HIPAA tab
+
+The **🩺 HIPAA** tab covers the **HIPAA Privacy, Security and Breach Notification Rules** (45 CFR Parts 160 and 164), the US rules for protected health information (PHI) that apply to health plans, health care clearinghouses, health care providers that bill electronically, and their business associates. They are enforced by the HHS Office for Civil Rights (OCR).
+
+![Animated walkthrough: the HIPAA dashboard and requirement attributes, a requirement with its 45 CFR text and the 2026 Privacy Rule changes, the applicability wizard, breaches on the 60-day clock, rights requests on their clocks and the HIPAA template library](docs/animations/hipaa.webp)
+
+- **121 requirements** under 46 standards in 11 groups:
+
+| Rule | Groups | Requirements |
+|---|---|---|
+| General provisions | Applicability, hybrid entities, preemption of state law, cooperation with HHS | 4 |
+| Security Rule (Subpart C) | General rules, administrative, physical and technical safeguards, organizational requirements, documentation | 52 |
+| Breach Notification Rule (Subpart D) | Risk assessment, notice to individuals, the media and HHS, business associates, law enforcement delay | 9 |
+| Privacy Rule (Subpart E) | Uses and disclosures, notice and individual rights, administrative requirements | 56 |
+
+- Security Rule implementation specifications are requirements of their own: **72** standards, **27** required and **22** addressable specifications. For an addressable one you record whether you implemented it, used an equivalent measure, or found it not reasonable and appropriate (§ 164.306(d)).
+- Each requirement shows the **regulation text** from eCFR (folded by default, with a link to the paragraph), plus implementation guidance, expected evidence and a readiness question.
+- **2026 Privacy Rule** (91 FR 74848): published on 19 November 2026, in force on 19 January 2027, and compliance is required by **19 July 2027**. Where it changes a requirement, the new text is shown below the current text. Among the changes:
+  - access requests: 15 calendar days instead of 30, with one 30-day extension;
+  - a fee schedule for copies, and free access through internet-based methods;
+  - a revised notice of privacy practices with no written acknowledgment;
+  - disclosures for care coordination and to social services;
+  - a transition period for business associate agreements, ending on 18 January 2028 at the latest.
+- **Rule changes tracked:** the January 2025 **Security Rule proposals** (90 FR 898) are tagged *proposed, not final*. Most of the 2024 reproductive health care rule was struck down by a federal court in 2025; the tab shows the text in force before it.
+- **HIPAA attributes** on the dashboard (one chart each) and as explorer filters:
+  - **rule**
+  - **standard or implementation specification** (required or addressable)
+  - **applies to** (covered entities, business associates, or one kind of covered entity)
+  - **documentation** needed
+  - **2025–2027 rulemaking**
+- **Applicability** replaces the Statement of Applicability, with a justification for each requirement.
+- **Links:** indicative links from each requirement to ISO/IEC 27001:2022, NIST CSF 2.0 and the GDPR. Every requirement has its own link, such as `#/f/hipaa/c:164.524(b)`.
+- The **overview** explains who must comply, required and addressable specifications, the breach clocks, what is changing in 2025–2027 and the civil money penalty tiers.
+- **Risks** and **My assessment** work as they do for ISO 27001.
+
+> The CFR and Federal Register text is a US government work in the public domain. The guidance, evidence, mappings, tools and templates are the hub's own work and are not legal advice. The official text prevails.
+
+---
+
+## HIPAA Tools
+
+The **🧰 HIPAA Tools** sub-tab groups 28 tools into seven areas, plus official resources and the template library.
+
+| Area | Tools |
+|---|---|
+| **Applicability and readiness** | 🎯 HIPAA applicability wizard · 🧭 readiness assessment (121 questions) · ✅ applicability of HIPAA requirements |
+| **Security Rule** | Security risk analysis · ePHI systems and asset inventory · addressable specification decisions · access authorization and reviews · information system activity reviews · facility, workstations and devices · technical safeguards · contingency plan backups and tests · 🚨 security incident log |
+| **Breach notification** | 🛑 breaches of unsecured PHI · breaches under 500: annual HHS report |
+| **Privacy Rule** | 🙋 individual rights requests · accounting of disclosures log · authorizations and disclosure decisions · notice of privacy practices · privacy complaints |
+| **Business associates** | Business associates and agreements |
+| **Officials, policies and workforce** | Security and privacy officials · policies and procedures · training and awareness · workforce sanctions |
+| **Evaluation and improvement** | Evaluations and audits · OCR investigations and compliance reviews · 🔭 HIPAA Rules update watch · remediation plan |
+
+- **Applicability wizard:** answer whether you are a health plan, a health care provider, a clearinghouse or a business associate (or both), whether you are a hybrid entity, and whether your business associate agreements predate 19 November 2026. You get:
+  - the requirements that apply, and one click marks the others *not applicable*
+  - the dates to plan for, such as the 19 July 2027 compliance date
+  - what the business associate agreement transition means for you
+- **Clocks** set by the rules, each with the section that sets it:
+  - breaches: notify individuals within **60 days** of discovery (§ 164.404); the clock is off when the risk assessment finds a low probability of compromise
+  - breaches under 500: report to HHS within 60 days after the end of the calendar year (§ 164.408)
+  - access: **30 days**, or **15 days** for requests from 19 July 2027, with one 30-day extension (§ 164.524)
+  - amendment and accounting of disclosures: 60 days, with one 30-day extension (§ 164.526, § 164.528)
+  - security incidents: internal containment targets by severity, as the rules set none
+
+  Each row shows the time left, *overdue*, *met* or *late*.
+- The addressable decisions register lists all 22 addressable specifications, and the update watch lists the 2026 Privacy Rule, the Security Rule proposals and the 2025 court decision.
+- Activity reviews, technical safeguards, contingency tests and evaluations raise an entry in the **remediation plan** in one click. Every register supports add, edit, delete, search, CSV import and export, and a PDF report.
+
+### HIPAA template library
+
+The **📦 HIPAA template library** is a documentation toolkit for a HIPAA programme. It has **113 templates**, all ready to download, and together they map to all 121 requirements. You find it in the HIPAA Tools tab and in the [Template library](#template-library) under *Data Protection & Privacy*.
+
+| Tier | Documents | Templates | Examples |
+|---|---|---|---|
+| **1** | Policies | 9 | HIPAA Compliance Policy, Information Security Policy, Privacy Policy, Sanction Policy |
+| **2** | Standards, Methodologies & Statements | 11 | Security Risk Analysis Methodology, Encryption Standard, Business Associate Agreement, Notice of Privacy Practices, Fee Schedule for Copies of PHI |
+| **3** | Procedures & Plans | 34 | Risk Management Plan, Security Incident Response Plan, Breach Notification Procedure, Individual Rights Request Procedure |
+| **4** | Records, Registers & Forms | 59 | Covered Entity and Business Associate Determination, Security Risk Register, Breach Risk Assessment Form (Four Factors), Accounting of Disclosures Log |
+
+The 13 categories run from **Governance and compliance programme** to **Evaluation, audit and OCR**, plus:
+
+- **Business associates:** the agreement, a clause checklist, the inventory, the breach report to the covered entity, group health plan documents and a data use agreement
+- **Programme and assessment:** a readiness workbook of all 121 requirements, an applicability workbook, a map to ISO/IEC 27001:2022, NIST CSF 2.0 and the GDPR, a 2026 Privacy Rule change plan, a roadmap and a document checklist
+
+Every template carries a **template ID** (such as `HIP-BAM-003`), its type and tier, and the **requirements** it supports (search `164.524` to find the access templates). Replace the `[placeholders]` with your organisation's details and have the documents reviewed by counsel.
+
+The full catalogue is in **[docs/hipaa-template-library.md](docs/hipaa-template-library.md)**.
+
+---
+
 ## Reports and exports
 
 The **📑 Reports & tools** sub-tab offers:
@@ -1362,6 +1459,7 @@ Imports and restores also recognise common synonyms (*Yes / Partial / No / N/A /
 - **UAE PDPL:** the text of Federal Decree-Law No. 45 of 2021 is shown in the hub's own English working translation of the Arabic text published in the Official Gazette, which is the only authentic version; each requirement links to the law on the [UAE Legislation portal](https://uaelegislation.gov.ae/en/legislations/1972). The summaries, points to check, guidance, questions, attributes, GDPR and ISO links, UAE PDPL Tools and the UAE PDPL template library are original. This portal is not affiliated with the UAE Data Office and is not legal advice.
 - **ADHICS V2:** the control demands of the Abu Dhabi Healthcare Information and Cyber Security Standard (DOH/SD/ICSO/ADHICS/V2/2024) are © Department of Health – Abu Dhabi and are quoted with attribution so they can be assessed; each control links to the [standard](https://www.doh.gov.ae/-/media/Feature/Resources/Standards/ADHICS-v2-standard.ashx). The control categories and the UAE IA mapping come from its appendices. The incident and breach clocks follow the [Implementation Guideline](https://www.doh.gov.ae/-/media/Feature/Resources/Guidelines/ADHICS-v2-implemetation-guideline.ashx), and the backup tracking follows DoH [Circular 191/2026](https://www.doh.gov.ae/-/media/FF8577BD1BFA4892AB35B6AAE235847C.ashx). See the [AAMEN programme](https://www.doh.gov.ae/en/programs-initiatives/Aamen) for all official documents. The guidance, questions, attributes, ISO and PDPL links, ADHICS Tools and the ADHICS template library are original. This portal is not affiliated with DoH.
 - **SOC 2:** the criterion statements of the [2017 Trust Services Criteria (with Revised Points of Focus – 2022)](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022) are © AICPA and are quoted with attribution so they can be assessed; points of focus are listed by title only. The criteria structure and point-of-focus titles were checked against the open data of [CISO Assistant](https://github.com/intuitem/ciso-assistant-community) and [OpenGRC](https://github.com/LeeMangold/OpenGRC). The system description tool follows the [2018 Description Criteria (DC 200)](https://www.aicpa-cima.com/resources/download/get-description-criteria-for-your-organizations-soc-2-r-report); see the [AICPA SOC 2 page](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2) and the [proposed 2027 criteria](https://www.aicpa-cima.com/resources/download/aicpa-exposure-drafts-proposed-2027-soc-2-trust-services-criteria-and-description-criteria). SOC 2® is a registered trademark of the AICPA. The guidance, questions, attributes, ISO, CSF and GDPR links, SOC 2 Tools and the SOC 2 template library are original. This portal is not affiliated with the AICPA.
+- **HIPAA:** the regulation text is from [45 CFR Part 160](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-160) and [Part 164](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164) on eCFR and from the [2026 Privacy Rule (91 FR 74848)](https://www.federalregister.gov/documents/2026/11/19/2026-23429/hipaa-privacy-rule-changes-to-support-coordinated-care-and-individual-engagement-and-reduce), US government works in the public domain. The rule-change tags follow the [Security Rule proposals (90 FR 898)](https://www.federalregister.gov/documents/2025/01/06/2024-30983/hipaa-security-rule-to-strengthen-the-cybersecurity-of-electronic-protected-health-information) and the [2024 reproductive health care rule](https://www.federalregister.gov/documents/2024/04/26/2024-08503/hipaa-privacy-rule-to-support-reproductive-health-care-privacy) as limited by *Purl v. HHS* (N.D. Tex. 2025); see also [NIST SP 800-66r2](https://csrc.nist.gov/pubs/sp/800/66/r2/final) and the [HHS HIPAA pages](https://www.hhs.gov/hipaa). The guidance, questions, attributes, ISO, CSF and GDPR links, HIPAA Tools and the HIPAA template library are original. This portal is not affiliated with HHS.
 - **Charts:** [Chart.js](https://www.chartjs.org/) (MIT).
 **ISO copyright:** ISO/IEC 27001, ISO/IEC 27002, ISO 9001 and ISO/IEC 42001 are copyrighted by ISO and IEC. This portal contains only control identifiers, titles and paraphrased descriptions, never the normative text of the standards. Buy the official standards from [iso.org](https://www.iso.org/standard/27001) or your national standards body.
 
