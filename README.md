@@ -19,51 +19,52 @@
 ## Contents
 
 1. [What is Open Compliance Hub?](#what-is-open-compliance-hub)
-2. [Quick start: how to use it](#quick-start-how-to-use-it)
-3. [Feature overview](#feature-overview)
-4. [Landing page and compliance library](#landing-page-and-compliance-library)
-5. [Template library](#template-library)
-6. [Framework tabs: the common layout](#framework-tabs-the-common-layout)
-7. [Two modes: Live portal and My assessment](#two-modes-live-portal-and-my-assessment)
-8. [UAE IA tab](#uae-ia-tab)
-9. [UAE IA in My assessment mode](#uae-ia-in-my-assessment-mode)
+2. [Why Open Compliance Hub?](#why-open-compliance-hub)
+3. [Quick start: how to use it](#quick-start-how-to-use-it)
+4. [Feature overview](#feature-overview)
+5. [Landing page and compliance library](#landing-page-and-compliance-library)
+6. [Template library](#template-library)
+7. [Framework tabs: the common layout](#framework-tabs-the-common-layout)
+8. [Two modes: Live portal and My assessment](#two-modes-live-portal-and-my-assessment)
+9. [UAE IA tab](#uae-ia-tab)
+10. [UAE IA in My assessment mode](#uae-ia-in-my-assessment-mode)
    - [UAE IA Tools and template library](#uae-ia-tools-and-template-library)
-10. [ISO/IEC 27001:2022 tab](#isoiec-270012022-tab)
-11. [ISO 27001 in My assessment mode](#iso-27001-in-my-assessment-mode)
-12. [ISMS Tools (ISO 27001)](#isms-tools-iso-27001)
-13. [PCI DSS v4.0.1 tab](#pci-dss-v401-tab)
-14. [PCI DSS Tools](#pci-dss-tools)
-15. [ISO 9001:2015 tab (Quality Management System)](#iso-90012015-tab-quality-management-system)
-16. [QMS Tools (ISO 9001)](#qms-tools-iso-9001)
+11. [ISO/IEC 27001:2022 tab](#isoiec-270012022-tab)
+12. [ISO 27001 in My assessment mode](#iso-27001-in-my-assessment-mode)
+13. [ISMS Tools (ISO 27001)](#isms-tools-iso-27001)
+14. [PCI DSS v4.0.1 tab](#pci-dss-v401-tab)
+15. [PCI DSS Tools](#pci-dss-tools)
+16. [ISO 9001:2015 tab (Quality Management System)](#iso-90012015-tab-quality-management-system)
+17. [QMS Tools (ISO 9001)](#qms-tools-iso-9001)
    - [ISO 9001 template library](#iso-9001-template-library)
-17. [ISO/IEC 42001:2023 tab (AI Management System)](#isoiec-420012023-tab-ai-management-system)
-18. [AIMS Tools (ISO 42001)](#aims-tools-iso-42001)
+18. [ISO/IEC 42001:2023 tab (AI Management System)](#isoiec-420012023-tab-ai-management-system)
+19. [AIMS Tools (ISO 42001)](#aims-tools-iso-42001)
    - [ISO 42001 template library](#iso-42001-template-library)
-19. [NIST CSF 2.0 tab](#nist-csf-20-tab)
-20. [CSF Tools (NIST CSF)](#csf-tools-nist-csf)
+20. [NIST CSF 2.0 tab](#nist-csf-20-tab)
+21. [CSF Tools (NIST CSF)](#csf-tools-nist-csf)
    - [NIST CSF template library](#nist-csf-template-library)
-21. [GDPR tab](#gdpr-tab)
-22. [GDPR Tools](#gdpr-tools)
+22. [GDPR tab](#gdpr-tab)
+23. [GDPR Tools](#gdpr-tools)
    - [GDPR template library](#gdpr-template-library)
-23. [UAE PDPL tab](#uae-pdpl-tab)
-24. [UAE PDPL Tools](#uae-pdpl-tools)
+24. [UAE PDPL tab](#uae-pdpl-tab)
+25. [UAE PDPL Tools](#uae-pdpl-tools)
    - [UAE PDPL template library](#uae-pdpl-template-library)
-25. [ADHICS tab](#adhics-tab)
-26. [ADHICS Tools](#adhics-tools)
+26. [ADHICS tab](#adhics-tab)
+27. [ADHICS Tools](#adhics-tools)
    - [ADHICS template library](#adhics-template-library)
-27. [SOC 2 tab](#soc-2-tab)
-28. [SOC 2 Tools](#soc-2-tools)
+28. [SOC 2 tab](#soc-2-tab)
+29. [SOC 2 Tools](#soc-2-tools)
    - [SOC 2 template library](#soc-2-template-library)
-29. [Reports and exports](#reports-and-exports)
-30. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
-31. [Coming-soon frameworks](#coming-soon-frameworks)
-32. [Mobile and responsive design](#mobile-and-responsive-design)
-33. [Privacy and security](#privacy-and-security)
-34. [How the score is calculated](#how-the-score-is-calculated)
-35. [Status values](#status-values)
-36. [Credits, data sources and licences](#credits-data-sources-and-licences)
-37. [Licence](#licence)
-38. [Disclaimer](#disclaimer)
+30. [Reports and exports](#reports-and-exports)
+31. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
+32. [Coming-soon frameworks](#coming-soon-frameworks)
+33. [Mobile and responsive design](#mobile-and-responsive-design)
+34. [Privacy and security](#privacy-and-security)
+35. [How the score is calculated](#how-the-score-is-calculated)
+36. [Status values](#status-values)
+37. [Credits, data sources and licences](#credits-data-sources-and-licences)
+38. [Licence](#licence)
+39. [Disclaimer](#disclaimer)
 
 > The short looping animations in this README show how to use each feature, with a caption for every step. They use **demo data** (a fictional "Demo Organisation LLC") and do not show any real organisation's compliance posture.
 
@@ -78,7 +79,7 @@ Open Compliance Hub is a web portal for tracking compliance with security regula
 - print-ready and Excel reports
 - a private **My assessment** mode, where anyone can run their own self-assessment in their browser
 
-Seven frameworks are fully built today:
+Ten frameworks are fully built today:
 
 | Framework | Content |
 |---|---|
@@ -94,6 +95,57 @@ Seven frameworks are fully built today:
 | ✅ **SOC 2** | **61** AICPA Trust Services Criteria (2017, with the revised points of focus of 2022): the common criteria CC1–CC9 (Security) and the criteria for Availability, Confidentiality, Processing Integrity and Privacy, each with the criterion statement, **325** points of focus to consider, the COSO component and principle, a scoping wizard for the categories and the report type (Type 1 or Type 2), links to ISO 27001, NIST CSF and the GDPR, and a full **SOC 2 Tools** suite |
 
 New frameworks appear in the library with a **Soon** badge until their content is published.
+
+---
+
+## Why Open Compliance Hub?
+
+The landing page explains what sets the hub apart, below the compliance library.
+
+![Animated walkthrough: the Why Open Compliance Hub section with live numbers, the twelve differentiators, the Modular by design explorer by discipline, jurisdiction, type and industry, a tile that filters the library to healthcare, and the How it works steps](docs/animations/why.webp)
+
+**Live numbers.** Four counters are worked out from the library itself, so they grow as frameworks and templates are added:
+
+- frameworks in the library
+- disciplines
+- jurisdictions
+- templates you can download (1,474 today)
+
+**What makes it different:**
+
+| | Differentiator | What it means for you |
+|---|---|---|
+| 🧩 | **Modular framework packs** | Each regulation or standard is a self-contained pack with its own tab, controls, attributes, tools, templates and versions. A new pack does not touch the others. |
+| 🗂️ | **Organised your way** | Group the library by discipline, jurisdiction or type, filter it by industry, and [switch off](#choose-your-frameworks) the frameworks you do not need. |
+| 🔒 | **Private by design** | [My assessment](#two-modes-live-portal-and-my-assessment) stays in your browser. No account, no upload and no tracking scripts; back it up as a file whenever you like. |
+| 📊 | **Live dashboards** | Scores, heatmaps and charts for every framework, built on its own attributes and updated the moment the published posture changes. |
+| 🧭 | **Scoping wizards** | Answer a few questions to find what applies (PCI DSS SAQ, ADHICS control categories, SOC 2 trust services categories and more), then scope the controls in one click. |
+| 🧰 | **Toolkits per framework** | Gap assessments, Statements of Applicability, registers and questionnaires, with legal and internal deadline clocks and an action plan. |
+| 📦 | **Template library** | Over 1,000 ready-to-download policies, procedures, registers and forms in four document tiers, each mapped to the controls it supports ([Template library](#template-library)). |
+| 🔗 | **Connected frameworks** | Controls link across ISO 27001, NIST CSF, GDPR, UAE IA and more, so one piece of work counts towards several obligations. |
+| 📜 | **Sourced and referenced** | Official text quoted with attribution, points to check, guidance and expected evidence, with links to the official sources. |
+| 📑 | **Reports and exports** | Print-ready PDF reports, CSV and Excel exports, and Statements of Applicability built from your data ([Reports and exports](#reports-and-exports)). |
+| 🛟 | **Backup and restore** | Save your assessment as a file and restore it on any device, including in the original dashboards kept as versions. |
+| 🆓 | **Open source** | The portal and every template are MIT-licensed. Use them, adapt them and run the hub yourself. |
+
+### Modular by design
+
+Every framework is a pack described along four dimensions. The **Modular by design** explorer shows a tab for each one. Each tile lists the frameworks it holds, as coloured chips, with a count:
+
+| Dimension | Answers | Tiles today | A tile… |
+|---|---|---|---|
+| 🧭 **Discipline** | What it protects | Information Security & Cyber · Data Protection & Privacy · Payments & Financial Services · Cloud & Service Assurance · Sector-Specific Security · AI & Emerging Technology · Governance, Risk & Quality | opens the library grouped by discipline, at that group |
+| 🌍 **Jurisdiction** | Where it applies | International · European Union · United Arab Emirates · United States | opens the library grouped by jurisdiction, at that group |
+| ⚖️ **Type** | How binding it is | Laws & Regulations · Certifiable Standards · Industry & Contractual · Attestation Reports · Frameworks & Guidance | opens the library grouped by type, at that group |
+| 🏭 **Industry** | Who it is aimed at | Cloud & service providers · Critical infrastructure · Financial services · Government · Healthcare · Payments | filters the library to that industry: the frameworks aimed at it plus those for all sectors |
+
+For example, the **Healthcare** tile shows ADHICS plus the six frameworks that apply to all sectors. The **Attestation Reports** tile takes you to SOC 2. Tiles are built from the framework metadata, so a new framework appears in them without any extra work.
+
+### How it works
+
+| 1. 📚 Choose | 2. 🎯 Scope | 3. ✍️ Assess | 4. 🧰 Operate | 5. 📑 Report |
+|---|---|---|---|---|
+| Pick the frameworks that apply from the library. | Run the wizard or the Statement of Applicability. | Answer the gap assessment in My assessment. | Keep registers, clocks and templates up to date. | Export reports and back up your work. |
 
 ---
 
@@ -113,6 +165,7 @@ New frameworks appear in the library with a **Soon** badge until their content i
 | Area | Highlights |
 |---|---|
 | **Landing page** | Animated hero (particle network), rotating framework names, animated counters, and a compliance library grouped by discipline, jurisdiction or type, with filters, search and tilt-on-hover cards |
+| **Why OCH** | Live numbers, twelve differentiators, a **Modular by design** explorer by discipline, jurisdiction, type and industry whose tiles open the library grouped or filtered that way, and the five steps of how it works |
 | **My frameworks** | Switch each framework on or off in the library; the counters, framework tabs and typed line follow only the frameworks you keep on. Your choice is saved in your browser |
 | **Template library** | Every framework's templates on one page: discipline › framework › category › template tree, breadcrumbs, and search and filters (jurisdiction, tier, type, availability) across all frameworks, linked both ways with each framework's own template tool |
 | **Framework tabs** | One tab per framework. Sub-tabs: Dashboard, Controls, Reports & tools, Overview; plus ISMS Tools, Risks and 2013 → 2022 for ISO 27001, PCI DSS Tools and Risks for PCI DSS, QMS Tools and Risks for ISO 9001, AIMS Tools and Risks for ISO 42001, CSF Tools, Risks and 1.1 → 2.0 for NIST CSF, GDPR Tools and Risks for GDPR, UAE PDPL Tools and Risks for UAE PDPL, ADHICS Tools and Risks for ADHICS, SOC 2 Tools and Risks for SOC 2, and UAE IA Tools and the V1.0 Original for UAE IA |
@@ -162,6 +215,8 @@ Below the hero, the **Compliance library** lists every framework as a card, grou
 Only groups that hold a framework are shown. A row of jump links above the groups takes you to any group and shows how many frameworks it has.
 
 Narrow the library with the filters (discipline, jurisdiction, type, sector and status: Live, Coming soon, My frameworks, Switched off) or a search over name, issuer and library ID. A framework for *All sectors* counts for every sector you pick. Your grouping and filters are saved in your browser.
+
+Below the library, the [Why Open Compliance Hub?](#why-open-compliance-hub) section shows live numbers, the hub's differentiators, the **Modular by design** explorer and the steps to get started.
 
 Each framework has a library ID built as `<jurisdiction>-<issuer>-<instrument>-<version>`, with ISO 3166 codes for the jurisdiction (`int` for international, `ae-az` for Abu Dhabi):
 
@@ -834,123 +889,6 @@ The full catalogue is in **[docs/iso42001-template-library.md](docs/iso42001-tem
 
 ---
 
-## SOC 2 tab
-
-The **✅ SOC 2** tab covers the **AICPA 2017 Trust Services Criteria (with Revised Points of Focus – 2022)**, the criteria a service auditor uses in a SOC 2® examination of a service organisation's controls. Use it to scope the examination, check readiness and keep the evidence the auditor samples.
-
-![Animated walkthrough: the SOC 2 dashboard and criteria attributes, a criterion with its statement and points of focus, the scoping wizard choosing the categories and the report type, the control matrix and the SOC 2 template library](docs/animations/soc2.webp)
-
-- **61 criteria** in five trust services categories:
-
-| Category | Criteria | Category | Criteria |
-|---|---|---|---|
-| Security: common criteria CC1–CC9 | 33 | Processing Integrity (PI1) | 5 |
-| Availability (A1) | 3 | Privacy (P1–P8) | 18 |
-| Confidentiality (C1) | 2 | | |
-
-- The common criteria follow the five COSO components: control environment (CC1), information and communication (CC2), risk assessment (CC3), monitoring (CC4) and control activities (CC5), plus logical and physical access (CC6), system operations (CC7), change management (CC8) and risk mitigation (CC9).
-- Each criterion shows the **AICPA criterion statement** (folded by default, quoted with attribution) and its **points of focus to consider**, 325 in all, listed by title and flagged where they are new or reworded in 2022. Points of focus help you design controls; they are not separate requirements.
-- It also adds implementation guidance, expected evidence and a readiness question.
-- **SOC 2 attributes** on the dashboard (one chart each) and as explorer filters:
-  - **trust services category**
-  - **COSO component** and **COSO principle**
-  - **control type**
-  - **2022 points of focus**: added or reworded, unchanged, or checked against the 2017 edition
-- **Priority** follows the category: Security P1, Availability and Confidentiality P2, Processing Integrity and Privacy P3.
-- **Criteria in scope** replaces the Statement of Applicability, with a scoping rationale for each criterion.
-- **Links:** indicative links from each criterion to ISO/IEC 27001:2022, NIST CSF 2.0 and the GDPR. Every criterion has its own link, such as `#/f/soc2/c:CC6.1`.
-- The **overview** explains Type 1 and Type 2 reports, the contents of a SOC 2 report, SOC 3, subservice organisations (carve-out or inclusive) and complementary user entity controls (CUECs). It also notes the **proposed 2027 criteria**: the AICPA issued exposure drafts on 16 November 2026, and until final criteria take effect examinations use the 2017 criteria, as this tab does.
-- **Risks** and **My assessment** work as they do for ISO 27001.
-
-> The Trust Services Criteria are © AICPA, and SOC 2® is a registered trademark of the AICPA. Criterion statements are quoted with attribution so they can be assessed, and points of focus are listed by title only. The guidance, evidence, mappings, tools and templates are the hub's own work. The official criteria prevail, and your service auditor decides what evidence is enough.
-
----
-
-## SOC 2 Tools
-
-The **🧰 SOC 2 Tools** sub-tab groups 36 tools into nine areas, plus the official AICPA resources and the template library.
-
-| Area | Tools |
-|---|---|
-| **Scope and readiness** | 🎯 SOC 2 scoping wizard · 🧭 readiness assessment (61 questions) · ✅ criteria in scope · system description (DC 200) |
-| **Examination** | Control matrix · evidence requests (PBC list) · Type 2 test samples · exceptions and management responses · complementary user entity controls (CUECs) · subservice organisations and CSOCs · SOC reports, assertions and bridge letters |
-| **Control environment** | Board and governance meetings · policies and procedures · security awareness and training · joiners, movers and leavers |
-| **Security operations** | System inventory · access requests and reviews · physical access · change management · vulnerabilities and penetration tests · security monitoring and alerts · 🚨 security incidents |
-| **Availability** | Backups and recovery tests · capacity and availability |
-| **Vendors** | Vendors and business partners |
-| **Confidentiality and processing integrity** | Confidential information and disposal · processing integrity checks and errors |
-| **Privacy** | Personal information inventory · data subject requests · disclosures and breaches · privacy and security complaints |
-| **Risk, monitoring and improvement** | Risk assessment · internal audits and evaluations · control KPIs · 🔭 TSC update watch · readiness action plan |
-
-- **Scoping wizard:** Security is always in. Answer one question for each other category, then whether this is the first report and whether you rely on other service organisations. You get:
-  - the categories in scope and the number of criteria
-  - Type 1 first or a Type 2 period
-  - how to treat subservice organisations (carve-out or inclusive)
-
-  One click marks the criteria outside the scope as *out of scope*.
-- **System description:** the description items of DC 200 (services, commitments, components, boundaries, incidents, CUECs, subservice organisations, criteria not relevant, changes), ready to draft and track.
-- **Clocks:** the criteria set no deadlines, so the registers count down **internal targets** you can change:
-  - incidents: contain by severity (Critical 4 hours, High 24 hours, Medium 72 hours, Low 7 days)
-  - evidence requests: answered within 14 days
-  - data subject requests: answered within 30 days
-  - breaches: notified within 72 hours (authorised disclosures are not on the clock)
-  - subservice organisations: the next SOC report is due 12 months after their period ends
-
-  Each row shows the time left, *overdue*, *met* or *late*.
-- The control matrix, test samples, exceptions, access reviews, vulnerabilities, backups, capacity, processing errors and audit findings raise an entry in the **action plan** in one click. Every register supports add, edit, delete, search, CSV import and export, and a PDF report.
-
-### SOC 2 template library
-
-The **📦 SOC 2 template library** is a documentation toolkit for a SOC 2 programme. It has **132 templates**, all ready to download, and together they map to all 61 criteria. You find it in the SOC 2 Tools tab and in the [Template library](#template-library) under *Cloud & Service Assurance*.
-
-| Tier | Documents | Templates | Examples |
-|---|---|---|---|
-| **1** | Policies | 15 | Information Security Policy, Code of Conduct, Access Control Policy, Incident Response Policy, and the System Description (DC 200) |
-| **2** | Standards, Statements & Charters | 20 | Board / Audit Committee Charter, Encryption and Key Management Standard, Management's Assertion (draft), Bridge (Gap) Letter |
-| **3** | Procedures & Plans | 22 | User Access Provisioning and De-provisioning Procedure, Incident Response Plan, Background Check Procedure |
-| **4** | Records, Registers & Forms | 75 | SOC 2 Control Matrix, Evidence Request List (PBC), Type 2 Sample Testing Worksheet, CUEC list, access review records |
-
-The 17 categories run from **Governance and control environment** to **Privacy**, plus:
-
-- **SOC 2 report and audit:** a scoping memo, the system description, management's assertion, the control matrix, the PBC list, test and exception worksheets, CUEC and subservice registers, a bridge letter, a service auditor selection checklist and a readiness report
-- **Programme and assessment:** a readiness workbook of all 61 criteria, a checklist of all 325 points of focus, a map to ISO/IEC 27001:2022, NIST CSF 2.0 and the GDPR, a roadmap and a scoping workbook
-
-Every template carries a **template ID** (such as `SOC-AUD-004`), its type and tier, and the **criteria** it supports (search `CC6.1` to find the access templates). Replace the `[placeholders]` with your organisation's details.
-
-The full catalogue is in **[docs/soc2-template-library.md](docs/soc2-template-library.md)**.
-
----
-
-## Reports and exports
-
-The **📑 Reports & tools** sub-tab offers:
-
-| Report | Contents | Formats |
-|---|---|---|
-| 📈 Executive summary | One-page overview: score, status mix, families, priorities, compliance categories and top gaps | PDF |
-| 📋 Statement of Applicability | Applicability and justification with implementation status for every control | PDF · Excel · CSV |
-| 📚 Complete control report | Every control with all its fields: requirement, guidance, evidence, notes and action items | PDF · Excel · CSV |
-| 🎯 Gap & remediation report | Applicable controls not yet fully implemented, ordered by priority (P1 Critical first) | PDF · Excel · CSV |
-| ⚠️ Risk register (ISO) | Risks with scores, treatment, owners and linked controls | PDF · CSV |
-| 🧰 Tool reports (ISO) | Each ISMS tool's register | PDF · CSV · Excel (SoA) |
-
-**PDF** opens a print-ready page; use *Save as PDF* in the print dialog. **Excel** reports are styled and include a summary sheet. In My assessment mode, all reports come from your own data.
-
-![Animated walkthrough: reports and the print-ready executive summary](docs/animations/reports.webp)
-
----
-
-## Backup and restore of your assessment
-
-- **💾 Backup:** downloads your assessment for the current framework as `.json`. The file includes control statuses, SoA decisions, notes, evidence, action items, risks, score history and ISMS tool data.
-- **📂 Restore:** loads a backup file. It replaces the assessment currently in your browser.
-- **↺ Reset:** clears your local assessment for that framework.
-- **V1.0 compatible:** UAE IA backups use the same format as the original UAE IAR dashboard, so backups move freely between the two.
-
-> Your assessment lives only in your browser. If you clear site data, or use a different browser or device, it will not be there. **Download a backup regularly.**
-
----
-
 ## NIST CSF 2.0 tab
 
 The **🏛️ NIST CSF** tab covers the **NIST Cybersecurity Framework (CSF) 2.0**, published by the US National Institute of Standards and Technology in February 2024. It is voluntary guidance that any organisation, of any size or sector, can use to understand, assess, prioritise and communicate its cybersecurity risks.
@@ -1244,6 +1182,123 @@ The 15 categories run from **Governance and programme** to **Information systems
 Every template carries a **template ID** (such as `ADH-PRV-007`), its type and tier, and the **ADHICS controls** it supports (search `DP 1.7` to find the breach templates). Replace the `[placeholders]` with your entity's details. Where DoH publishes its own form, such as the Data Breach Form, use the DoH form.
 
 The full catalogue is in **[docs/adhics-template-library.md](docs/adhics-template-library.md)**.
+
+---
+
+## SOC 2 tab
+
+The **✅ SOC 2** tab covers the **AICPA 2017 Trust Services Criteria (with Revised Points of Focus – 2022)**, the criteria a service auditor uses in a SOC 2® examination of a service organisation's controls. Use it to scope the examination, check readiness and keep the evidence the auditor samples.
+
+![Animated walkthrough: the SOC 2 dashboard and criteria attributes, a criterion with its statement and points of focus, the scoping wizard choosing the categories and the report type, the control matrix and the SOC 2 template library](docs/animations/soc2.webp)
+
+- **61 criteria** in five trust services categories:
+
+| Category | Criteria | Category | Criteria |
+|---|---|---|---|
+| Security: common criteria CC1–CC9 | 33 | Processing Integrity (PI1) | 5 |
+| Availability (A1) | 3 | Privacy (P1–P8) | 18 |
+| Confidentiality (C1) | 2 | | |
+
+- The common criteria follow the five COSO components: control environment (CC1), information and communication (CC2), risk assessment (CC3), monitoring (CC4) and control activities (CC5), plus logical and physical access (CC6), system operations (CC7), change management (CC8) and risk mitigation (CC9).
+- Each criterion shows the **AICPA criterion statement** (folded by default, quoted with attribution) and its **points of focus to consider**, 325 in all, listed by title and flagged where they are new or reworded in 2022. Points of focus help you design controls; they are not separate requirements.
+- It also adds implementation guidance, expected evidence and a readiness question.
+- **SOC 2 attributes** on the dashboard (one chart each) and as explorer filters:
+  - **trust services category**
+  - **COSO component** and **COSO principle**
+  - **control type**
+  - **2022 points of focus**: added or reworded, unchanged, or checked against the 2017 edition
+- **Priority** follows the category: Security P1, Availability and Confidentiality P2, Processing Integrity and Privacy P3.
+- **Criteria in scope** replaces the Statement of Applicability, with a scoping rationale for each criterion.
+- **Links:** indicative links from each criterion to ISO/IEC 27001:2022, NIST CSF 2.0 and the GDPR. Every criterion has its own link, such as `#/f/soc2/c:CC6.1`.
+- The **overview** explains Type 1 and Type 2 reports, the contents of a SOC 2 report, SOC 3, subservice organisations (carve-out or inclusive) and complementary user entity controls (CUECs). It also notes the **proposed 2027 criteria**: the AICPA issued exposure drafts on 16 November 2026, and until final criteria take effect examinations use the 2017 criteria, as this tab does.
+- **Risks** and **My assessment** work as they do for ISO 27001.
+
+> The Trust Services Criteria are © AICPA, and SOC 2® is a registered trademark of the AICPA. Criterion statements are quoted with attribution so they can be assessed, and points of focus are listed by title only. The guidance, evidence, mappings, tools and templates are the hub's own work. The official criteria prevail, and your service auditor decides what evidence is enough.
+
+---
+
+## SOC 2 Tools
+
+The **🧰 SOC 2 Tools** sub-tab groups 36 tools into nine areas, plus the official AICPA resources and the template library.
+
+| Area | Tools |
+|---|---|
+| **Scope and readiness** | 🎯 SOC 2 scoping wizard · 🧭 readiness assessment (61 questions) · ✅ criteria in scope · system description (DC 200) |
+| **Examination** | Control matrix · evidence requests (PBC list) · Type 2 test samples · exceptions and management responses · complementary user entity controls (CUECs) · subservice organisations and CSOCs · SOC reports, assertions and bridge letters |
+| **Control environment** | Board and governance meetings · policies and procedures · security awareness and training · joiners, movers and leavers |
+| **Security operations** | System inventory · access requests and reviews · physical access · change management · vulnerabilities and penetration tests · security monitoring and alerts · 🚨 security incidents |
+| **Availability** | Backups and recovery tests · capacity and availability |
+| **Vendors** | Vendors and business partners |
+| **Confidentiality and processing integrity** | Confidential information and disposal · processing integrity checks and errors |
+| **Privacy** | Personal information inventory · data subject requests · disclosures and breaches · privacy and security complaints |
+| **Risk, monitoring and improvement** | Risk assessment · internal audits and evaluations · control KPIs · 🔭 TSC update watch · readiness action plan |
+
+- **Scoping wizard:** Security is always in. Answer one question for each other category, then whether this is the first report and whether you rely on other service organisations. You get:
+  - the categories in scope and the number of criteria
+  - Type 1 first or a Type 2 period
+  - how to treat subservice organisations (carve-out or inclusive)
+
+  One click marks the criteria outside the scope as *out of scope*.
+- **System description:** the description items of DC 200 (services, commitments, components, boundaries, incidents, CUECs, subservice organisations, criteria not relevant, changes), ready to draft and track.
+- **Clocks:** the criteria set no deadlines, so the registers count down **internal targets** you can change:
+  - incidents: contain by severity (Critical 4 hours, High 24 hours, Medium 72 hours, Low 7 days)
+  - evidence requests: answered within 14 days
+  - data subject requests: answered within 30 days
+  - breaches: notified within 72 hours (authorised disclosures are not on the clock)
+  - subservice organisations: the next SOC report is due 12 months after their period ends
+
+  Each row shows the time left, *overdue*, *met* or *late*.
+- The control matrix, test samples, exceptions, access reviews, vulnerabilities, backups, capacity, processing errors and audit findings raise an entry in the **action plan** in one click. Every register supports add, edit, delete, search, CSV import and export, and a PDF report.
+
+### SOC 2 template library
+
+The **📦 SOC 2 template library** is a documentation toolkit for a SOC 2 programme. It has **132 templates**, all ready to download, and together they map to all 61 criteria. You find it in the SOC 2 Tools tab and in the [Template library](#template-library) under *Cloud & Service Assurance*.
+
+| Tier | Documents | Templates | Examples |
+|---|---|---|---|
+| **1** | Policies | 15 | Information Security Policy, Code of Conduct, Access Control Policy, Incident Response Policy, and the System Description (DC 200) |
+| **2** | Standards, Statements & Charters | 20 | Board / Audit Committee Charter, Encryption and Key Management Standard, Management's Assertion (draft), Bridge (Gap) Letter |
+| **3** | Procedures & Plans | 22 | User Access Provisioning and De-provisioning Procedure, Incident Response Plan, Background Check Procedure |
+| **4** | Records, Registers & Forms | 75 | SOC 2 Control Matrix, Evidence Request List (PBC), Type 2 Sample Testing Worksheet, CUEC list, access review records |
+
+The 17 categories run from **Governance and control environment** to **Privacy**, plus:
+
+- **SOC 2 report and audit:** a scoping memo, the system description, management's assertion, the control matrix, the PBC list, test and exception worksheets, CUEC and subservice registers, a bridge letter, a service auditor selection checklist and a readiness report
+- **Programme and assessment:** a readiness workbook of all 61 criteria, a checklist of all 325 points of focus, a map to ISO/IEC 27001:2022, NIST CSF 2.0 and the GDPR, a roadmap and a scoping workbook
+
+Every template carries a **template ID** (such as `SOC-AUD-004`), its type and tier, and the **criteria** it supports (search `CC6.1` to find the access templates). Replace the `[placeholders]` with your organisation's details.
+
+The full catalogue is in **[docs/soc2-template-library.md](docs/soc2-template-library.md)**.
+
+---
+
+## Reports and exports
+
+The **📑 Reports & tools** sub-tab offers:
+
+| Report | Contents | Formats |
+|---|---|---|
+| 📈 Executive summary | One-page overview: score, status mix, families, priorities, compliance categories and top gaps | PDF |
+| 📋 Statement of Applicability | Applicability and justification with implementation status for every control | PDF · Excel · CSV |
+| 📚 Complete control report | Every control with all its fields: requirement, guidance, evidence, notes and action items | PDF · Excel · CSV |
+| 🎯 Gap & remediation report | Applicable controls not yet fully implemented, ordered by priority (P1 Critical first) | PDF · Excel · CSV |
+| ⚠️ Risk register (ISO) | Risks with scores, treatment, owners and linked controls | PDF · CSV |
+| 🧰 Tool reports (ISO) | Each ISMS tool's register | PDF · CSV · Excel (SoA) |
+
+**PDF** opens a print-ready page; use *Save as PDF* in the print dialog. **Excel** reports are styled and include a summary sheet. In My assessment mode, all reports come from your own data.
+
+![Animated walkthrough: reports and the print-ready executive summary](docs/animations/reports.webp)
+
+---
+
+## Backup and restore of your assessment
+
+- **💾 Backup:** downloads your assessment for the current framework as `.json`. The file includes control statuses, SoA decisions, notes, evidence, action items, risks, score history and ISMS tool data.
+- **📂 Restore:** loads a backup file. It replaces the assessment currently in your browser.
+- **↺ Reset:** clears your local assessment for that framework.
+- **V1.0 compatible:** UAE IA backups use the same format as the original UAE IAR dashboard, so backups move freely between the two.
+
+> Your assessment lives only in your browser. If you clear site data, or use a different browser or device, it will not be there. **Download a backup regularly.**
 
 ---
 
