@@ -168,7 +168,7 @@ For example, the **Healthcare** tile shows ADHICS and HIPAA plus the six framewo
 
 | Area | Highlights |
 |---|---|
-| **Landing page** | Animated hero with a 3D OCH emblem and a particle network, rotating framework names, animated counters, and a compliance library grouped by discipline, jurisdiction or type, with filters, search and tilt-on-hover cards |
+| **Landing page** | Animated hero with a 3D OCH emblem and a particle network, rotating framework names, animated stat cards, and a compliance library grouped by discipline, jurisdiction or type, with filters, search and tilt-on-hover cards |
 | **Why OCH** | Live numbers, twelve differentiators, a **Modular by design** explorer by discipline, jurisdiction, type and industry whose tiles open the library grouped or filtered that way, and the five steps of how it works |
 | **My frameworks** | Switch each framework on or off in the library; the counters, framework tabs and typed line follow only the frameworks you keep on. Your choice is saved in your browser |
 | **Template library** | Every framework's templates on one page: discipline › framework › category › template tree, breadcrumbs, and search and filters (jurisdiction, tier, type, availability) across all frameworks, linked both ways with each framework's own template tool |
@@ -200,11 +200,23 @@ The landing page opens with an animated hero:
 - a **3D OCH emblem**: a shield with real depth and a glass front, circled by a glowing orbit ring. It sways gently and, on a computer, tilts towards your mouse pointer. With your device's *reduce motion* setting on, it stays still at an angle.
 - a particle-network background
 - a typewriter line that cycles through the framework names ("Track compliance for ISO/IEC 27001…")
-- animated counters for frameworks, live frameworks, controls tracked and the average score
+- four stat cards: regulations and standards, live dashboards, controls tracked and average compliance. Each card has its own colour and icon, a count that animates up, a short line of context (such as how many frameworks are live, or the average controls per framework) and a progress bar for the live share and the average score. On a computer, a soft spotlight follows your pointer across the card and the card lifts slightly.
 
 ![The 3D OCH emblem in the landing hero](docs/images/hero-logo.webp)
 
 The emblem is drawn with CSS 3D layers rather than WebGL, so it costs little to run and needs no extra download.
+
+![The four stat cards under the landing hero](docs/images/landing-stats.webp)
+
+The hero's glow and particles fade into the page, and each landing section heading has a short gradient accent.
+
+### Menu
+
+The header menu shows an icon beside each link and highlights the page you are on with a gradient underline. Once you scroll, the header turns more solid and shows a thin glow line along its bottom edge.
+
+On a phone, the menu button opens a panel with a large row for each link, each with an icon and an arrow. The button turns into a close (X) button while the panel is open. The panel closes when you choose a link, tap outside it or press Escape, and keyboard focus moves into it when it opens.
+
+<img src="docs/images/phone-menu.webp" width="300" alt="The menu open on a phone">
 
 Below the hero, the **Compliance library** lists every framework as a card, grouped so the library stays easy to browse as it grows. Each card shows:
 
@@ -1435,6 +1447,7 @@ The whole portal adapts to smaller screens, including the landing page, dashboar
 - No page scrolls sideways on a phone. Filters fit the screen, and wide tables scroll inside their own box.
 - On touch screens, the library on/off switches, footer links and breadcrumbs have larger tap areas.
 - On a phone, the framework header is compact, so the sub-tabs and controls appear sooner, and control group titles use the full width of the screen.
+- Each header link marks the page you are on for screen readers, and the phone menu button says whether the menu is open.
 - The framework strip fades at its edges while more frameworks are off-screen. On a desktop, arrow buttons at each end scroll it; on a touch screen, swipe it.
 - Animations respect your device's *reduce motion* setting: the hero emblem and the icon tiles then stay still.
 - The hero emblem is decorative, so screen readers skip it; the page heading already names the hub.
