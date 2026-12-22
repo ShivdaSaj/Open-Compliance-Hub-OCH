@@ -1,12 +1,12 @@
 <div align="center">
 
-# 🛡️ Open Compliance Hub (OCH)
+# <img src="docs/icons/shield.svg" width="28" height="28" alt=""> Open Compliance Hub (OCH)
 
 **Open-Source Compliance Toolkit**
 
 *One place to map, measure and master every regulation, standard and framework your organisation answers to.*
 
-🌐 **Live portal:** [compliance.sajinshivdas.online](https://compliance.sajinshivdas.online)
+<img src="docs/icons/globe.svg" width="16" height="16" alt=""> **Live portal:** [compliance.sajinshivdas.online](https://compliance.sajinshivdas.online)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![GitHub repo](https://img.shields.io/badge/GitHub-Open--Compliance--Hub--OCH-181717?logo=github)](https://github.com/ShivdaSaj/Open-Compliance-Hub-OCH)
 
@@ -157,7 +157,7 @@ For example, the **Healthcare** tile shows ADHICS and HIPAA plus the six framewo
 
 1. **Open the portal** and pick a framework from the [compliance library](#landing-page-and-compliance-library), or use the tabs at the top.
 2. **Explore the live dashboard** and the [controls explorer](#controls-explorer) to see the published compliance posture.
-3. **Switch to ✏️ My assessment** to record your own organisation's status. Your data stays [in your browser only](#two-modes-live-portal-and-my-assessment).
+3. **Switch to <img src="docs/icons/pencil.svg" width="16" height="16" alt=""> My assessment** to record your own organisation's status. Your data stays [in your browser only](#two-modes-live-portal-and-my-assessment).
 4. **Update controls**, add [risks](#risk-register) and work through the [ISMS Tools](#isms-tools-iso-27001) (ISO 27001) or the [PCI DSS Tools](#pci-dss-tools).
 5. **Save snapshots** to track progress, then export [reports](#reports-and-exports) as PDF, Excel or CSV.
 6. **Back up** your assessment as `.json` and [restore it](#backup-and-restore-of-your-assessment) any time, on any browser.
@@ -264,7 +264,7 @@ Pick **My frameworks** or **Switched off** in the status filter to see each grou
 
 ## Template library
 
-The **Template library** brings the templates of every standard, regulation and framework together on one page. Open it from **Template library** in the header, the **📚 Templates** tab, or **Browse templates →** under the compliance library.
+The **Template library** brings the templates of every standard, regulation and framework together on one page. Open it from **Template library** in the header, the **<img src="docs/icons/library.svg" width="16" height="16" alt=""> Templates** tab, or **Browse templates →** under the compliance library.
 
 ![Animated walkthrough: the Template library tree, breadcrumbs, filters and the link to the framework's own tools](docs/animations/templates.webp)
 
@@ -285,11 +285,11 @@ On the page you can:
 - **group by topic or by tier**, and expand or collapse every category
 - **download** a template straight from the list
 
-All templates in the library (ISO 27001, PCI DSS, UAE IA, ISO 9001, ISO 42001, NIST CSF, GDPR, UAE PDPL, ADHICS, SOC 2 and HIPAA) are released under the same [MIT License](LICENSE) as the portal. The **📄 Licence** button in each framework's template tool opens it. Where templates reuse third-party control data (ISO 27001 and PCI DSS), the tool also links to the **third-party notices** that those data licences require.
+All templates in the library (ISO 27001, PCI DSS, UAE IA, ISO 9001, ISO 42001, NIST CSF, GDPR, UAE PDPL, ADHICS, SOC 2 and HIPAA) are released under the same [MIT License](LICENSE) as the portal. The **<img src="docs/icons/file-text.svg" width="16" height="16" alt=""> Licence** button in each framework's template tool opens it. Where templates reuse third-party control data (ISO 27001 and PCI DSS), the tool also links to the **third-party notices** that those data licences require.
 
 Every framework in the library is listed, including those without templates yet, so the tree always shows the whole library. Today eleven libraries are published: **482 ISO 27001 templates**, **112 PCI DSS v4.0.1 templates**, **121 UAE IA templates**, **111 ISO 9001 templates**, **96 ISO 42001 templates**, **91 NIST CSF templates**, **104 GDPR templates**, **96 UAE PDPL templates**, **129 ADHICS templates**, **132 SOC 2 templates** and **113 HIPAA templates**. Templates for other frameworks appear here as they are added.
 
-Each set of templates also stays in its framework's **Tools** tab, and the two link to each other: **Open in ISO 27001 tools →** from the library, and **📚 All frameworks** or the *Template library* note from the framework's template tool.
+Each set of templates also stays in its framework's **Tools** tab, and the two link to each other: **Open in ISO 27001 tools →** from the library, and **<img src="docs/icons/library.svg" width="16" height="16" alt=""> All frameworks** or the *Template library* note from the framework's template tool.
 
 When you focus on one framework, the tier cards use that library's own tier names, such as *Standards & Methodologies* for UAE IA.
 
@@ -310,7 +310,7 @@ Every framework page follows the same layout, so once you know one tab you know 
 
 - **Breadcrumb:** *Library › discipline › type › jurisdiction › name*, for example *Library › Sector-Specific Security › Laws & Regulations › Abu Dhabi, United Arab Emirates › ADHICS*. Each step opens the library grouped that way, at that group.
 - **Header:** icon, name, status pill (Live / Coming soon), category, jurisdiction, version and last-updated date.
-- **Data source switch:** 🌐 **Live portal** or ✏️ **My assessment** (see the next section).
+- **Data source switch:** <img src="docs/icons/globe.svg" width="16" height="16" alt=""> **Live portal** or <img src="docs/icons/pencil.svg" width="16" height="16" alt=""> **My assessment** (see the next section).
 - **Live indicator:** shows "Live updates on" while the real-time connection is active. When the published data changes, the dashboard refreshes by itself.
 - **Scope switch:** view *All* controls or one group. For UAE IA the groups are *Management* and *Technical*; for ISO 27001 they are *ISMS clauses* and *Annex A*; for ISO 9001 they are *Management system* (clauses 4–7, 9–10) and *Operation* (clause 8); for ISO 42001 they are *AIMS clauses* and *Annex A*; for NIST CSF they are *Govern* and *Identify, Protect, Detect, Respond, Recover*; for ADHICS they are *Section A – Governance and framework* and *Section B – Control requirements*; for SOC 2 they are *Common criteria (Security)* and *Additional criteria*; for HIPAA they are the rules (*General provisions*, *Security Rule*, *Breach Notification Rule*, *Privacy Rule*).
 - **Sub-tabs:**
@@ -351,15 +351,15 @@ Charts are interactive. Click a family bar or a heatmap tile and the explorer op
 
 When you switch to **My assessment** for the first time, you choose how to start:
 
-- 📋 **Start from the published status:** copy the current portal statuses, then adjust them.
-- 🆕 **Start a blank assessment:** every control starts as *Not implemented*.
-- 📂 **Restore a backup (.json):** from this portal, or from the original UAE IAR dashboard (V1.0).
+- <img src="docs/icons/clipboard-list.svg" width="16" height="16" alt=""> **Start from the published status:** copy the current portal statuses, then adjust them.
+- <img src="docs/icons/badge-plus.svg" width="16" height="16" alt=""> **Start a blank assessment:** every control starts as *Not implemented*.
+- <img src="docs/icons/folder-open.svg" width="16" height="16" alt=""> **Restore a backup (.json):** from this portal, or from the original UAE IAR dashboard (V1.0).
 
 Once My assessment is on, a **workspace bar** appears under the framework header. It shows:
 
 - how many controls you have changed and the time of the last save
 - a field for your **organisation / entity name**
-- **💾 Backup**, **📂 Restore** and **↺ Reset** buttons
+- **<img src="docs/icons/save.svg" width="16" height="16" alt=""> Backup**, **<img src="docs/icons/folder-open.svg" width="16" height="16" alt=""> Restore** and **↺ Reset** buttons
 
 Each framework keeps its own separate assessment. You can switch back to the Live portal at any time without losing your data.
 
@@ -432,7 +432,7 @@ The workspace bar shows your organisation name, the number of controls you chang
 
 ### Assessment history (score snapshots)
 
-Click **📸 Save snapshot** after each review. The **Assessment history** chart then plots your compliance score and fully-implemented rate over time, so you can show progress quarter by quarter.
+Click **<img src="docs/icons/camera.svg" width="16" height="16" alt=""> Save snapshot** after each review. The **Assessment history** chart then plots your compliance score and fully-implemented rate over time, so you can show progress quarter by quarter.
 
 ### Control editor
 
@@ -463,7 +463,7 @@ Download your whole assessment as `.json` (compatible with the original UAE IAR 
 
 ## UAE IA Tools and template library
 
-The **UAE IA Tools** tab holds the **📦 UAE IA template library**, a documentation toolkit for the UAE Information Assurance Regulation. It has **121 templates**, all ready to download, and together they map to all 188 UAE IA controls. You find it in the UAE IA Tools tab and in the [Template library](#template-library) under *Information Security & Cyber*.
+The **UAE IA Tools** tab holds the **<img src="docs/icons/package.svg" width="16" height="16" alt=""> UAE IA template library**, a documentation toolkit for the UAE Information Assurance Regulation. It has **121 templates**, all ready to download, and together they map to all 188 UAE IA controls. You find it in the UAE IA Tools tab and in the [Template library](#template-library) under *Information Security & Cyber*.
 
 ![Animated walkthrough: the UAE IA template library in the UAE IA Tools tab and in the Template library](docs/animations/uae-templates.webp)
 
@@ -590,7 +590,7 @@ Generate every report from your own assessment, including the risk register repo
 
 ## ISMS Tools (ISO 27001)
 
-The **🧰 ISMS Tools** sub-tab groups the tools by the Plan-Do-Check-Act cycle of an ISMS. Each tool card shows its clause or control references and your progress.
+The **<img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> ISMS Tools** sub-tab groups the tools by the Plan-Do-Check-Act cycle of an ISMS. Each tool card shows its clause or control references and your progress.
 
 ![Animated walkthrough: gap assessment, SoA workbench and the ISMS template library](docs/animations/tools.webp)
 
@@ -682,7 +682,7 @@ All 482 templates are published and ready to download. The full catalogue, with 
 
 ## PCI DSS v4.0.1 tab
 
-The **💳 PCI DSS** tab covers the Payment Card Industry Data Security Standard v4.0.1:
+The **<img src="docs/icons/credit-card.svg" width="16" height="16" alt=""> PCI DSS** tab covers the Payment Card Industry Data Security Standard v4.0.1:
 
 - **Requirements 1–12** under the six PCI DSS goals, and **Appendices A1–A3** (multi-tenant service providers, SSL/early TLS for POS POI, designated entities). Use the scope switch to look at either group.
 - **280 requirements**, each tagged with its **v4.0 status** (carried over from v3.2.1, new and effective immediately, or new and mandatory from 31 March 2025), its **goal**, **who it applies to** (all entities, service providers only …) and whether it is part of **SAQ A**.
@@ -693,7 +693,7 @@ The **💳 PCI DSS** tab covers the Payment Card Industry Data Security Standard
 
 ## PCI DSS Tools
 
-The **🧰 PCI DSS Tools** sub-tab groups its tools by **Scope → Assess → Operate & test → Validate & report**, ending with a page of official resources.
+The **<img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> PCI DSS Tools** sub-tab groups its tools by **Scope → Assess → Operate & test → Validate & report**, ending with a page of official resources.
 
 ![Animated walkthrough: SAQ eligibility wizard, readiness checklist and requirement responses](docs/animations/pci.webp)
 
@@ -718,7 +718,7 @@ Every register supports add, edit, delete, search, CSV import and export, and a 
 
 ### PCI DSS template library
 
-The **📦 PCI DSS template library** is a documentation toolkit for PCI DSS v4.0.1. It has **112 templates**, all ready to download, and together they map to all 280 requirements. You find it in the PCI DSS Tools tab and in the [Template library](#template-library) under *Payments & Financial Services*.
+The **<img src="docs/icons/package.svg" width="16" height="16" alt=""> PCI DSS template library** is a documentation toolkit for PCI DSS v4.0.1. It has **112 templates**, all ready to download, and together they map to all 280 requirements. You find it in the PCI DSS Tools tab and in the [Template library](#template-library) under *Payments & Financial Services*.
 
 ![Animated walkthrough: the PCI DSS template library in the Template library and in the PCI DSS Tools tab](docs/animations/pci-templates.webp)
 
@@ -747,7 +747,7 @@ The full catalogue, with the tier, type, format and requirement mapping of every
 
 ## ISO 9001:2015 tab (Quality Management System)
 
-The **🏆 ISO 9001** tab covers **ISO 9001:2015 with Amendment 1:2024**, the international standard for a quality management system (QMS).
+The **<img src="docs/icons/trophy.svg" width="16" height="16" alt=""> ISO 9001** tab covers **ISO 9001:2015 with Amendment 1:2024**, the international standard for a quality management system (QMS).
 
 ![Animated walkthrough: the ISO 9001 dashboard, a requirement with its clause 4.3 applicability, the QMS Tools and the ISO 9001 template library](docs/animations/iso9001.webp)
 
@@ -784,7 +784,7 @@ The **🏆 ISO 9001** tab covers **ISO 9001:2015 with Amendment 1:2024**, the in
 
 ## QMS Tools (ISO 9001)
 
-The **🧰 QMS Tools** sub-tab groups 21 tools by **Plan → Support → Operate → Check → Act**, ending with the template library.
+The **<img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> QMS Tools** sub-tab groups 21 tools by **Plan → Support → Operate → Check → Act**, ending with the template library.
 
 | Phase | Tools |
 |---|---|
@@ -798,7 +798,7 @@ An out-of-tolerance instrument, a nonconforming output, a customer complaint or 
 
 ### ISO 9001 template library
 
-The **📦 ISO 9001 template library** is a documentation toolkit for a QMS. It has **111 templates**, all ready to download, and together they map to all 65 ISO 9001 requirements. You find it in the QMS Tools tab and in the [Template library](#template-library) under *Governance, Risk & Quality*.
+The **<img src="docs/icons/package.svg" width="16" height="16" alt=""> ISO 9001 template library** is a documentation toolkit for a QMS. It has **111 templates**, all ready to download, and together they map to all 65 ISO 9001 requirements. You find it in the QMS Tools tab and in the [Template library](#template-library) under *Governance, Risk & Quality*.
 
 | Tier | Documents | Templates | Examples |
 |---|---|---|---|
@@ -823,7 +823,7 @@ The full catalogue is in **[docs/iso9001-template-library.md](docs/iso9001-templ
 
 ## ISO/IEC 42001:2023 tab (AI Management System)
 
-The **🤖 ISO 42001** tab covers **ISO/IEC 42001:2023**, the international standard for an artificial intelligence management system (AIMS). It applies to any organisation that develops, provides or uses AI systems.
+The **<img src="docs/icons/bot.svg" width="16" height="16" alt=""> ISO 42001** tab covers **ISO/IEC 42001:2023**, the international standard for an artificial intelligence management system (AIMS). It applies to any organisation that develops, provides or uses AI systems.
 
 ![Animated walkthrough: the ISO 42001 dashboard and AI attributes, an Annex A control with its links, the AIMS Tools and the ISO 42001 template library](docs/animations/iso42001.webp)
 
@@ -859,7 +859,7 @@ The **🤖 ISO 42001** tab covers **ISO/IEC 42001:2023**, the international stan
 
 ## AIMS Tools (ISO 42001)
 
-The **🧰 AIMS Tools** sub-tab groups 22 tools by **Plan → Support → Operate → Check → Act**, ending with the template library.
+The **<img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> AIMS Tools** sub-tab groups 22 tools by **Plan → Support → Operate → Check → Act**, ending with the template library.
 
 | Phase | Tools |
 |---|---|
@@ -873,7 +873,7 @@ An AI incident or concern raises a **corrective action** in one click. Every reg
 
 ### ISO 42001 template library
 
-The **📦 ISO 42001 template library** is a documentation toolkit for an AIMS. It has **96 templates**, all ready to download, and together they map to all 70 ISO 42001 requirements and controls. You find it in the AIMS Tools tab and in the [Template library](#template-library) under *AI & Emerging Technology*.
+The **<img src="docs/icons/package.svg" width="16" height="16" alt=""> ISO 42001 template library** is a documentation toolkit for an AIMS. It has **96 templates**, all ready to download, and together they map to all 70 ISO 42001 requirements and controls. You find it in the AIMS Tools tab and in the [Template library](#template-library) under *AI & Emerging Technology*.
 
 | Tier | Documents | Templates | Examples |
 |---|---|---|---|
@@ -898,7 +898,7 @@ The full catalogue is in **[docs/iso42001-template-library.md](docs/iso42001-tem
 
 ## NIST CSF 2.0 tab
 
-The **🏛️ NIST CSF** tab covers the **NIST Cybersecurity Framework (CSF) 2.0**, published by the US National Institute of Standards and Technology in February 2024. It is voluntary guidance that any organisation, of any size or sector, can use to understand, assess, prioritise and communicate its cybersecurity risks.
+The **<img src="docs/icons/landmark.svg" width="16" height="16" alt=""> NIST CSF** tab covers the **NIST Cybersecurity Framework (CSF) 2.0**, published by the US National Institute of Standards and Technology in February 2024. It is voluntary guidance that any organisation, of any size or sector, can use to understand, assess, prioritise and communicate its cybersecurity risks.
 
 ![Animated walkthrough: the NIST CSF dashboard and attributes, a subcategory with its NIST examples and ISO 27001 links, the 1.1 → 2.0 transition, the Organizational Profile with target Tiers and the NIST CSF template library](docs/animations/nistcsf.webp)
 
@@ -920,7 +920,7 @@ The **🏛️ NIST CSF** tab covers the **NIST Cybersecurity Framework (CSF) 2.0
   - **risk party**: NIST's own marking of first-party and third-party (supply chain) risk
   - **ISO/IEC 27001 theme**: the ISMS clauses or Annex A theme the subcategory links to
 - **Organizational Profile:** CSF has no "shall" requirements. You choose the outcomes you target, so the portal speaks of *In Target Profile* and *Profile rationale* instead of a Statement of Applicability.
-- **🔁 1.1 → 2.0:** shows where every CSF 1.1 subcategory went in 2.0 (retained, incorporated or moved) and lists the 20 new subcategories. Search by a CSF 1.1 ID such as `PR.AC-1` to find its 2.0 home.
+- **<img src="docs/icons/repeat.svg" width="16" height="16" alt=""> 1.1 → 2.0:** shows where every CSF 1.1 subcategory went in 2.0 (retained, incorporated or moved) and lists the 20 new subcategories. Search by a CSF 1.1 ID such as `PR.AC-1` to find its 2.0 home.
 - **Links to ISO 27001:** each subcategory links to related ISO/IEC 27001:2022 clauses and Annex A controls (for example GV.SC-07 to 5.22 supplier monitoring). These links are indicative and are not NIST's official informative references. Every subcategory has its own link, such as `#/f/nistcsf/c:GV.SC-07`.
 - **Risks** and **My assessment** work as they do for ISO 27001.
 
@@ -930,7 +930,7 @@ The **🏛️ NIST CSF** tab covers the **NIST Cybersecurity Framework (CSF) 2.0
 
 ## CSF Tools (NIST CSF)
 
-The **🧰 CSF Tools** sub-tab groups 26 tools by the six CSF functions, then **Improve** and the template library. They follow NIST's own approach: build a Current and a Target **Organizational Profile**, rate your **Tiers**, analyse the gaps and keep an action plan.
+The **<img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> CSF Tools** sub-tab groups 26 tools by the six CSF functions, then **Improve** and the template library. They follow NIST's own approach: build a Current and a Target **Organizational Profile**, rate your **Tiers**, analyse the gaps and keep an action plan.
 
 | Phase | Tools |
 |---|---|
@@ -948,7 +948,7 @@ The **🧰 CSF Tools** sub-tab groups 26 tools by the six CSF functions, then **
 
 ### NIST CSF template library
 
-The **📦 NIST CSF template library** is a documentation toolkit for a CSF programme. It has **91 templates**, all ready to download, and together they map to all 106 NIST CSF 2.0 subcategories. You find it in the CSF Tools tab and in the [Template library](#template-library) under *Information Security & Cyber*.
+The **<img src="docs/icons/package.svg" width="16" height="16" alt=""> NIST CSF template library** is a documentation toolkit for a CSF programme. It has **91 templates**, all ready to download, and together they map to all 106 NIST CSF 2.0 subcategories. You find it in the CSF Tools tab and in the [Template library](#template-library) under *Information Security & Cyber*.
 
 | Tier | Documents | Templates | Examples |
 |---|---|---|---|
@@ -1003,7 +1003,7 @@ The **🇪🇺 GDPR** tab covers the **General Data Protection Regulation**, Reg
 
 ## GDPR Tools
 
-The **🧰 GDPR Tools** sub-tab groups 23 tools into seven areas, plus the template library. They cover the records and evidence the GDPR expects you to keep, and they follow how data protection authorities organise accountability work.
+The **<img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> GDPR Tools** sub-tab groups 23 tools into seven areas, plus the template library. They cover the records and evidence the GDPR expects you to keep, and they follow how data protection authorities organise accountability work.
 
 | Area | Tools |
 |---|---|
@@ -1021,7 +1021,7 @@ The **🧰 GDPR Tools** sub-tab groups 23 tools into seven areas, plus the templ
 
 ### GDPR template library
 
-The **📦 GDPR template library** is a documentation toolkit for a privacy programme. It has **104 templates**, all ready to download, and together they map to all 60 GDPR requirements. You find it in the GDPR Tools tab and in the [Template library](#template-library) under *Data Protection & Privacy*.
+The **<img src="docs/icons/package.svg" width="16" height="16" alt=""> GDPR template library** is a documentation toolkit for a privacy programme. It has **104 templates**, all ready to download, and together they map to all 60 GDPR requirements. You find it in the GDPR Tools tab and in the [Template library](#template-library) under *Data Protection & Privacy*.
 
 | Tier | Documents | Templates | Examples |
 |---|---|---|---|
@@ -1045,7 +1045,7 @@ The full catalogue is in **[docs/gdpr-template-library.md](docs/gdpr-template-li
 
 ## UAE PDPL tab
 
-The **🔐 UAE PDPL** tab covers the UAE **Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data**. It has been in force since 2 January 2022 and applies to processing of personal data of people who live or have a place of business in the UAE, and to controllers and processors in the UAE. It does not apply where another law already governs the data, such as government data, health and banking data under their own laws, and free zones with their own data protection law (DIFC, ADGM).
+The **<img src="docs/icons/lock-keyhole.svg" width="16" height="16" alt=""> UAE PDPL** tab covers the UAE **Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data**. It has been in force since 2 January 2022 and applies to processing of personal data of people who live or have a place of business in the UAE, and to controllers and processors in the UAE. It does not apply where another law already governs the data, such as government data, health and banking data under their own laws, and free zones with their own data protection law (DIFC, ADGM).
 
 ![Animated walkthrough: the UAE PDPL dashboard and attributes, a requirement with the text of the article and its points to check, the rights request register with its 30-day internal target, the breach register with its 72-hour internal target and the UAE PDPL template library](docs/animations/uaepdpl.webp)
 
@@ -1078,7 +1078,7 @@ The **🔐 UAE PDPL** tab covers the UAE **Federal Decree-Law No. 45 of 2021 on 
 
 ## UAE PDPL Tools
 
-The **🧰 UAE PDPL Tools** sub-tab groups 24 tools into seven areas, plus the template library. They cover the records and evidence the Decree-Law expects you to keep, and they share their structure with the GDPR Tools, so one organisation can run both.
+The **<img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> UAE PDPL Tools** sub-tab groups 24 tools into seven areas, plus the template library. They cover the records and evidence the Decree-Law expects you to keep, and they share their structure with the GDPR Tools, so one organisation can run both.
 
 | Area | Tools |
 |---|---|
@@ -1096,7 +1096,7 @@ The **🧰 UAE PDPL Tools** sub-tab groups 24 tools into seven areas, plus the t
 
 ### UAE PDPL template library
 
-The **📦 UAE PDPL template library** is a documentation toolkit for a privacy programme under the Decree-Law. It has **96 templates**, all ready to download, and together they map to all 65 requirements. You find it in the UAE PDPL Tools tab and in the [Template library](#template-library) under *Data Protection & Privacy*.
+The **<img src="docs/icons/package.svg" width="16" height="16" alt=""> UAE PDPL template library** is a documentation toolkit for a privacy programme under the Decree-Law. It has **96 templates**, all ready to download, and together they map to all 65 requirements. You find it in the UAE PDPL Tools tab and in the [Template library](#template-library) under *Data Protection & Privacy*.
 
 | Tier | Documents | Templates | Examples |
 |---|---|---|---|
@@ -1121,7 +1121,7 @@ The full catalogue is in **[docs/uaepdpl-template-library.md](docs/uaepdpl-templ
 
 ## ADHICS tab
 
-The **🏥 ADHICS** tab covers the **Abu Dhabi Healthcare Information and Cyber Security Standard, version 2** (DOH/SD/ICSO/ADHICS/V2/2024), issued by the Department of Health – Abu Dhabi (DoH) under its AAMEN programme and in effect since August 2024. It applies to healthcare entities licensed by DoH and to the service providers that support them.
+The **<img src="docs/icons/hospital.svg" width="16" height="16" alt=""> ADHICS** tab covers the **Abu Dhabi Healthcare Information and Cyber Security Standard, version 2** (DOH/SD/ICSO/ADHICS/V2/2024), issued by the Department of Health – Abu Dhabi (DoH) under its AAMEN programme and in effect since August 2024. It applies to healthcare entities licensed by DoH and to the service providers that support them.
 
 ![Animated walkthrough: the ADHICS dashboard and control attributes, a control with the DoH control demands and its checklist, the incident register on the DoH Incident Notification Matrix, the data breach register on the 72-hour clock and the ADHICS template library](docs/animations/adhics.webp)
 
@@ -1152,7 +1152,7 @@ The **🏥 ADHICS** tab covers the **Abu Dhabi Healthcare Information and Cyber 
 
 ## ADHICS Tools
 
-The **🧰 ADHICS Tools** sub-tab groups 33 tools into six areas, plus the official DoH resources and the template library.
+The **<img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> ADHICS Tools** sub-tab groups 33 tools into six areas, plus the official DoH resources and the template library.
 
 | Area | Tools |
 |---|---|
@@ -1170,7 +1170,7 @@ The **🧰 ADHICS Tools** sub-tab groups 33 tools into six areas, plus the offic
 
 ### ADHICS template library
 
-The **📦 ADHICS template library** is a documentation toolkit for an ADHICS programme. It has **129 templates**, all ready to download, and together they map to all 147 items. You find it in the ADHICS Tools tab and in the [Template library](#template-library) under *Sector-Specific Security*.
+The **<img src="docs/icons/package.svg" width="16" height="16" alt=""> ADHICS template library** is a documentation toolkit for an ADHICS programme. It has **129 templates**, all ready to download, and together they map to all 147 items. You find it in the ADHICS Tools tab and in the [Template library](#template-library) under *Sector-Specific Security*.
 
 | Tier | Documents | Templates | Examples |
 |---|---|---|---|
@@ -1194,7 +1194,7 @@ The full catalogue is in **[docs/adhics-template-library.md](docs/adhics-templat
 
 ## SOC 2 tab
 
-The **✅ SOC 2** tab covers the **AICPA 2017 Trust Services Criteria (with Revised Points of Focus – 2022)**, the criteria a service auditor uses in a SOC 2® examination of a service organisation's controls. Use it to scope the examination, check readiness and keep the evidence the auditor samples.
+The **<img src="docs/icons/circle-check.svg" width="16" height="16" alt=""> SOC 2** tab covers the **AICPA 2017 Trust Services Criteria (with Revised Points of Focus – 2022)**, the criteria a service auditor uses in a SOC 2® examination of a service organisation's controls. Use it to scope the examination, check readiness and keep the evidence the auditor samples.
 
 ![Animated walkthrough: the SOC 2 dashboard and criteria attributes, a criterion with its statement and points of focus, the scoping wizard choosing the categories and the report type, the control matrix and the SOC 2 template library](docs/animations/soc2.webp)
 
@@ -1226,7 +1226,7 @@ The **✅ SOC 2** tab covers the **AICPA 2017 Trust Services Criteria (with Revi
 
 ## SOC 2 Tools
 
-The **🧰 SOC 2 Tools** sub-tab groups 36 tools into nine areas, plus the official AICPA resources and the template library.
+The **<img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> SOC 2 Tools** sub-tab groups 36 tools into nine areas, plus the official AICPA resources and the template library.
 
 | Area | Tools |
 |---|---|
@@ -1259,7 +1259,7 @@ The **🧰 SOC 2 Tools** sub-tab groups 36 tools into nine areas, plus the offic
 
 ### SOC 2 template library
 
-The **📦 SOC 2 template library** is a documentation toolkit for a SOC 2 programme. It has **132 templates**, all ready to download, and together they map to all 61 criteria. You find it in the SOC 2 Tools tab and in the [Template library](#template-library) under *Cloud & Service Assurance*.
+The **<img src="docs/icons/package.svg" width="16" height="16" alt=""> SOC 2 template library** is a documentation toolkit for a SOC 2 programme. It has **132 templates**, all ready to download, and together they map to all 61 criteria. You find it in the SOC 2 Tools tab and in the [Template library](#template-library) under *Cloud & Service Assurance*.
 
 | Tier | Documents | Templates | Examples |
 |---|---|---|---|
@@ -1281,7 +1281,7 @@ The full catalogue is in **[docs/soc2-template-library.md](docs/soc2-template-li
 
 ## HIPAA tab
 
-The **🩺 HIPAA** tab covers the **HIPAA Privacy, Security and Breach Notification Rules** (45 CFR Parts 160 and 164), the US rules for protected health information (PHI) that apply to health plans, health care clearinghouses, health care providers that bill electronically, and their business associates. They are enforced by the HHS Office for Civil Rights (OCR).
+The **<img src="docs/icons/stethoscope.svg" width="16" height="16" alt=""> HIPAA** tab covers the **HIPAA Privacy, Security and Breach Notification Rules** (45 CFR Parts 160 and 164), the US rules for protected health information (PHI) that apply to health plans, health care clearinghouses, health care providers that bill electronically, and their business associates. They are enforced by the HHS Office for Civil Rights (OCR).
 
 ![Animated walkthrough: the HIPAA dashboard and requirement attributes, a requirement with its 45 CFR text and the 2026 Privacy Rule changes, the applicability wizard, breaches on the 60-day clock, rights requests on their clocks and the HIPAA template library](docs/animations/hipaa.webp)
 
@@ -1320,7 +1320,7 @@ The **🩺 HIPAA** tab covers the **HIPAA Privacy, Security and Breach Notificat
 
 ## HIPAA Tools
 
-The **🧰 HIPAA Tools** sub-tab groups 28 tools into seven areas, plus official resources and the template library.
+The **<img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> HIPAA Tools** sub-tab groups 28 tools into seven areas, plus official resources and the template library.
 
 | Area | Tools |
 |---|---|
@@ -1349,7 +1349,7 @@ The **🧰 HIPAA Tools** sub-tab groups 28 tools into seven areas, plus official
 
 ### HIPAA template library
 
-The **📦 HIPAA template library** is a documentation toolkit for a HIPAA programme. It has **113 templates**, all ready to download, and together they map to all 121 requirements. You find it in the HIPAA Tools tab and in the [Template library](#template-library) under *Data Protection & Privacy*.
+The **<img src="docs/icons/package.svg" width="16" height="16" alt=""> HIPAA template library** is a documentation toolkit for a HIPAA programme. It has **113 templates**, all ready to download, and together they map to all 121 requirements. You find it in the HIPAA Tools tab and in the [Template library](#template-library) under *Data Protection & Privacy*.
 
 | Tier | Documents | Templates | Examples |
 |---|---|---|---|
@@ -1371,7 +1371,7 @@ The full catalogue is in **[docs/hipaa-template-library.md](docs/hipaa-template-
 
 ## Reports and exports
 
-The **📑 Reports & tools** sub-tab offers:
+The **<img src="docs/icons/files.svg" width="16" height="16" alt=""> Reports & tools** sub-tab offers:
 
 | Report | Contents | Formats |
 |---|---|---|
@@ -1390,8 +1390,8 @@ The **📑 Reports & tools** sub-tab offers:
 
 ## Backup and restore of your assessment
 
-- **💾 Backup:** downloads your assessment for the current framework as `.json`. The file includes control statuses, SoA decisions, notes, evidence, action items, risks, score history and ISMS tool data.
-- **📂 Restore:** loads a backup file. It replaces the assessment currently in your browser.
+- **<img src="docs/icons/save.svg" width="16" height="16" alt=""> Backup:** downloads your assessment for the current framework as `.json`. The file includes control statuses, SoA decisions, notes, evidence, action items, risks, score history and ISMS tool data.
+- **<img src="docs/icons/folder-open.svg" width="16" height="16" alt=""> Restore:** loads a backup file. It replaces the assessment currently in your browser.
 - **↺ Reset:** clears your local assessment for that framework.
 - **V1.0 compatible:** UAE IA backups use the same format as the original UAE IAR dashboard, so backups move freely between the two.
 
