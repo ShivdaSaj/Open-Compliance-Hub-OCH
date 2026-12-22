@@ -219,7 +219,7 @@ The colours are monochrome with one warm spot colour:
 
 | Mode | Paper | Cards | Text | Spot colour |
 |---|---|---|---|---|
-| **Night** (default) | charcoal `#1e1e1e` | `#262626` | warm white `#f7f7f7` | terracotta `#e06a4a` |
+| **Night** (default) | pure black `#000000` | near-black `#111111` | warm white `#f7f7f7` | terracotta `#e06a4a` |
 | **Day** | light grey `#d6d6d5` | warm white `#fdfcfb` | charcoal `#1e1e1e` | deep terracotta `#a33318` |
 
 Buttons, links, the hub title and the 3D emblem use the spot colour. Framework colours, the status colours and the stat-card colours stay as they are.
