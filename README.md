@@ -87,16 +87,16 @@ Eleven frameworks are fully built today:
 | Framework | Content |
 |---|---|
 | 🇦🇪 **UAE IA**: UAE Information Assurance Regulation (V1.1) | 15 families (M1–M6 management, T1–T9 technical), 66 categories, **188 controls** with sub-controls, guidance, expected evidence, priority (P1–P4), compliance category, applicability and SoA |
-| 🌐 **ISO/IEC 27001:2022** | **30** ISMS clause requirements (clauses 4–10) and **93** Annex A controls in 4 themes, with ISO/IEC 27002:2022 attributes, the 2013 → 2022 transition map, a risk register and a full **ISMS Tools** suite |
-| 💳 **PCI DSS v4.0.1** | **280** requirements in Requirements 1–12 and Appendices A1–A3, flagged as new in v4.0 or carried over, by goal and by who they apply to, with a **PCI DSS Tools** suite: SAQ eligibility wizard, readiness checklist, requirement responses and assessment registers |
-| 🏆 **ISO 9001:2015** (with Amd 1:2024) | **65** quality management system requirements in clauses 4–10, with PDCA phase, quality management principles, documented-information attributes, clause 4.3 applicability, links to the matching ISO 27001 clauses and a full **QMS Tools** suite |
-| 🤖 **ISO/IEC 42001:2023** | **32** AI management system requirements (clauses 4–10) and **38** Annex A AI controls, with AI life-cycle stage, Annex C AI objectives, NIST AI RMF function, AI role and indicative EU AI Act attributes, a Statement of Applicability, AI system impact assessment, links to ISO 27001 and ISO 9001, and a full **AIMS Tools** suite |
-| 🏛️ **NIST CSF 2.0** | **106** subcategories in 22 categories and 6 functions (Govern, Identify, Protect, Detect, Respond, Recover), with NIST's outcome statements and implementation examples, Organizational Profile (current and target Tier), the CSF 1.1 → 2.0 transition map, links to ISO 27001 and a full **CSF Tools** suite |
+| <img src="docs/icons/globe.svg" width="16" height="16" alt=""> **ISO/IEC 27001:2022** | **30** ISMS clause requirements (clauses 4–10) and **93** Annex A controls in 4 themes, with ISO/IEC 27002:2022 attributes, the 2013 → 2022 transition map, a risk register and a full **ISMS Tools** suite |
+| <img src="docs/icons/credit-card.svg" width="16" height="16" alt=""> **PCI DSS v4.0.1** | **280** requirements in Requirements 1–12 and Appendices A1–A3, flagged as new in v4.0 or carried over, by goal and by who they apply to, with a **PCI DSS Tools** suite: SAQ eligibility wizard, readiness checklist, requirement responses and assessment registers |
+| <img src="docs/icons/trophy.svg" width="16" height="16" alt=""> **ISO 9001:2015** (with Amd 1:2024) | **65** quality management system requirements in clauses 4–10, with PDCA phase, quality management principles, documented-information attributes, clause 4.3 applicability, links to the matching ISO 27001 clauses and a full **QMS Tools** suite |
+| <img src="docs/icons/bot.svg" width="16" height="16" alt=""> **ISO/IEC 42001:2023** | **32** AI management system requirements (clauses 4–10) and **38** Annex A AI controls, with AI life-cycle stage, Annex C AI objectives, NIST AI RMF function, AI role and indicative EU AI Act attributes, a Statement of Applicability, AI system impact assessment, links to ISO 27001 and ISO 9001, and a full **AIMS Tools** suite |
+| <img src="docs/icons/landmark.svg" width="16" height="16" alt=""> **NIST CSF 2.0** | **106** subcategories in 22 categories and 6 functions (Govern, Identify, Protect, Detect, Respond, Recover), with NIST's outcome statements and implementation examples, Organizational Profile (current and target Tier), the CSF 1.1 → 2.0 transition map, links to ISO 27001 and a full **CSF Tools** suite |
 | 🇪🇺 **GDPR** | **60** requirements of Regulation (EU) 2016/679 in 16 sections and 6 chapters (scope, principles, lawful bases, rights, controller and processor duties, security and breaches, DPIAs, the DPO, transfers, employment and research), each with the text of the article and a link to the official text, points to check, the Art. 83 fine tier, links to ISO 27001 and ISO 42001, and a full **GDPR Tools** suite with legal deadlines |
-| 🔐 **UAE PDPL** | **65** requirements of Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data in 14 sections and 7 areas (scope, lawful processing and consent, controller and processor duties, rights, security and impact assessment, cross-border transfers, the UAE Data Office), each with the text of the article in English, points to check, a comparison with the GDPR, the status of the Executive Regulations, links to the GDPR and ISO 27001, and a full **UAE PDPL Tools** suite |
-| 🏥 **ADHICS V2** | **147** items of the Abu Dhabi Healthcare Information and Cyber Security Standard (Department of Health – Abu Dhabi): 16 Section A governance requirements and **131** Section B controls in 11 domains, each with the DoH control demands, a checklist, the control category (Basic, Transitional, Advanced, Service Provider), healthcare specifics, DoH's map to the UAE IA Regulation, links to the UAE PDPL and ISO 27001, and a full **ADHICS Tools** suite |
-| ✅ **SOC 2** | **61** AICPA Trust Services Criteria (2017, with the revised points of focus of 2022): the common criteria CC1–CC9 (Security) and the criteria for Availability, Confidentiality, Processing Integrity and Privacy, each with the criterion statement, **325** points of focus to consider, the COSO component and principle, a scoping wizard for the categories and the report type (Type 1 or Type 2), links to ISO 27001, NIST CSF and the GDPR, and a full **SOC 2 Tools** suite |
-| 🩺 **HIPAA** | **121** requirements of the HIPAA Privacy, Security and Breach Notification Rules (45 CFR Parts 160 and 164) under 46 standards, with the regulation text, the **2026 Privacy Rule** changes that apply from 19 July 2027, required and addressable Security Rule specifications, who each requirement applies to, an applicability wizard for covered entities and business associates, links to ISO 27001, NIST CSF and the GDPR, and a full **HIPAA Tools** suite |
+| <img src="docs/icons/lock-keyhole.svg" width="16" height="16" alt=""> **UAE PDPL** | **65** requirements of Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data in 14 sections and 7 areas (scope, lawful processing and consent, controller and processor duties, rights, security and impact assessment, cross-border transfers, the UAE Data Office), each with the text of the article in English, points to check, a comparison with the GDPR, the status of the Executive Regulations, links to the GDPR and ISO 27001, and a full **UAE PDPL Tools** suite |
+| <img src="docs/icons/hospital.svg" width="16" height="16" alt=""> **ADHICS V2** | **147** items of the Abu Dhabi Healthcare Information and Cyber Security Standard (Department of Health – Abu Dhabi): 16 Section A governance requirements and **131** Section B controls in 11 domains, each with the DoH control demands, a checklist, the control category (Basic, Transitional, Advanced, Service Provider), healthcare specifics, DoH's map to the UAE IA Regulation, links to the UAE PDPL and ISO 27001, and a full **ADHICS Tools** suite |
+| <img src="docs/icons/circle-check.svg" width="16" height="16" alt=""> **SOC 2** | **61** AICPA Trust Services Criteria (2017, with the revised points of focus of 2022): the common criteria CC1–CC9 (Security) and the criteria for Availability, Confidentiality, Processing Integrity and Privacy, each with the criterion statement, **325** points of focus to consider, the COSO component and principle, a scoping wizard for the categories and the report type (Type 1 or Type 2), links to ISO 27001, NIST CSF and the GDPR, and a full **SOC 2 Tools** suite |
+| <img src="docs/icons/stethoscope.svg" width="16" height="16" alt=""> **HIPAA** | **121** requirements of the HIPAA Privacy, Security and Breach Notification Rules (45 CFR Parts 160 and 164) under 46 standards, with the regulation text, the **2026 Privacy Rule** changes that apply from 19 July 2027, required and addressable Security Rule specifications, who each requirement applies to, an applicability wizard for covered entities and business associates, links to ISO 27001, NIST CSF and the GDPR, and a full **HIPAA Tools** suite |
 
 New frameworks appear in the library with a **Soon** badge until their content is published.
 
@@ -119,18 +119,18 @@ The landing page explains what sets the hub apart, below the compliance library.
 
 | | Differentiator | What it means for you |
 |---|---|---|
-| 🧩 | **Modular framework packs** | Each regulation or standard is a self-contained pack with its own tab, controls, attributes, tools, templates and versions. A new pack does not touch the others. |
-| 🗂️ | **Organised your way** | Group the library by discipline, jurisdiction or type, filter it by industry, and [switch off](#choose-your-frameworks) the frameworks you do not need. |
-| 🔒 | **Private by design** | [My assessment](#two-modes-live-portal-and-my-assessment) stays in your browser. No account, no upload and no tracking scripts; back it up as a file whenever you like. |
-| 📊 | **Live dashboards** | Scores, heatmaps and charts for every framework, built on its own attributes and updated the moment the published posture changes. |
-| 🧭 | **Scoping wizards** | Answer a few questions to find what applies (PCI DSS SAQ, ADHICS control categories, SOC 2 trust services categories, HIPAA covered entity or business associate and more), then scope the controls in one click. |
-| 🧰 | **Toolkits per framework** | Gap assessments, Statements of Applicability, registers and questionnaires, with legal and internal deadline clocks and an action plan. |
-| 📦 | **Template library** | Over 1,000 ready-to-download policies, procedures, registers and forms in four document tiers, each mapped to the controls it supports ([Template library](#template-library)). |
-| 🔗 | **Connected frameworks** | Controls link across ISO 27001, NIST CSF, GDPR, UAE IA and more, so one piece of work counts towards several obligations. |
-| 📜 | **Sourced and referenced** | Official text quoted with attribution, points to check, guidance and expected evidence, with links to the official sources. |
-| 📑 | **Reports and exports** | Print-ready PDF reports, CSV and Excel exports, and Statements of Applicability built from your data ([Reports and exports](#reports-and-exports)). |
-| 🛟 | **Backup and restore** | Save your assessment as a file and restore it on any device, including in the original dashboards kept as versions. |
-| 🆓 | **Open source** | The portal and every template are MIT-licensed. Use them, adapt them and run the hub yourself. |
+| <img src="docs/icons/puzzle.svg" width="16" height="16" alt=""> | **Modular framework packs** | Each regulation or standard is a self-contained pack with its own tab, controls, attributes, tools, templates and versions. A new pack does not touch the others. |
+| <img src="docs/icons/folders.svg" width="16" height="16" alt=""> | **Organised your way** | Group the library by discipline, jurisdiction or type, filter it by industry, and [switch off](#choose-your-frameworks) the frameworks you do not need. |
+| <img src="docs/icons/lock.svg" width="16" height="16" alt=""> | **Private by design** | [My assessment](#two-modes-live-portal-and-my-assessment) stays in your browser. No account, no upload and no tracking scripts; back it up as a file whenever you like. |
+| <img src="docs/icons/chart-column.svg" width="16" height="16" alt=""> | **Live dashboards** | Scores, heatmaps and charts for every framework, built on its own attributes and updated the moment the published posture changes. |
+| <img src="docs/icons/compass.svg" width="16" height="16" alt=""> | **Scoping wizards** | Answer a few questions to find what applies (PCI DSS SAQ, ADHICS control categories, SOC 2 trust services categories, HIPAA covered entity or business associate and more), then scope the controls in one click. |
+| <img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> | **Toolkits per framework** | Gap assessments, Statements of Applicability, registers and questionnaires, with legal and internal deadline clocks and an action plan. |
+| <img src="docs/icons/package.svg" width="16" height="16" alt=""> | **Template library** | Over 1,000 ready-to-download policies, procedures, registers and forms in four document tiers, each mapped to the controls it supports ([Template library](#template-library)). |
+| <img src="docs/icons/link.svg" width="16" height="16" alt=""> | **Connected frameworks** | Controls link across ISO 27001, NIST CSF, GDPR, UAE IA and more, so one piece of work counts towards several obligations. |
+| <img src="docs/icons/scroll-text.svg" width="16" height="16" alt=""> | **Sourced and referenced** | Official text quoted with attribution, points to check, guidance and expected evidence, with links to the official sources. |
+| <img src="docs/icons/files.svg" width="16" height="16" alt=""> | **Reports and exports** | Print-ready PDF reports, CSV and Excel exports, and Statements of Applicability built from your data ([Reports and exports](#reports-and-exports)). |
+| <img src="docs/icons/life-buoy.svg" width="16" height="16" alt=""> | **Backup and restore** | Save your assessment as a file and restore it on any device, including in the original dashboards kept as versions. |
+| <img src="docs/icons/git-fork.svg" width="16" height="16" alt=""> | **Open source** | The portal and every template are MIT-licensed. Use them, adapt them and run the hub yourself. |
 
 ### Modular by design
 
@@ -138,16 +138,16 @@ Every framework is a pack described along four dimensions. The **Modular by desi
 
 | Dimension | Answers | Tiles today | A tile… |
 |---|---|---|---|
-| 🧭 **Discipline** | What it protects | Information Security & Cyber · Data Protection & Privacy · Payments & Financial Services · Cloud & Service Assurance · Sector-Specific Security · AI & Emerging Technology · Governance, Risk & Quality | opens the library grouped by discipline, at that group |
-| 🌍 **Jurisdiction** | Where it applies | International · European Union · United Arab Emirates · United States | opens the library grouped by jurisdiction, at that group |
-| ⚖️ **Type** | How binding it is | Laws & Regulations · Certifiable Standards · Industry & Contractual · Attestation Reports · Frameworks & Guidance | opens the library grouped by type, at that group |
-| 🏭 **Industry** | Who it is aimed at | Cloud & service providers · Critical infrastructure · Financial services · Government · Healthcare · Payments | filters the library to that industry: the frameworks aimed at it plus those for all sectors |
+| <img src="docs/icons/compass.svg" width="16" height="16" alt=""> **Discipline** | What it protects | Information Security & Cyber · Data Protection & Privacy · Payments & Financial Services · Cloud & Service Assurance · Sector-Specific Security · AI & Emerging Technology · Governance, Risk & Quality | opens the library grouped by discipline, at that group |
+| <img src="docs/icons/earth.svg" width="16" height="16" alt=""> **Jurisdiction** | Where it applies | International · European Union · United Arab Emirates · United States | opens the library grouped by jurisdiction, at that group |
+| <img src="docs/icons/scale.svg" width="16" height="16" alt=""> **Type** | How binding it is | Laws & Regulations · Certifiable Standards · Industry & Contractual · Attestation Reports · Frameworks & Guidance | opens the library grouped by type, at that group |
+| <img src="docs/icons/factory.svg" width="16" height="16" alt=""> **Industry** | Who it is aimed at | Cloud & service providers · Critical infrastructure · Financial services · Government · Healthcare · Payments | filters the library to that industry: the frameworks aimed at it plus those for all sectors |
 
 For example, the **Healthcare** tile shows ADHICS and HIPAA plus the six frameworks that apply to all sectors. The **Attestation Reports** tile takes you to SOC 2. Tiles are built from the framework metadata, so a new framework appears in them without any extra work.
 
 ### How it works
 
-| 1. 📚 Choose | 2. 🎯 Scope | 3. ✍️ Assess | 4. 🧰 Operate | 5. 📑 Report |
+| 1. <img src="docs/icons/library.svg" width="16" height="16" alt=""> Choose | 2. <img src="docs/icons/target.svg" width="16" height="16" alt=""> Scope | 3. <img src="docs/icons/pen-line.svg" width="16" height="16" alt=""> Assess | 4. <img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> Operate | 5. <img src="docs/icons/files.svg" width="16" height="16" alt=""> Report |
 |---|---|---|---|---|
 | Pick the frameworks that apply from the library. | Run the wizard or the Statement of Applicability. | Answer the gap assessment in My assessment. | Keep registers, clocks and templates up to date. | Export reports and back up your work. |
 
@@ -317,23 +317,23 @@ Every framework page follows the same layout, so once you know one tab you know 
 
 | Sub-tab | What it shows |
 |---|---|
-| 📊 Dashboard | KPIs and charts for the selected scope |
-| 🧾 Controls | Searchable controls explorer (*Requirements* for ISO 9001, GDPR and UAE PDPL, *Subcategories* for NIST CSF) |
-| 🧰 ISMS Tools | ISO 27001 toolkit (ISO 27001 only) |
-| 🧰 QMS Tools | ISO 9001 toolkit (ISO 9001 only) |
-| 🧰 AIMS Tools | ISO 42001 toolkit (ISO 42001 only) |
-| 🧰 CSF Tools | NIST CSF toolkit (NIST CSF only) |
-| 🧰 GDPR Tools | GDPR toolkit (GDPR only) |
-| 🧰 UAE PDPL Tools | UAE PDPL toolkit (UAE PDPL only) |
-| 🧰 ADHICS Tools | ADHICS toolkit (ADHICS only) |
-| 🧰 SOC 2 Tools | SOC 2 toolkit (SOC 2 only) |
-| 🧰 HIPAA Tools | HIPAA toolkit (HIPAA only) |
-| ⚠️ Risks | Risk register with heatmap (ISO 27001, PCI DSS, ISO 9001, ISO 42001, NIST CSF, GDPR, UAE PDPL, ADHICS, SOC 2 and HIPAA) |
-| 🔁 2013 → 2022 / 1.1 → 2.0 | Transition mapping (ISO 27001 and NIST CSF) |
-| 📑 Reports & tools | Reports, exports, backup & restore |
-| 📘 Overview | Description of the framework |
-| 🧰 UAE IA Tools | The UAE IA template library (UAE IA only) |
-| 🗂️ V1.0 Original | The original UAE IAR dashboard page (UAE IA only) |
+| <img src="docs/icons/chart-column.svg" width="16" height="16" alt=""> Dashboard | KPIs and charts for the selected scope |
+| <img src="docs/icons/receipt-text.svg" width="16" height="16" alt=""> Controls | Searchable controls explorer (*Requirements* for ISO 9001, GDPR and UAE PDPL, *Subcategories* for NIST CSF) |
+| <img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> ISMS Tools | ISO 27001 toolkit (ISO 27001 only) |
+| <img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> QMS Tools | ISO 9001 toolkit (ISO 9001 only) |
+| <img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> AIMS Tools | ISO 42001 toolkit (ISO 42001 only) |
+| <img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> CSF Tools | NIST CSF toolkit (NIST CSF only) |
+| <img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> GDPR Tools | GDPR toolkit (GDPR only) |
+| <img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> UAE PDPL Tools | UAE PDPL toolkit (UAE PDPL only) |
+| <img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> ADHICS Tools | ADHICS toolkit (ADHICS only) |
+| <img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> SOC 2 Tools | SOC 2 toolkit (SOC 2 only) |
+| <img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> HIPAA Tools | HIPAA toolkit (HIPAA only) |
+| <img src="docs/icons/triangle-alert.svg" width="16" height="16" alt=""> Risks | Risk register with heatmap (ISO 27001, PCI DSS, ISO 9001, ISO 42001, NIST CSF, GDPR, UAE PDPL, ADHICS, SOC 2 and HIPAA) |
+| <img src="docs/icons/repeat.svg" width="16" height="16" alt=""> 2013 → 2022 / 1.1 → 2.0 | Transition mapping (ISO 27001 and NIST CSF) |
+| <img src="docs/icons/files.svg" width="16" height="16" alt=""> Reports & tools | Reports, exports, backup & restore |
+| <img src="docs/icons/book-open.svg" width="16" height="16" alt=""> Overview | Description of the framework |
+| <img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> UAE IA Tools | The UAE IA template library (UAE IA only) |
+| <img src="docs/icons/folders.svg" width="16" height="16" alt=""> V1.0 Original | The original UAE IAR dashboard page (UAE IA only) |
 
 Charts are interactive. Click a family bar or a heatmap tile and the explorer opens, filtered to those controls.
 
@@ -341,7 +341,7 @@ Charts are interactive. Click a family bar or a heatmap tile and the explorer op
 
 ## Two modes: Live portal and My assessment
 
-| | 🌐 Live portal | ✏️ My assessment |
+| | <img src="docs/icons/globe.svg" width="16" height="16" alt=""> Live portal | <img src="docs/icons/pencil.svg" width="16" height="16" alt=""> My assessment |
 |---|---|---|
 | **Data** | The published compliance posture of the portal | Your own organisation's assessment |
 | **Where it is stored** | On the server | **Only in your browser** (`localStorage`). Nothing is sent to the server |
@@ -596,17 +596,17 @@ The **🧰 ISMS Tools** sub-tab groups the tools by the Plan-Do-Check-Act cycle 
 
 | Phase | Tool | What it does |
 |---|---|---|
-| **Plan** | 🧭 Gap assessment | 39 questions across clauses 4–10 and key Annex A areas. Answer *Yes*, *Partially*, *No* or *N/A*, add the document reference and comments, and get a readiness score per section. You can push the answers into control statuses with **Apply to controls** |
-| **Plan** | 📋 Statement of Applicability | Workbench for all 93 Annex A controls: applicability, justification, maturity level (Pending, Absent, In Progress, Established, Operational…) and status. Export to CSV, PDF or Excel |
-| **Plan** | ⚠️ Risk register | Opens the Risks tab |
-| **Plan** | 🗄️ Asset inventory | Information assets with type, owner, location, classification, criticality and related controls |
-| **Support** | 📚 Policies & procedures | Register of mandatory documented information, policies and procedures, with owner, version and review status |
-| **Support** | 📎 Evidence register | Evidence for controls and requirements: type, location or link, owner, collection and expiry dates |
-| **Check** | 🔍 Internal audit | Audit checklist with result (conforming, observation, OFI, minor or major nonconformity), evidence reviewed and findings. Raise a corrective action from a nonconformity in one click |
-| **Check** | 🏛️ Management review | Review meetings: inputs covered (9.3.2), decisions and actions (9.3.3) |
-| **Check** | 📈 Performance measurement | KPIs with measurement type, threshold, current value and follow-up |
-| **Act** | 🛠️ Corrective actions | Nonconformities and improvements with root cause, action, owner, due date and status |
-| **Library** | 📦 ISMS template library | 482 controlled ISMS templates in four document tiers and 37 categories, each mapped to ISO 27001 clauses and Annex A controls |
+| **Plan** | <img src="docs/icons/compass.svg" width="16" height="16" alt=""> Gap assessment | 39 questions across clauses 4–10 and key Annex A areas. Answer *Yes*, *Partially*, *No* or *N/A*, add the document reference and comments, and get a readiness score per section. You can push the answers into control statuses with **Apply to controls** |
+| **Plan** | <img src="docs/icons/clipboard-list.svg" width="16" height="16" alt=""> Statement of Applicability | Workbench for all 93 Annex A controls: applicability, justification, maturity level (Pending, Absent, In Progress, Established, Operational…) and status. Export to CSV, PDF or Excel |
+| **Plan** | <img src="docs/icons/triangle-alert.svg" width="16" height="16" alt=""> Risk register | Opens the Risks tab |
+| **Plan** | <img src="docs/icons/archive.svg" width="16" height="16" alt=""> Asset inventory | Information assets with type, owner, location, classification, criticality and related controls |
+| **Support** | <img src="docs/icons/library.svg" width="16" height="16" alt=""> Policies & procedures | Register of mandatory documented information, policies and procedures, with owner, version and review status |
+| **Support** | <img src="docs/icons/paperclip.svg" width="16" height="16" alt=""> Evidence register | Evidence for controls and requirements: type, location or link, owner, collection and expiry dates |
+| **Check** | <img src="docs/icons/search.svg" width="16" height="16" alt=""> Internal audit | Audit checklist with result (conforming, observation, OFI, minor or major nonconformity), evidence reviewed and findings. Raise a corrective action from a nonconformity in one click |
+| **Check** | <img src="docs/icons/landmark.svg" width="16" height="16" alt=""> Management review | Review meetings: inputs covered (9.3.2), decisions and actions (9.3.3) |
+| **Check** | <img src="docs/icons/trending-up.svg" width="16" height="16" alt=""> Performance measurement | KPIs with measurement type, threshold, current value and follow-up |
+| **Act** | <img src="docs/icons/wrench.svg" width="16" height="16" alt=""> Corrective actions | Nonconformities and improvements with root cause, action, owner, due date and status |
+| **Library** | <img src="docs/icons/package.svg" width="16" height="16" alt=""> ISMS template library | 482 controlled ISMS templates in four document tiers and 37 categories, each mapped to ISO 27001 clauses and Annex A controls |
 
 Every register supports **add, edit and delete**, **search and filter**, **CSV import and export**, and a **PDF** report. Some registers come with suggested starting rows (for example, the internal audit checklist starts with 34 items) that you can keep, edit or delete.
 
@@ -699,20 +699,20 @@ The **🧰 PCI DSS Tools** sub-tab groups its tools by **Scope → Assess → Op
 
 | Phase | Tool | What it does |
 |---|---|---|
-| **Scope** | 🧭 SAQ eligibility wizard | Answer a few questions about how you accept cards (merchant or service provider, volume, e-commerce, mail/telephone or card-present, storage). Get the likely SAQ (A, A-EP, B, B-IP, C, C-VT, P2PE, SPoC or D) and the validation route (SAQ or Report on Compliance). One click marks requirements outside that scope as not applicable |
-| **Scope** | 🗺️ CDE scope & system inventory | System components sorted into CDE, connected-to / security-impacting and out of scope |
-| **Scope** | 🔎 Account data discovery & retention | Where account data is stored, in what form, why, for how long and how it is disposed of |
-| **Assess** | ✅ Readiness checklist | 71 practical checks across the 12 requirements. Mark each *Compliant*, *In progress*, *Not started* or *N/A*. You get a readiness score per requirement, *Required* / *New in v4.0* / *Best practice* badges, expand / collapse all, reset and export. **Apply to controls** sets requirement statuses from your answers |
-| **Assess** | 📋 Requirement responses | The finding for every requirement, using the values of the SAQ and ROC templates: *In Place*, *In Place with CCW*, *Not Applicable*, *Not Tested* or *Not in Place*. Add notes and filter by SAQ, v4.0 status or who the requirement applies to |
-| **Assess** | ⚖️ Targeted risk analyses | Analyses for flexible-frequency requirements (12.3.1) and the customized approach (12.3.2) |
-| **Assess** | ⚠️ Risk register | Opens the Risks tab |
-| **Operate & test** | 🗓️ Testing & scanning schedule | Quarterly ASV and internal scans, penetration and segmentation tests, reviews and training, with last and next dates |
-| **Operate & test** | 🧩 Payment page scripts · 🔑 Keys & certificates · 🤝 Third-party service providers · 📚 Policies & roles | The inventories and records that v4.0 asks for (6.4.3, 3.6 / 4.2.1.1, 12.8, x.1.1 / x.1.2) |
-| **Validate & report** | 📎 Evidence requests | A "provided by client" list, like the evidence portal of a QSA engagement: evidence, testing method, owner, due date and acceptance |
-| **Validate & report** | 🧱 Compensating controls worksheet · 🛠️ Remediation tracker · 🏁 Validation milestones & AOC | Everything you need to reach a signed Attestation of Compliance |
-| **Resources & templates** | 🌐 Official resources & online tools | Links to the PCI SSC document library, SAQs, FAQs and the QSA, ASV and P2PE lists. It also gives examples of readiness checklists, data-discovery software and QSA audit portals |
+| **Scope** | <img src="docs/icons/compass.svg" width="16" height="16" alt=""> SAQ eligibility wizard | Answer a few questions about how you accept cards (merchant or service provider, volume, e-commerce, mail/telephone or card-present, storage). Get the likely SAQ (A, A-EP, B, B-IP, C, C-VT, P2PE, SPoC or D) and the validation route (SAQ or Report on Compliance). One click marks requirements outside that scope as not applicable |
+| **Scope** | <img src="docs/icons/map.svg" width="16" height="16" alt=""> CDE scope & system inventory | System components sorted into CDE, connected-to / security-impacting and out of scope |
+| **Scope** | <img src="docs/icons/search.svg" width="16" height="16" alt=""> Account data discovery & retention | Where account data is stored, in what form, why, for how long and how it is disposed of |
+| **Assess** | <img src="docs/icons/circle-check.svg" width="16" height="16" alt=""> Readiness checklist | 71 practical checks across the 12 requirements. Mark each *Compliant*, *In progress*, *Not started* or *N/A*. You get a readiness score per requirement, *Required* / *New in v4.0* / *Best practice* badges, expand / collapse all, reset and export. **Apply to controls** sets requirement statuses from your answers |
+| **Assess** | <img src="docs/icons/clipboard-list.svg" width="16" height="16" alt=""> Requirement responses | The finding for every requirement, using the values of the SAQ and ROC templates: *In Place*, *In Place with CCW*, *Not Applicable*, *Not Tested* or *Not in Place*. Add notes and filter by SAQ, v4.0 status or who the requirement applies to |
+| **Assess** | <img src="docs/icons/scale.svg" width="16" height="16" alt=""> Targeted risk analyses | Analyses for flexible-frequency requirements (12.3.1) and the customized approach (12.3.2) |
+| **Assess** | <img src="docs/icons/triangle-alert.svg" width="16" height="16" alt=""> Risk register | Opens the Risks tab |
+| **Operate & test** | <img src="docs/icons/calendar-days.svg" width="16" height="16" alt=""> Testing & scanning schedule | Quarterly ASV and internal scans, penetration and segmentation tests, reviews and training, with last and next dates |
+| **Operate & test** | <img src="docs/icons/puzzle.svg" width="16" height="16" alt=""> Payment page scripts · <img src="docs/icons/key-round.svg" width="16" height="16" alt=""> Keys & certificates · <img src="docs/icons/handshake.svg" width="16" height="16" alt=""> Third-party service providers · <img src="docs/icons/library.svg" width="16" height="16" alt=""> Policies & roles | The inventories and records that v4.0 asks for (6.4.3, 3.6 / 4.2.1.1, 12.8, x.1.1 / x.1.2) |
+| **Validate & report** | <img src="docs/icons/paperclip.svg" width="16" height="16" alt=""> Evidence requests | A "provided by client" list, like the evidence portal of a QSA engagement: evidence, testing method, owner, due date and acceptance |
+| **Validate & report** | <img src="docs/icons/brick-wall.svg" width="16" height="16" alt=""> Compensating controls worksheet · <img src="docs/icons/wrench.svg" width="16" height="16" alt=""> Remediation tracker · <img src="docs/icons/flag.svg" width="16" height="16" alt=""> Validation milestones & AOC | Everything you need to reach a signed Attestation of Compliance |
+| **Resources & templates** | <img src="docs/icons/globe.svg" width="16" height="16" alt=""> Official resources & online tools | Links to the PCI SSC document library, SAQs, FAQs and the QSA, ASV and P2PE lists. It also gives examples of readiness checklists, data-discovery software and QSA audit portals |
 
-| **Resources & templates** | 📦 PCI DSS template library | 112 ready-to-adapt policies, standards, procedures, plans, registers and forms, organised by requirement and mapped to all 280 PCI DSS v4.0.1 requirements |
+| **Resources & templates** | <img src="docs/icons/package.svg" width="16" height="16" alt=""> PCI DSS template library | 112 ready-to-adapt policies, standards, procedures, plans, registers and forms, organised by requirement and mapped to all 280 PCI DSS v4.0.1 requirements |
 
 Every register supports add, edit, delete, search, CSV import and export, and a PDF report.
 
@@ -788,7 +788,7 @@ The **🧰 QMS Tools** sub-tab groups 21 tools by **Plan → Support → Operate
 
 | Phase | Tools |
 |---|---|
-| **Plan** | 📋 QMS gap assessment (65 questions, one per requirement) · ✅ Applicability of requirements (4.3) · context: internal and external issues (including the climate-change decision) · interested parties and their requirements · process register (4.4) · risks & opportunities · quality objectives and plans · planning of changes (6.3) |
+| **Plan** | <img src="docs/icons/clipboard-list.svg" width="16" height="16" alt=""> QMS gap assessment (65 questions, one per requirement) · <img src="docs/icons/circle-check.svg" width="16" height="16" alt=""> Applicability of requirements (4.3) · context: internal and external issues (including the climate-change decision) · interested parties and their requirements · process register (4.4) · risks & opportunities · quality objectives and plans · planning of changes (6.3) |
 | **Support** | Competence and awareness matrix · monitoring & measuring equipment (calibration, 7.1.5) · documented information, pre-filled with every document and record ISO 9001 asks for |
 | **Operate** | External providers (8.4) · design & development projects (8.3) · nonconforming outputs (8.7) |
 | **Check** | Customer feedback & satisfaction (9.1.2) · monitoring & measurement KPIs (9.1) · internal audit programme across all clauses (9.2) · management review, with every required input (9.3) |
@@ -863,7 +863,7 @@ The **🧰 AIMS Tools** sub-tab groups 22 tools by **Plan → Support → Operat
 
 | Phase | Tools |
 |---|---|
-| **Plan** | 📋 AIMS gap assessment (70 questions) · ✅ Statement of Applicability (38 Annex A controls, with maturity) · context, AI roles and intended purpose · interested parties · AI system inventory (with indicative EU AI Act category) · AI objectives · AI risk register · AI system impact assessments · planning of changes (6.3) |
+| **Plan** | <img src="docs/icons/clipboard-list.svg" width="16" height="16" alt=""> AIMS gap assessment (70 questions) · <img src="docs/icons/circle-check.svg" width="16" height="16" alt=""> Statement of Applicability (38 Annex A controls, with maturity) · context, AI roles and intended purpose · interested parties · AI system inventory (with indicative EU AI Act category) · AI objectives · AI risk register · AI system impact assessments · planning of changes (6.3) |
 | **Support** | Competence and AI literacy · documented information, pre-filled with every document and record ISO 42001 asks for |
 | **Operate** | Datasets (A.7) · model releases: verification, validation and deployment (A.6) · AI suppliers and third parties (A.10) · information for users and interested parties (A.8) · AI incidents and concerns |
 | **Check** | Monitoring of the AIMS and AI systems (9.1) · internal audit programme (9.2) · management review, with every required input (9.3) |
@@ -934,7 +934,7 @@ The **🧰 CSF Tools** sub-tab groups 26 tools by the six CSF functions, then **
 
 | Phase | Tools |
 |---|---|
-| **Govern** | 📋 CSF 2.0 self-assessment (106 questions in 22 sections) · 🎯 Organizational Profile (Current & Target) · Implementation Tiers · mission, stakeholders and dependencies · legal, regulatory and contractual requirements · risk appetite and tolerance · roles and resources · policies · oversight reviews and metrics · supplier and third-party register (C-SCRM) |
+| **Govern** | <img src="docs/icons/clipboard-list.svg" width="16" height="16" alt=""> CSF 2.0 self-assessment (106 questions in 22 sections) · <img src="docs/icons/target.svg" width="16" height="16" alt=""> Organizational Profile (Current & Target) · Implementation Tiers · mission, stakeholders and dependencies · legal, regulatory and contractual requirements · risk appetite and tolerance · roles and resources · policies · oversight reviews and metrics · supplier and third-party register (C-SCRM) |
 | **Identify** | Asset inventory · threats and threat intelligence · vulnerabilities and disclosures · cybersecurity risk register · changes and exceptions |
 | **Protect** | Access reviews · awareness and training · backups and restore tests · platform security baselines · infrastructure resilience |
 | **Detect** | Monitoring coverage and detection use cases |
@@ -1007,12 +1007,12 @@ The **🧰 GDPR Tools** sub-tab groups 23 tools into seven areas, plus the templ
 
 | Area | Tools |
 |---|---|
-| **Governance** | 🧭 GDPR gap assessment (60 questions in 16 sections) · ✅ applicability and maturity · privacy roles and the DPO · policies and procedures · awareness and training · supervisory authority and government requests |
-| **Records and lawful processing** | 📒 Record of processing activities (Art. 30) · legal bases and legitimate interests assessments · consent mechanisms · privacy notices · retention schedule |
-| **Data subject rights** | 📨 Data subject requests · automated decisions and profiling |
+| **Governance** | <img src="docs/icons/compass.svg" width="16" height="16" alt=""> GDPR gap assessment (60 questions in 16 sections) · <img src="docs/icons/circle-check.svg" width="16" height="16" alt=""> applicability and maturity · privacy roles and the DPO · policies and procedures · awareness and training · supervisory authority and government requests |
+| **Records and lawful processing** | <img src="docs/icons/notebook.svg" width="16" height="16" alt=""> Record of processing activities (Art. 30) · legal bases and legitimate interests assessments · consent mechanisms · privacy notices · retention schedule |
+| **Data subject rights** | <img src="docs/icons/mail.svg" width="16" height="16" alt=""> Data subject requests · automated decisions and profiling |
 | **Risk, design and security** | DPIA register · privacy by design reviews · technical and organisational measures (Art. 32) · privacy risk register |
 | **Processors and transfers** | Processors, sub-processors and joint controllers · international transfers and transfer impact assessments |
-| **Breaches** | 🚨 Personal data breach register |
+| **Breaches** | <img src="docs/icons/siren.svg" width="16" height="16" alt=""> Personal data breach register |
 | **Monitor and improve** | Monitoring and audits · action plan |
 
 - **Legal deadlines:** the data subject request register counts down **one month** from receipt, or three months when you record an extension (Art. 12(3)). The breach register counts down **72 hours** from the moment you became aware (Art. 33(1)), and shows *not required* for a breach unlikely to result in a risk. Each row shows the time left, *overdue*, *met* or *late*, and the summary counts overdue items. The deadlines are also in the CSV export and the PDF report.
@@ -1082,12 +1082,12 @@ The **🧰 UAE PDPL Tools** sub-tab groups 24 tools into seven areas, plus the t
 
 | Area | Tools |
 |---|---|
-| **Governance** | 🧭 UAE PDPL gap assessment (65 questions in 14 sections) · ✅ applicability and maturity · scope (entities, free zones, sector laws) · privacy roles and the DPO · policies and procedures · awareness and training · the UAE Data Office and grievances |
-| **Records and lawful processing** | 📒 Record of personal data (Art. 7(4), 8(7)) · processing grounds (Art. 4) and purpose checks · consent mechanisms · privacy notices · retention schedule |
-| **Data subject rights** | 📨 Rights requests · automated decisions and profiling (Art. 18) |
+| **Governance** | <img src="docs/icons/compass.svg" width="16" height="16" alt=""> UAE PDPL gap assessment (65 questions in 14 sections) · <img src="docs/icons/circle-check.svg" width="16" height="16" alt=""> applicability and maturity · scope (entities, free zones, sector laws) · privacy roles and the DPO · policies and procedures · awareness and training · the UAE Data Office and grievances |
+| **Records and lawful processing** | <img src="docs/icons/notebook.svg" width="16" height="16" alt=""> Record of personal data (Art. 7(4), 8(7)) · processing grounds (Art. 4) and purpose checks · consent mechanisms · privacy notices · retention schedule |
+| **Data subject rights** | <img src="docs/icons/mail.svg" width="16" height="16" alt=""> Rights requests · automated decisions and profiling (Art. 18) |
 | **Risk, design and security** | Impact assessment register (Art. 21) · privacy by design reviews · security measures (Art. 20) · privacy risk register |
 | **Processors and transfers** | Processors and sub-processors (Art. 8) · cross-border transfers (Art. 22, 23) |
-| **Breaches** | 🚨 Personal data breach register |
+| **Breaches** | <img src="docs/icons/siren.svg" width="16" height="16" alt=""> Personal data breach register |
 | **Monitor and improve** | Monitoring and audits · Executive Regulations readiness · action plan |
 
 - **Deadlines:** the Decree-Law does not yet set a response time for rights requests or a period for reporting a breach; it leaves them to the Executive Regulations. Until they are issued, the registers use **internal targets** you can change: **30 days** from receipt for a rights request, and **72 hours** from awareness for reporting a breach to the UAE Data Office, shown as *not required* when the breach has no effect on privacy. The grievance register counts down the **30 days** to challenge a decision of the Office (Art. 25), which the law does set. Each row shows the time left, *overdue*, *met* or *late*.
@@ -1156,11 +1156,11 @@ The **🧰 ADHICS Tools** sub-tab groups 33 tools into six areas, plus the offic
 
 | Area | Tools |
 |---|---|
-| **Governance and DoH** | 🧭 ADHICS gap assessment (147 questions in 51 sections) · ✅ Statement of Applicability · 🏥 control category wizard · ISGC, HIIP Workgroup and CISO meetings · governance roles · compliance reports to DoH · policies (the DoH baseline set) · legal and compliance register · awareness and training |
+| **Governance and DoH** | <img src="docs/icons/compass.svg" width="16" height="16" alt=""> ADHICS gap assessment (147 questions in 51 sections) · <img src="docs/icons/circle-check.svg" width="16" height="16" alt=""> Statement of Applicability · <img src="docs/icons/hospital.svg" width="16" height="16" alt=""> control category wizard · ISGC, HIIP Workgroup and CISO meetings · governance roles · compliance reports to DoH · policies (the DoH baseline set) · legal and compliance register · awareness and training |
 | **Assets and access** | Information asset inventory · medical devices and IoMT · asset disposal · joiners, movers and leavers · access requests and reviews · secure areas, keys and visitors |
 | **Operations** | Change requests · technical security measures · information exchange, Malaffi and media · backups and restore tests · vulnerabilities and patches · cloud and hosting |
 | **Privacy and third parties** | Data processing inventory · data privacy impact assessments · consent and data subject requests · third parties and supply chain |
-| **Incidents and continuity** | 🚨 Incident register (DoH notification matrix) · data breaches (DoH Data Breach Form) · security violations · business impact analysis and continuity tests |
+| **Incidents and continuity** | <img src="docs/icons/siren.svg" width="16" height="16" alt=""> Incident register (DoH notification matrix) · data breaches (DoH Data Breach Form) · security violations · business impact analysis and continuity tests |
 | **Monitor and improve** | Risk register · audits and DoH findings · information security KPIs · action plan and roadmap |
 
 - **Control category wizard:** answer a few questions about the entity (facility type, size, services, whether you serve other entities) to see which categories apply and when they take effect, then mark the other controls *not applicable* in one click.
@@ -1230,15 +1230,15 @@ The **🧰 SOC 2 Tools** sub-tab groups 36 tools into nine areas, plus the offic
 
 | Area | Tools |
 |---|---|
-| **Scope and readiness** | 🎯 SOC 2 scoping wizard · 🧭 readiness assessment (61 questions) · ✅ criteria in scope · system description (DC 200) |
+| **Scope and readiness** | <img src="docs/icons/target.svg" width="16" height="16" alt=""> SOC 2 scoping wizard · <img src="docs/icons/compass.svg" width="16" height="16" alt=""> readiness assessment (61 questions) · <img src="docs/icons/circle-check.svg" width="16" height="16" alt=""> criteria in scope · system description (DC 200) |
 | **Examination** | Control matrix · evidence requests (PBC list) · Type 2 test samples · exceptions and management responses · complementary user entity controls (CUECs) · subservice organisations and CSOCs · SOC reports, assertions and bridge letters |
 | **Control environment** | Board and governance meetings · policies and procedures · security awareness and training · joiners, movers and leavers |
-| **Security operations** | System inventory · access requests and reviews · physical access · change management · vulnerabilities and penetration tests · security monitoring and alerts · 🚨 security incidents |
+| **Security operations** | System inventory · access requests and reviews · physical access · change management · vulnerabilities and penetration tests · security monitoring and alerts · <img src="docs/icons/siren.svg" width="16" height="16" alt=""> security incidents |
 | **Availability** | Backups and recovery tests · capacity and availability |
 | **Vendors** | Vendors and business partners |
 | **Confidentiality and processing integrity** | Confidential information and disposal · processing integrity checks and errors |
 | **Privacy** | Personal information inventory · data subject requests · disclosures and breaches · privacy and security complaints |
-| **Risk, monitoring and improvement** | Risk assessment · internal audits and evaluations · control KPIs · 🔭 TSC update watch · readiness action plan |
+| **Risk, monitoring and improvement** | Risk assessment · internal audits and evaluations · control KPIs · <img src="docs/icons/telescope.svg" width="16" height="16" alt=""> TSC update watch · readiness action plan |
 
 - **Scoping wizard:** Security is always in. Answer one question for each other category, then whether this is the first report and whether you rely on other service organisations. You get:
   - the categories in scope and the number of criteria
@@ -1324,13 +1324,13 @@ The **🧰 HIPAA Tools** sub-tab groups 28 tools into seven areas, plus official
 
 | Area | Tools |
 |---|---|
-| **Applicability and readiness** | 🎯 HIPAA applicability wizard · 🧭 readiness assessment (121 questions) · ✅ applicability of HIPAA requirements |
-| **Security Rule** | Security risk analysis · ePHI systems and asset inventory · addressable specification decisions · access authorization and reviews · information system activity reviews · facility, workstations and devices · technical safeguards · contingency plan backups and tests · 🚨 security incident log |
-| **Breach notification** | 🛑 breaches of unsecured PHI · breaches under 500: annual HHS report |
-| **Privacy Rule** | 🙋 individual rights requests · accounting of disclosures log · authorizations and disclosure decisions · notice of privacy practices · privacy complaints |
+| **Applicability and readiness** | <img src="docs/icons/target.svg" width="16" height="16" alt=""> HIPAA applicability wizard · <img src="docs/icons/compass.svg" width="16" height="16" alt=""> readiness assessment (121 questions) · <img src="docs/icons/circle-check.svg" width="16" height="16" alt=""> applicability of HIPAA requirements |
+| **Security Rule** | Security risk analysis · ePHI systems and asset inventory · addressable specification decisions · access authorization and reviews · information system activity reviews · facility, workstations and devices · technical safeguards · contingency plan backups and tests · <img src="docs/icons/siren.svg" width="16" height="16" alt=""> security incident log |
+| **Breach notification** | <img src="docs/icons/octagon-x.svg" width="16" height="16" alt=""> breaches of unsecured PHI · breaches under 500: annual HHS report |
+| **Privacy Rule** | <img src="docs/icons/hand.svg" width="16" height="16" alt=""> individual rights requests · accounting of disclosures log · authorizations and disclosure decisions · notice of privacy practices · privacy complaints |
 | **Business associates** | Business associates and agreements |
 | **Officials, policies and workforce** | Security and privacy officials · policies and procedures · training and awareness · workforce sanctions |
-| **Evaluation and improvement** | Evaluations and audits · OCR investigations and compliance reviews · 🔭 HIPAA Rules update watch · remediation plan |
+| **Evaluation and improvement** | Evaluations and audits · OCR investigations and compliance reviews · <img src="docs/icons/telescope.svg" width="16" height="16" alt=""> HIPAA Rules update watch · remediation plan |
 
 - **Applicability wizard:** answer whether you are a health plan, a health care provider, a clearinghouse or a business associate (or both), whether you are a hybrid entity, and whether your business associate agreements predate 19 November 2026. You get:
   - the requirements that apply, and one click marks the others *not applicable*
@@ -1375,12 +1375,12 @@ The **📑 Reports & tools** sub-tab offers:
 
 | Report | Contents | Formats |
 |---|---|---|
-| 📈 Executive summary | One-page overview: score, status mix, families, priorities, compliance categories and top gaps | PDF |
-| 📋 Statement of Applicability | Applicability and justification with implementation status for every control | PDF · Excel · CSV |
-| 📚 Complete control report | Every control with all its fields: requirement, guidance, evidence, notes and action items | PDF · Excel · CSV |
-| 🎯 Gap & remediation report | Applicable controls not yet fully implemented, ordered by priority (P1 Critical first) | PDF · Excel · CSV |
-| ⚠️ Risk register (ISO) | Risks with scores, treatment, owners and linked controls | PDF · CSV |
-| 🧰 Tool reports (ISO) | Each ISMS tool's register | PDF · CSV · Excel (SoA) |
+| <img src="docs/icons/trending-up.svg" width="16" height="16" alt=""> Executive summary | One-page overview: score, status mix, families, priorities, compliance categories and top gaps | PDF |
+| <img src="docs/icons/clipboard-list.svg" width="16" height="16" alt=""> Statement of Applicability | Applicability and justification with implementation status for every control | PDF · Excel · CSV |
+| <img src="docs/icons/library.svg" width="16" height="16" alt=""> Complete control report | Every control with all its fields: requirement, guidance, evidence, notes and action items | PDF · Excel · CSV |
+| <img src="docs/icons/target.svg" width="16" height="16" alt=""> Gap & remediation report | Applicable controls not yet fully implemented, ordered by priority (P1 Critical first) | PDF · Excel · CSV |
+| <img src="docs/icons/triangle-alert.svg" width="16" height="16" alt=""> Risk register (ISO) | Risks with scores, treatment, owners and linked controls | PDF · CSV |
+| <img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> Tool reports (ISO) | Each ISMS tool's register | PDF · CSV · Excel (SoA) |
 
 **PDF** opens a print-ready page with the same SVG icons as the portal; use *Save as PDF* in the print dialog. **Excel** reports are styled and include a summary sheet. In My assessment mode, all reports come from your own data.
 
@@ -1459,12 +1459,12 @@ Compliance score = (fully implemented + ½ × partially implemented) ÷ (all con
 
 | Status | Meaning |
 |---|---|
-| 🟢 Fully implemented | Control is in place and operating |
-| 🟠 Partially implemented | Some elements are in place |
-| 🟣 Planned | Scheduled on the roadmap |
-| 🔴 Not implemented | Gap: nothing in place |
-| ⚪ Not applicable | Excluded (with SoA justification) |
-| 🔵 Not assessed | Not reviewed yet |
+| <img src="docs/icons/status-implemented.svg" width="16" height="16" alt=""> Fully implemented | Control is in place and operating |
+| <img src="docs/icons/status-partial.svg" width="16" height="16" alt=""> Partially implemented | Some elements are in place |
+| <img src="docs/icons/status-planned.svg" width="16" height="16" alt=""> Planned | Scheduled on the roadmap |
+| <img src="docs/icons/status-not-implemented.svg" width="16" height="16" alt=""> Not implemented | Gap: nothing in place |
+| <img src="docs/icons/status-not-applicable.svg" width="16" height="16" alt=""> Not applicable | Excluded (with SoA justification) |
+| <img src="docs/icons/status-not-assessed.svg" width="16" height="16" alt=""> Not assessed | Not reviewed yet |
 
 Imports and restores also recognise common synonyms (*Yes / Partial / No / N/A / Compliant / In progress…*).
 
