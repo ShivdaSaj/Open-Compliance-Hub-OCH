@@ -398,6 +398,21 @@ Once My assessment is on, a **workspace bar** appears under the framework header
 
 Each framework keeps its own separate assessment. You can switch back to the Live portal at any time without losing your data.
 
+### What you can edit in each tab
+
+My assessment works the same way in all 11 frameworks. Every tab and tool below is editable, and every change is saved in your browser as you make it.
+
+| Tab | What you can do in My assessment |
+|---|---|
+| **Dashboard** | Every chart and KPI recalculates from your data; save a score snapshot to the assessment history |
+| **Controls** | Change a status straight from the list, or open a control to edit its status, SoA decision, owner, due date, remarks, justification, evidence, notes and action items (add, tick off, delete). Select several controls to set their status or SoA in one go. Search, filter, expand or collapse families and export CSV |
+| **Tools** | Registers: add, edit, delete and search entries, import and export CSV and raise a corrective action from a row. Questionnaires: answer each question, add notes and apply the answers to control statuses. SoA and applicability workbenches: set applicability, justification and maturity per control. Wizards: answer the questions and apply the result. Template and resource tools open from the same list |
+| **Risks** | Add, edit and delete risks, filter them and use the likelihood × impact heat map |
+| **Reports** | PDF, Excel and CSV reports built from your own data, plus a backup download |
+| **Overview, transition and version tabs** | Open as reference alongside your assessment |
+
+Backup, reset (to the published status, blank, or the live portal) and restore work from the workspace bar on every tab. The whole flow, from starting an assessment to restoring a backup, is tested in a browser across all 11 frameworks.
+
 ---
 
 ## UAE IA tab
