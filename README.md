@@ -1382,7 +1382,7 @@ The **📑 Reports & tools** sub-tab offers:
 | ⚠️ Risk register (ISO) | Risks with scores, treatment, owners and linked controls | PDF · CSV |
 | 🧰 Tool reports (ISO) | Each ISMS tool's register | PDF · CSV · Excel (SoA) |
 
-**PDF** opens a print-ready page; use *Save as PDF* in the print dialog. **Excel** reports are styled and include a summary sheet. In My assessment mode, all reports come from your own data.
+**PDF** opens a print-ready page with the same SVG icons as the portal; use *Save as PDF* in the print dialog. **Excel** reports are styled and include a summary sheet. In My assessment mode, all reports come from your own data.
 
 ![Animated walkthrough: reports and the print-ready executive summary](docs/animations/reports.webp)
 
@@ -1420,7 +1420,9 @@ The whole portal adapts to smaller screens, including the landing page, dashboar
 
 - Text meets the WCAG AA contrast ratio of 4.5 : 1, including the priority chips (P1–P4) and the counts in the scope switch.
 - No text is smaller than 12 px, and links inside text are underlined, not only coloured.
-- Icons are SVG drawings that look the same on every device and take the colour of the text around them. Screen readers skip them, since the label next to each icon already says what it is.
+- Icons are SVG drawings from the open-source [Lucide](https://lucide.dev/) set, used throughout the portal, the framework tools and the print-ready reports. They look the same on every device and take the colour of the text around them, instead of emoji, which each operating system draws differently.
+- Screen readers skip the icons, since the label next to each icon already says what it is. Buttons that show only an icon, such as *Close* or *Delete*, have a spoken name.
+- Dropdown lists show words only, without emoji. Flags, such as those for the UAE and the EU, stay as they are.
 
 **Phones and touch screens**
 
