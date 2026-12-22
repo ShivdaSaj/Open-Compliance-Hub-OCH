@@ -168,7 +168,7 @@ For example, the **Healthcare** tile shows ADHICS and HIPAA plus the six framewo
 
 | Area | Highlights |
 |---|---|
-| **Landing page** | Animated hero (particle network), rotating framework names, animated counters, and a compliance library grouped by discipline, jurisdiction or type, with filters, search and tilt-on-hover cards |
+| **Landing page** | Animated hero with a 3D OCH emblem and a particle network, rotating framework names, animated counters, and a compliance library grouped by discipline, jurisdiction or type, with filters, search and tilt-on-hover cards |
 | **Why OCH** | Live numbers, twelve differentiators, a **Modular by design** explorer by discipline, jurisdiction, type and industry whose tiles open the library grouped or filtered that way, and the five steps of how it works |
 | **My frameworks** | Switch each framework on or off in the library; the counters, framework tabs and typed line follow only the frameworks you keep on. Your choice is saved in your browser |
 | **Template library** | Every framework's templates on one page: discipline › framework › category › template tree, breadcrumbs, and search and filters (jurisdiction, tier, type, availability) across all frameworks, linked both ways with each framework's own template tool |
@@ -197,9 +197,14 @@ For example, the **Healthcare** tile shows ADHICS and HIPAA plus the six framewo
 
 The landing page opens with an animated hero:
 
+- a **3D OCH emblem**: a shield with real depth and a glass front, circled by a glowing orbit ring. It sways gently and, on a computer, tilts towards your mouse pointer. With your device's *reduce motion* setting on, it stays still at an angle.
 - a particle-network background
 - a typewriter line that cycles through the framework names ("Track compliance for ISO/IEC 27001…")
 - animated counters for frameworks, live frameworks, controls tracked and the average score
+
+![The 3D OCH emblem in the landing hero](docs/images/hero-logo.webp)
+
+The emblem is drawn with CSS 3D layers rather than WebGL, so it costs little to run and needs no extra download.
 
 Below the hero, the **Compliance library** lists every framework as a card, grouped so the library stays easy to browse as it grows. Each card shows:
 
@@ -1421,6 +1426,7 @@ The whole portal adapts to smaller screens, including the landing page, dashboar
 - Text meets the WCAG AA contrast ratio of 4.5 : 1, including the priority chips (P1–P4) and the counts in the scope switch.
 - No text is smaller than 12 px, and links inside text are underlined, not only coloured.
 - Icons are SVG drawings from the open-source [Lucide](https://lucide.dev/) set, used throughout the portal, the framework tools and the print-ready reports. They look the same on every device and take the colour of the text around them, instead of emoji, which each operating system draws differently.
+- Larger icons, on framework cards, the framework header, tool and report cards and the *Why OCH* section, sit in a glassy 3D tile tinted with the framework's colour. The tile lifts and tilts slightly when you hover over its card or move to it with the keyboard.
 - Screen readers skip the icons, since the label next to each icon already says what it is. Buttons that show only an icon, such as *Close* or *Delete*, have a spoken name.
 - Dropdown lists show words only, without emoji. Flags, such as those for the UAE and the EU, are custom SVG drawings on the same grid as the icons, so they also look the same everywhere.
 
@@ -1430,7 +1436,8 @@ The whole portal adapts to smaller screens, including the landing page, dashboar
 - On touch screens, the library on/off switches, footer links and breadcrumbs have larger tap areas.
 - On a phone, the framework header is compact, so the sub-tabs and controls appear sooner, and control group titles use the full width of the screen.
 - The framework strip fades at its edges while more frameworks are off-screen. On a desktop, arrow buttons at each end scroll it; on a touch screen, swipe it.
-- Animations respect your device's *reduce motion* setting.
+- Animations respect your device's *reduce motion* setting: the hero emblem and the icon tiles then stay still.
+- The hero emblem is decorative, so screen readers skip it; the page heading already names the hub.
 
 ---
 
