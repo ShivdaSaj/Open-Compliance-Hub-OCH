@@ -61,7 +61,7 @@
 32. [Reports and exports](#reports-and-exports)
 33. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
 34. [Coming-soon frameworks](#coming-soon-frameworks)
-35. [Mobile and responsive design](#mobile-and-responsive-design)
+35. [Accessibility, mobile and responsive design](#accessibility-mobile-and-responsive-design)
 36. [Privacy and security](#privacy-and-security)
 37. [How the score is calculated](#how-the-score-is-calculated)
 38. [Status values](#status-values)
@@ -189,7 +189,7 @@ For example, the **Healthcare** tile shows ADHICS and HIPAA plus the six framewo
 | **HIPAA Tools** | An applicability wizard, readiness assessment of all 121 requirements, applicability with addressable decisions, the security risk analysis and ePHI inventory, safeguards, contingency tests and security incidents, breaches on the 60-day clocks, rights requests on the access, amendment and accounting clocks, business associate agreements, officials, policies, training, evaluations, a HIPAA Rules update watch, a remediation plan, and a 113-template HIPAA library covering all 121 requirements |
 | **UAE IA Tools** | A 121-template UAE IA library in four document tiers (policies, standards and methodologies, procedures and plans, records and registers), covering all 188 UAE IA controls, with a pre-filled Statement of Applicability, gap workbook and evidence register |
 | **Reports** | Executive summary, Statement of Applicability (for ISO 9001: applicability under clause 4.3; for NIST CSF: the Organizational Profile; for GDPR and UAE PDPL: the applicability of their requirements), complete control report, gap and remediation report, and the risk register; as PDF (print), styled Excel or CSV |
-| **Responsive** | Works on desktop, tablet and phone |
+| **Accessible and responsive** | Works on desktop, tablet and phone; keyboard and screen-reader friendly, WCAG AA contrast, 12 px minimum text, touch-sized targets and consistent SVG icons |
 
 ---
 
@@ -1405,9 +1405,30 @@ Frameworks that are not built yet have an animated *Coming soon* page with a sho
 
 ---
 
-## Mobile and responsive design
+## Accessibility, mobile and responsive design
 
-The whole portal adapts to smaller screens, including the landing page, dashboards, explorer, tools and reports.
+The whole portal adapts to smaller screens, including the landing page, dashboards, explorer, tools and reports. It is checked page by page with the [axe-core](https://github.com/dequelabs/axe-core) accessibility engine against WCAG 2 A and AA, at desktop and phone width, and the pages checked report no issues.
+
+**Keyboard and screen readers**
+
+- Every filter in the controls explorer and the search box has a label that screen readers announce, such as *Filter by status*.
+- The framework strip is a labelled navigation that announces the current framework, and the section sub-tabs (Dashboard, Controls, Tools…) say which one is selected.
+- Headings follow in order on every page, so you can move through a page by its headings.
+- Keyboard focus is always visible, and scrollable areas such as wide tables and the *Recently updated* list can be reached and scrolled with the keyboard.
+
+**Reading and contrast**
+
+- Text meets the WCAG AA contrast ratio of 4.5 : 1, including the priority chips (P1–P4) and the counts in the scope switch.
+- No text is smaller than 12 px, and links inside text are underlined, not only coloured.
+- Icons are SVG drawings that look the same on every device and take the colour of the text around them. Screen readers skip them, since the label next to each icon already says what it is.
+
+**Phones and touch screens**
+
+- No page scrolls sideways on a phone. Filters fit the screen, and wide tables scroll inside their own box.
+- On touch screens, the library on/off switches, footer links and breadcrumbs have larger tap areas.
+- On a phone, the framework header is compact, so the sub-tabs and controls appear sooner, and control group titles use the full width of the screen.
+- The framework strip fades at its edges while more frameworks are off-screen. On a desktop, arrow buttons at each end scroll it; on a touch screen, swipe it.
+- Animations respect your device's *reduce motion* setting.
 
 ---
 
@@ -1461,6 +1482,7 @@ Imports and restores also recognise common synonyms (*Yes / Partial / No / N/A /
 - **SOC 2:** the criterion statements of the [2017 Trust Services Criteria (with Revised Points of Focus – 2022)](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022) are © AICPA and are quoted with attribution so they can be assessed; points of focus are listed by title only. The criteria structure and point-of-focus titles were checked against the open data of [CISO Assistant](https://github.com/intuitem/ciso-assistant-community) and [OpenGRC](https://github.com/LeeMangold/OpenGRC). The system description tool follows the [2018 Description Criteria (DC 200)](https://www.aicpa-cima.com/resources/download/get-description-criteria-for-your-organizations-soc-2-r-report); see the [AICPA SOC 2 page](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2) and the [proposed 2027 criteria](https://www.aicpa-cima.com/resources/download/aicpa-exposure-drafts-proposed-2027-soc-2-trust-services-criteria-and-description-criteria). SOC 2® is a registered trademark of the AICPA. The guidance, questions, attributes, ISO, CSF and GDPR links, SOC 2 Tools and the SOC 2 template library are original. This portal is not affiliated with the AICPA.
 - **HIPAA:** the regulation text is from [45 CFR Part 160](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-160) and [Part 164](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164) on eCFR and from the [2026 Privacy Rule (91 FR 74848)](https://www.federalregister.gov/documents/2026/11/19/2026-23429/hipaa-privacy-rule-changes-to-support-coordinated-care-and-individual-engagement-and-reduce), US government works in the public domain. The rule-change tags follow the [Security Rule proposals (90 FR 898)](https://www.federalregister.gov/documents/2025/01/06/2024-30983/hipaa-security-rule-to-strengthen-the-cybersecurity-of-electronic-protected-health-information) and the [2024 reproductive health care rule](https://www.federalregister.gov/documents/2024/04/26/2024-08503/hipaa-privacy-rule-to-support-reproductive-health-care-privacy) as limited by *Purl v. HHS* (N.D. Tex. 2025); see also [NIST SP 800-66r2](https://csrc.nist.gov/pubs/sp/800/66/r2/final) and the [HHS HIPAA pages](https://www.hhs.gov/hipaa). The guidance, questions, attributes, ISO, CSF and GDPR links, HIPAA Tools and the HIPAA template library are original. This portal is not affiliated with HHS.
 - **Charts:** [Chart.js](https://www.chartjs.org/) (MIT).
+- **Icons:** [Lucide](https://lucide.dev/) (ISC).
 **ISO copyright:** ISO/IEC 27001, ISO/IEC 27002, ISO 9001 and ISO/IEC 42001 are copyrighted by ISO and IEC. This portal contains only control identifiers, titles and paraphrased descriptions, never the normative text of the standards. Buy the official standards from [iso.org](https://www.iso.org/standard/27001) or your national standards body.
 
 ---
