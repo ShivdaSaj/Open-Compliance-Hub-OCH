@@ -168,7 +168,7 @@ For example, the **Healthcare** tile shows ADHICS and HIPAA plus the six framewo
 
 | Area | Highlights |
 |---|---|
-| **Landing page** | Animated hero with a 3D OCH emblem and a particle network, rotating framework names, animated stat cards, and a compliance library grouped by discipline, jurisdiction or type, with filters, search and tilt-on-hover cards |
+| **Landing page** | Animated hero with a 3D OCH emblem on a paper-texture background, night and day modes, rotating framework names, animated stat cards, and a compliance library grouped by discipline, jurisdiction or type, with filters, search and tilt-on-hover cards |
 | **Why OCH** | Live numbers, twelve differentiators, a **Modular by design** explorer by discipline, jurisdiction, type and industry whose tiles open the library grouped or filtered that way, and the five steps of how it works |
 | **My frameworks** | Switch each framework on or off in the library; the counters, framework tabs and typed line follow only the frameworks you keep on. Your choice is saved in your browser |
 | **Template library** | Every framework's templates on one page: discipline › framework › category › template tree, breadcrumbs, and search and filters (jurisdiction, tier, type, availability) across all frameworks, linked both ways with each framework's own template tool |
@@ -197,8 +197,7 @@ For example, the **Healthcare** tile shows ADHICS and HIPAA plus the six framewo
 
 The landing page opens with an animated hero:
 
-- a **3D OCH emblem**: a shield with real depth and a glass front, circled by a glowing orbit ring. It sways gently and, on a computer, tilts towards your mouse pointer. With your device's *reduce motion* setting on, it stays still at an angle.
-- a particle-network background
+- a **3D OCH emblem**: a terracotta shield with real depth and a glass front, circled by a glowing orbit ring. It sways gently and, on a computer, tilts towards your mouse pointer. With your device's *reduce motion* setting on, it stays still at an angle.
 - a typewriter line that cycles through the framework names ("Track compliance for ISO/IEC 27001…")
 - four stat cards: regulations and standards, live dashboards, controls tracked and average compliance. Each card has its own colour and icon, a count that animates up, a short line of context (such as how many frameworks are live, or the average controls per framework) and a progress bar for the live share and the average score. On a computer, a soft spotlight follows your pointer across the card and the card lifts slightly.
 
@@ -208,7 +207,26 @@ The emblem is drawn with CSS 3D layers rather than WebGL, so it costs little to 
 
 ![The four stat cards under the landing hero](docs/images/landing-stats.webp)
 
-The hero's glow and particles fade into the page, and each landing section heading has a short gradient accent.
+Each landing section heading has a short accent bar in the spot colour.
+
+### Paper background, night and day modes
+
+Every page sits on a **paper background**: a full-page WebGL drawing of a scanned sheet of printed stock, with fibre grain, a softly crumpled surface under a slanted light, fold lines, a fine 45° halftone dot print and a soft edge vignette. The sheet drifts slightly as you scroll. On a computer, a trail of halftone dots lights up behind your mouse pointer, and a click sends a ring of dots outward.
+
+The background redraws only when something changes (scrolling, resizing, switching mode, moving the pointer), so it does not run in the background while you read. With your device's *reduce motion* setting on, the sheet stays still and the pointer trail and rings are off. Touch screens get no pointer trail, and a browser without WebGL shows a plain dot texture instead.
+
+The colours are monochrome with one warm spot colour:
+
+| Mode | Paper | Cards | Text | Spot colour |
+|---|---|---|---|---|
+| **Night** (default) | charcoal `#1e1e1e` | `#262626` | warm white `#f7f7f7` | terracotta `#e06a4a` |
+| **Day** | light grey `#d6d6d5` | warm white `#fdfcfb` | charcoal `#1e1e1e` | deep terracotta `#a33318` |
+
+Buttons, links, the hub title and the 3D emblem use the spot colour. Framework colours, the status colours and the stat-card colours stay as they are.
+
+Switch between night and day with the **sun/moon button** at the right of the header (beside the menu button on a phone). Night shows the sun, day shows the moon, and the icons turn as they swap. In browsers that support it, the new mode spreads out in a circle from the button. Your choice is remembered in your browser and applied before the page appears, so there is no flash of the other mode. Charts redraw in the new mode's colours.
+
+![The hub in night mode (left half) and day mode (right half)](docs/images/night-day.webp)
 
 ### Menu
 
@@ -1449,7 +1467,9 @@ The whole portal adapts to smaller screens, including the landing page, dashboar
 - On a phone, the framework header is compact, so the sub-tabs and controls appear sooner, and control group titles use the full width of the screen.
 - Each header link marks the page you are on for screen readers, and the phone menu button says whether the menu is open.
 - The framework strip fades at its edges while more frameworks are off-screen. On a desktop, arrow buttons at each end scroll it; on a touch screen, swipe it.
-- Animations respect your device's *reduce motion* setting: the hero emblem and the icon tiles then stay still.
+- Animations respect your device's *reduce motion* setting: the hero emblem, the icon tiles and the paper background then stay still, and the mode switch changes colours without the circular reveal.
+- Text, links and status pills keep a contrast of at least 4.5:1 in both night and day mode, checked with axe-core on every main page.
+- The mode switch is a labelled button ("Switch to day mode" or "Switch to night mode") that works with the keyboard.
 - The hero emblem is decorative, so screen readers skip it; the page heading already names the hub.
 
 ---
