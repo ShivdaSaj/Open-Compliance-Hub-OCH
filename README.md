@@ -69,7 +69,7 @@
 40. [Licence](#licence)
 41. [Disclaimer](#disclaimer)
 
-> The short looping animations in this README show how to use each feature, with a caption for every step. They use **demo data** (a fictional "Demo Organisation LLC") and do not show any real organisation's compliance posture.
+> The short looping animations in this README show how to use each feature, with a caption for every step. They are recorded on the current portal in night mode. Dashboards are shown in My assessment with **example data** for a fictional "Example Organisation", so they do not show any real organisation's compliance posture.
 
 ---
 
@@ -427,7 +427,7 @@ The dashboard includes:
 - **Programme health:** implementation rate, fully implemented, documentation and evidence coverage, action items closed, SoA applicable
 - **Compliance categories:** a ring per category (risk management, security operation, architecture design, access control, disaster recovery, communications)
 
-![Animated walkthrough: UAE IA live dashboard](docs/animations/dashboard.webp)
+![Animated walkthrough: the UAE IA dashboard with an example assessment, its scope switch, programme health, compliance categories and status by family](docs/animations/dashboard.webp)
 
 It also has these charts:
 
@@ -452,7 +452,7 @@ The explorer is a tree: family → category → control. Expand a control to see
 
 Search and filter by family and status from the toolbar. The other filters (priority, compliance category, applicability, SoA and each framework's own attributes) sit under **More filters**; the button shows how many of them are active, and they stay applied when the group is folded away. Use **Expand all** and **Collapse all**, or export the filtered list to CSV.
 
-![Animated walkthrough: searching and opening controls](docs/animations/explorer.webp)
+![Animated walkthrough: the controls explorer, searching and opening a control, and filtering by status and priority with More filters](docs/animations/explorer.webp)
 
 ### Reports & tools
 
@@ -466,7 +466,7 @@ Use **Open full screen** to work in V1.0 on its own page, or **Clear my local da
 
 V1.0 has its own compliance overview (overall score and a ring per compliance category), status radar, quick stats by priority (P1–P4), applicability and priority status, report exports (PDF and Excel), backup and restore, and the family → control list. The animation shows V1.0 full screen after restoring a backup exported from My assessment:
 
-![Animated walkthrough: V1.0 Original and restoring a backup](docs/animations/v1.webp)
+![Animated walkthrough: V1.0 Original and restoring a My assessment backup into it](docs/animations/v1.webp)
 
 ---
 
@@ -1024,7 +1024,7 @@ The full catalogue is in **[docs/nistcsf-template-library.md](docs/nistcsf-templ
 
 The **<img src="docs/icons/flag-eu.svg" width="16" height="16" alt=""> GDPR** tab covers the **General Data Protection Regulation**, Regulation (EU) 2016/679. It has applied since 25 May 2018 to organisations established in the EU and to organisations elsewhere that offer goods or services to people in the EU or monitor their behaviour there.
 
-![Animated walkthrough: the GDPR dashboard and attributes, a requirement with the text of the article and the official-text link, the data subject request register with its one-month deadline, the breach register with its 72-hour deadline and the GDPR template library](docs/animations/gdpr.webp)
+![Animated walkthrough: the GDPR dashboard and attributes, a requirement with the text of the article and the official-text link, the breach register with its 72-hour deadline counting down and the GDPR template library](docs/animations/gdpr.webp)
 
 - **60 requirements** that an organisation can be assessed against, in 16 sections and 6 chapters. Articles that address Member States, supervisory authorities or the EDPB are explained in the overview instead. Where one article holds separate duties, it is split, so each Art. 5(1) principle and Art. 28(1), (2) and (3) is its own requirement:
 
@@ -1097,7 +1097,7 @@ The full catalogue is in **[docs/gdpr-template-library.md](docs/gdpr-template-li
 
 The **<img src="docs/icons/lock-keyhole.svg" width="16" height="16" alt=""> UAE PDPL** tab covers the UAE **Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data**. It has been in force since 2 January 2022 and applies to processing of personal data of people who live or have a place of business in the UAE, and to controllers and processors in the UAE. It does not apply where another law already governs the data, such as government data, health and banking data under their own laws, and free zones with their own data protection law (DIFC, ADGM).
 
-![Animated walkthrough: the UAE PDPL dashboard and attributes, a requirement with the text of the article and its points to check, the rights request register with its 30-day internal target, the breach register with its 72-hour internal target and the UAE PDPL template library](docs/animations/uaepdpl.webp)
+![Animated walkthrough: the UAE PDPL dashboard and attributes, a requirement with the text of the article and its points to check, the rights request register with its 30-day internal target counting down and the UAE PDPL template library](docs/animations/uaepdpl.webp)
 
 - **65 requirements** that an organisation can be assessed against, in 14 sections and 7 areas. Articles that only define terms, give powers to the Cabinet or bring the law into force are explained in the overview instead. Where one article holds separate duties, it is split, so each Art. 5 control and each processor duty in Art. 8 is its own requirement:
 
@@ -1173,7 +1173,7 @@ The full catalogue is in **[docs/uaepdpl-template-library.md](docs/uaepdpl-templ
 
 The **<img src="docs/icons/hospital.svg" width="16" height="16" alt=""> ADHICS** tab covers the **Abu Dhabi Healthcare Information and Cyber Security Standard, version 2** (DOH/SD/ICSO/ADHICS/V2/2024), issued by the Department of Health – Abu Dhabi (DoH) under its AAMEN programme and in effect since August 2024. It applies to healthcare entities licensed by DoH and to the service providers that support them.
 
-![Animated walkthrough: the ADHICS dashboard and control attributes, a control with the DoH control demands and its checklist, the incident register on the DoH Incident Notification Matrix, the data breach register on the 72-hour clock and the ADHICS template library](docs/animations/adhics.webp)
+![Animated walkthrough: the ADHICS dashboard and control attributes, a control with the DoH control demands and its checklist, the incident register with its DoH notification deadline and the ADHICS template library](docs/animations/adhics.webp)
 
 - **147 items** in 12 domains: the 16 governance requirements of **Section A** (programme, roles, risk, classification, control categories, compliance and audit) and the **131 controls** of **Section B**, with their **585 control demands**:
 
@@ -1333,7 +1333,7 @@ The full catalogue is in **[docs/soc2-template-library.md](docs/soc2-template-li
 
 The **<img src="docs/icons/stethoscope.svg" width="16" height="16" alt=""> HIPAA** tab covers the **HIPAA Privacy, Security and Breach Notification Rules** (45 CFR Parts 160 and 164), the US rules for protected health information (PHI) that apply to health plans, health care clearinghouses, health care providers that bill electronically, and their business associates. They are enforced by the HHS Office for Civil Rights (OCR).
 
-![Animated walkthrough: the HIPAA dashboard and requirement attributes, a requirement with its 45 CFR text and the 2026 Privacy Rule changes, the applicability wizard, breaches on the 60-day clock, rights requests on their clocks and the HIPAA template library](docs/animations/hipaa.webp)
+![Animated walkthrough: the HIPAA dashboard and requirement attributes, a requirement with its 45 CFR text and the 2026 Privacy Rule changes, the applicability wizard, the breach register on the 60-day clock and the HIPAA template library](docs/animations/hipaa.webp)
 
 - **121 requirements** under 46 standards in 11 groups:
 
@@ -1434,7 +1434,7 @@ The **<img src="docs/icons/files.svg" width="16" height="16" alt=""> Reports & t
 
 **PDF** opens a print-ready page with the same SVG icons as the portal; use *Save as PDF* in the print dialog. **Excel** reports are styled and include a summary sheet. In My assessment mode, all reports come from your own data.
 
-![Animated walkthrough: reports and the print-ready executive summary](docs/animations/reports.webp)
+![Animated walkthrough: the Reports & tools tab and the print-ready executive summary](docs/animations/reports.webp)
 
 ---
 
