@@ -450,7 +450,7 @@ The explorer is a tree: family → category → control. Expand a control to see
 - **expected evidence**
 - priority, compliance category, applicability and current status
 
-Filter by family, status, priority, compliance category, applicability and SoA. Use **Expand all** and **Collapse all**, or export the filtered list to CSV.
+Search and filter by family and status from the toolbar. The other filters (priority, compliance category, applicability, SoA and each framework's own attributes) sit under **More filters**; the button shows how many of them are active, and they stay applied when the group is folded away. Use **Expand all** and **Collapse all**, or export the filtered list to CSV.
 
 ![Animated walkthrough: searching and opening controls](docs/animations/explorer.webp)
 
@@ -1457,18 +1457,22 @@ Frameworks that are not built yet have an animated *Coming soon* page with a sho
 
 ## Accessibility, mobile and responsive design
 
-The whole portal adapts to smaller screens, including the landing page, dashboards, explorer, tools and reports. It is checked page by page with the [axe-core](https://github.com/dequelabs/axe-core) accessibility engine against WCAG 2 A and AA, at desktop and phone width, and the pages checked report no issues.
+The whole portal adapts to smaller screens, including the landing page, dashboards, explorer, tools and reports. It is checked page by page with the [axe-core](https://github.com/dequelabs/axe-core) accessibility engine against WCAG 2.2 A and AA. The check covers 15 page types, from the landing page to a print-ready report, in night and day mode, at desktop and phone width, in both the Live portal and My assessment, and the pages checked report no issues.
 
 **Keyboard and screen readers**
 
 - Every filter in the controls explorer and the search box has a label that screen readers announce, such as *Filter by status*.
 - The framework strip is a labelled navigation that announces the current framework, and the section sub-tabs (Dashboard, Controls, Tools…) say which one is selected.
 - Headings follow in order on every page, so you can move through a page by its headings.
-- Keyboard focus is always visible, and scrollable areas such as wide tables and the *Recently updated* list can be reached and scrolled with the keyboard.
+- Keyboard focus is always visible: every button, link, search box and filter shows a 2 px ring in the spot colour of the current mode.
+- Scrollable areas, such as the controls, risk, register, SoA and transition tables and the dashboard lists, can be reached and scrolled with the keyboard, and screen readers announce each one by name.
+- Every dropdown has a spoken name, including the register and risk filters and the dropdowns on each SoA row (for example *Maturity: A.5.1*). Action columns have a hidden *Actions* header.
+- Messages, such as *Saved locally*, are announced by screen readers as they appear.
 
 **Reading and contrast**
 
-- Text meets the WCAG AA contrast ratio of 4.5 : 1, including the priority chips (P1–P4) and the counts in the scope switch.
+- Text meets the WCAG AA contrast ratio of 4.5 : 1, including the priority chips (P1–P4), the counts in the scope switch and the status and risk-level pills in the print-ready reports.
+- A tool's header keeps its title and description at full width; the requirement references it covers wrap on a line of their own underneath.
 - No text is smaller than 12 px, and links inside text are underlined, not only coloured.
 - Icons are SVG drawings from the open-source [Lucide](https://lucide.dev/) set, used throughout the portal, the framework tools and the print-ready reports. They look the same on every device and take the colour of the text around them, instead of emoji, which each operating system draws differently.
 - Larger icons, on framework cards, the framework header, tool and report cards and the *Why OCH* section, sit in a glassy 3D tile tinted with the framework's colour. The tile lifts and tilts slightly when you hover over its card or move to it with the keyboard.
@@ -1478,10 +1482,11 @@ The whole portal adapts to smaller screens, including the landing page, dashboar
 **Phones and touch screens**
 
 - No page scrolls sideways on a phone. Filters fit the screen, and wide tables scroll inside their own box.
-- On touch screens, the library on/off switches, footer links and breadcrumbs have larger tap areas.
-- On a phone, the framework header is compact, so the sub-tabs and controls appear sooner, and control group titles use the full width of the screen.
+- On touch screens, the library on/off switches, footer links, breadcrumbs and the *All* checkbox in the controls list have larger tap areas.
+- On a phone, the framework header is compact, so the sub-tabs appear on the first screen, even in My assessment: the breadcrumbs fit on one line, the icon sits beside the title, the mode switch shares a row with the live-updates dot, and Backup, Restore and Reset sit side by side. Control group titles use the full width of the screen, and the controls toolbar sets its fields two to a row.
+- On a phone, messages appear just below the header, so they never cover the section tabs or block a tap.
 - Each header link marks the page you are on for screen readers, and the phone menu button says whether the menu is open.
-- The framework strip fades at its edges while more frameworks are off-screen. On a desktop, arrow buttons at each end scroll it; on a touch screen, swipe it.
+- The framework strip fades at its edges while more frameworks are off-screen. On a desktop, arrow buttons at each end scroll it; on a touch screen, swipe it. On a phone, the framework you are on lines up at the start of the strip, so no chip is cut in half.
 - Animations respect your device's *reduce motion* setting: the hero emblem, the icon tiles and the paper background then stay still, and the mode switch changes colours without the circular reveal.
 - Text, links and status pills keep a contrast of at least 4.5:1 in both night and day mode, checked with axe-core on every main page.
 - The mode switch is a labelled button ("Switch to day mode" or "Switch to night mode") that works with the keyboard.
