@@ -1,6 +1,8 @@
 <div align="center">
 
-# <img src="docs/icons/shield.svg" width="28" height="28" alt=""> Open Compliance Hub (OCH)
+<img src="docs/images/och-logo.webp" width="240" alt="The animated 3D OCH emblem from the live portal">
+
+# Open Compliance Hub (OCH)
 
 **Open-Source Compliance Toolkit**
 
