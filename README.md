@@ -100,7 +100,7 @@ Eleven frameworks are fully built today:
 | <img src="docs/icons/circle-check.svg" width="16" height="16" alt=""> **SOC 2** | **61** AICPA Trust Services Criteria (2017, with the revised points of focus of 2022): the common criteria CC1–CC9 (Security) and the criteria for Availability, Confidentiality, Processing Integrity and Privacy, each with the criterion statement, **325** points of focus to consider, the COSO component and principle, a scoping wizard for the categories and the report type (Type 1 or Type 2), links to ISO 27001, NIST CSF and the GDPR, and a full **SOC 2 Tools** suite |
 | <img src="docs/icons/stethoscope.svg" width="16" height="16" alt=""> **HIPAA** | **121** requirements of the HIPAA Privacy, Security and Breach Notification Rules (45 CFR Parts 160 and 164) under 46 standards, with the regulation text, the **2026 Privacy Rule** changes that apply from 19 July 2027, required and addressable Security Rule specifications, who each requirement applies to, an applicability wizard for covered entities and business associates, links to ISO 27001, NIST CSF and the GDPR, and a full **HIPAA Tools** suite |
 
-New frameworks appear in the library with a **Soon** badge until their content is published.
+All 11 frameworks above are live. A framework added later shows a **Soon** badge in the library until its content is published.
 
 ---
 
@@ -1453,7 +1453,7 @@ The **<img src="docs/icons/files.svg" width="16" height="16" alt=""> Reports & t
 
 ## Coming-soon frameworks
 
-Frameworks that are not built yet have an animated *Coming soon* page with a short description. They also appear in the library with a **Soon** badge.
+All 11 frameworks in the library are live today, so none currently shows as coming soon. When a new framework is added to the library before its content is ready, it gets an animated *Coming soon* page with a short description and a **Soon** badge in the library. It switches to **Live** once its content is published.
 
 ---
 
