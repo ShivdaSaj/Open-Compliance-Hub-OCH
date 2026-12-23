@@ -160,7 +160,7 @@ For example, the **Healthcare** tile shows ADHICS and HIPAA plus the six framewo
 1. **Open the portal** and pick a framework from the [compliance library](#landing-page-and-compliance-library), or use the tabs at the top.
 2. **Explore the live dashboard** and the [controls explorer](#controls-explorer) to see the published compliance posture.
 3. **Switch to <img src="docs/icons/pencil.svg" width="16" height="16" alt=""> My assessment** to record your own organisation's status. Your data stays [in your browser only](#two-modes-live-portal-and-my-assessment).
-4. **Update controls**, add [risks](#risk-register) and work through the [ISMS Tools](#isms-tools-iso-27001) (ISO 27001) or the [PCI DSS Tools](#pci-dss-tools).
+4. **Update controls**, add [risks](#risk-register) and work through the framework's own **Tools** tab, such as the [ISMS Tools](#isms-tools-iso-27001) for ISO 27001 or the [PCI DSS Tools](#pci-dss-tools).
 5. **Save snapshots** to track progress, then export [reports](#reports-and-exports) as PDF, Excel or CSV.
 6. **Back up** your assessment as `.json` and [restore it](#backup-and-restore-of-your-assessment) any time, on any browser.
 
@@ -178,7 +178,7 @@ For example, the **Healthcare** tile shows ADHICS and HIPAA plus the six framewo
 | **Live dashboards** | Compliance gauge, KPI tiles, programme health, status, family, priority, maturity radar, applicability, SoA, heatmap, priority gaps and recent changes. Updates arrive in real time over Server-Sent Events |
 | **Controls explorer** | Family → category → control tree with full-text search and filters for family, status, priority, compliance category, applicability, SoA, ISO 27002 attributes, PCI DSS attributes (v4.0 status, goal, applies to, SAQ A) ISO 9001 attributes (PDCA phase, quality principles, documented information) and ISO 42001 attributes (AI life-cycle stage, AI objectives, NIST AI RMF function, AI role) NIST CSF attributes (change from CSF 1.1, risk party, ISO 27001 theme) GDPR attributes (applies to, Art. 5 principles, documentation, fine tier) UAE PDPL attributes (role, Art. 5 controls, documentation, comparison with the GDPR, Executive Regulations) ADHICS attributes (control category, control type, healthcare specifics, Service Provider, standard reference) SOC 2 attributes (trust services category, COSO component and principle, control type, 2022 points of focus) and HIPAA attributes (rule, standard or required/addressable specification, applies to, documentation, 2025–2027 rulemaking); CSV export |
 | **My assessment** | Your own assessment, saved in your browser only. Edit status, SoA, evidence, owners, notes and action items; save score snapshots; back up and restore as `.json` |
-| **Risk register** | Likelihood × impact register with a 5 × 5 heatmap, treatment, owner, due date and linked controls (ISO 27001) |
+| **Risk register** | Likelihood × impact register with a 5 × 5 heatmap, treatment, owner, due date and linked controls, in every framework except UAE IA |
 | **ISMS Tools** | Gap assessment, SoA workbench, asset inventory, policies and procedures, evidence register, internal audit, corrective actions, management review, KPIs, and a 482-template ISMS library in four document tiers, each template mapped to clauses and Annex A |
 | **PCI DSS Tools** | SAQ eligibility wizard, readiness checklist, requirement responses (In Place / CCW / N/A / Not Tested / Not in Place), CDE scope, account data discovery, targeted risk analyses, testing schedule, scripts, keys, third parties, policies, evidence requests, compensating controls, remediation, AOC milestones, official resources, and a 112-template PCI DSS library in four document tiers, covering all 280 requirements |
 | **QMS Tools** | Gap assessment of all 65 ISO 9001 requirements, clause 4.3 applicability, context, interested parties, processes, objectives, changes, competence, calibration, documented information, suppliers, design, nonconforming outputs, customer feedback, KPIs, internal audit, management review, corrective action and improvement, and a 111-template ISO 9001 library covering all 65 requirements |
@@ -232,7 +232,7 @@ Switch between night and day with the **sun/moon button** at the right of the he
 
 ### Menu
 
-The header menu shows an icon beside each link and highlights the page you are on with a gradient underline. Once you scroll, the header turns more solid and shows a thin glow line along its bottom edge.
+The header menu shows an icon beside each link and highlights the page you are on with a tinted pill and, on wider screens, a gradient underline. Once you scroll, the header turns more solid and shows a thin glow line along its bottom edge.
 
 On a phone, the menu button opens a panel with a large row for each link, each with an icon and an arrow. The button turns into a close (X) button while the panel is open. The panel closes when you choose a link, tap outside it or press Escape, and keyboard focus moves into it when it opens.
 
@@ -293,7 +293,7 @@ When you switch a framework off:
   - **Controls tracked**: the controls of those frameworks
   - **Average compliance**: the average score of the live frameworks switched on
 - the framework disappears from the tab bar at the top, and from the typed line in the hero
-- a note under the counters, such as *"Showing your 5 of 8 frameworks · 3 switched off"*, has a **Switch all on** link to undo everything
+- a note under the counters, such as *"Showing your 9 of 11 frameworks · 2 switched off in the library below"*, has a **Switch all on** link to undo everything
 
 Pick **My frameworks** or **Switched off** in the status filter to see each group. Your selection is saved in your browser only, stays after a reload, and does not change what anyone else sees.
 
@@ -435,6 +435,7 @@ It also has these charts:
 
 - status distribution (doughnut)
 - controls by family (stacked by status)
+- priority progress (fully implemented out of the total for each priority)
 - by priority (P1 Critical → P4 Low)
 - family maturity radar
 - Management vs Technical
@@ -466,7 +467,7 @@ The original *UAE IAR self-assessment dashboard* (V1.0) is kept **unchanged** in
 
 Use **Open full screen** to work in V1.0 on its own page, or **Clear my local data** to start over.
 
-V1.0 has its own compliance overview (overall score and a ring per compliance category), status radar, quick stats by priority (P1–P4), applicability and priority status, report exports (PDF and Excel), backup and restore, and the family → control list. The animation shows V1.0 full screen after restoring a backup exported from My assessment:
+V1.0 has its own compliance overview (overall score and a ring per compliance category), status radar, quick stats by priority (P1–P4), applicability and priority status, report exports (PDF and Excel), backup and restore, and the family → control list. The animation shows V1.0 in its tab, restoring a backup exported from My assessment:
 
 ![Animated walkthrough: V1.0 Original and restoring a My assessment backup into it](docs/animations/v1.webp)
 
@@ -763,7 +764,6 @@ The **<img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""
 | **Validate & report** | <img src="docs/icons/paperclip.svg" width="16" height="16" alt=""> Evidence requests | A "provided by client" list, like the evidence portal of a QSA engagement: evidence, testing method, owner, due date and acceptance |
 | **Validate & report** | <img src="docs/icons/brick-wall.svg" width="16" height="16" alt=""> Compensating controls worksheet · <img src="docs/icons/wrench.svg" width="16" height="16" alt=""> Remediation tracker · <img src="docs/icons/flag.svg" width="16" height="16" alt=""> Validation milestones & AOC | Everything you need to reach a signed Attestation of Compliance |
 | **Resources & templates** | <img src="docs/icons/globe.svg" width="16" height="16" alt=""> Official resources & online tools | Links to the PCI SSC document library, SAQs, FAQs and the QSA, ASV and P2PE lists. It also gives examples of readiness checklists, data-discovery software and QSA audit portals |
-
 | **Resources & templates** | <img src="docs/icons/package.svg" width="16" height="16" alt=""> PCI DSS template library | 112 ready-to-adapt policies, standards, procedures, plans, registers and forms, organised by requirement and mapped to all 280 PCI DSS v4.0.1 requirements |
 
 Every register supports add, edit, delete, search, CSV import and export, and a PDF report.
@@ -1431,8 +1431,8 @@ The **<img src="docs/icons/files.svg" width="16" height="16" alt=""> Reports & t
 | <img src="docs/icons/clipboard-list.svg" width="16" height="16" alt=""> Statement of Applicability | Applicability and justification with implementation status for every control | PDF · Excel · CSV |
 | <img src="docs/icons/library.svg" width="16" height="16" alt=""> Complete control report | Every control with all its fields: requirement, guidance, evidence, notes and action items | PDF · Excel · CSV |
 | <img src="docs/icons/target.svg" width="16" height="16" alt=""> Gap & remediation report | Applicable controls not yet fully implemented, ordered by priority (P1 Critical first) | PDF · Excel · CSV |
-| <img src="docs/icons/triangle-alert.svg" width="16" height="16" alt=""> Risk register (ISO) | Risks with scores, treatment, owners and linked controls | PDF · CSV |
-| <img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> Tool reports (ISO) | Each ISMS tool's register | PDF · CSV · Excel (SoA) |
+| <img src="docs/icons/triangle-alert.svg" width="16" height="16" alt=""> Risk register | Risks with scores, treatment, owners and linked controls (every framework with a Risks tab) | PDF · CSV |
+| <img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> Tool reports | Each register, questionnaire and workbench, from the framework's own Tools tab | PDF · CSV · Excel (SoA and applicability workbenches) |
 
 **PDF** opens a print-ready page with the same SVG icons as the portal; use *Save as PDF* in the print dialog. **Excel** reports are styled and include a summary sheet. In My assessment mode, all reports come from your own data.
 
@@ -1442,7 +1442,7 @@ The **<img src="docs/icons/files.svg" width="16" height="16" alt=""> Reports & t
 
 ## Backup and restore of your assessment
 
-- **<img src="docs/icons/save.svg" width="16" height="16" alt=""> Backup:** downloads your assessment for the current framework as `.json`. The file includes control statuses, SoA decisions, notes, evidence, action items, risks, score history and ISMS tool data.
+- **<img src="docs/icons/save.svg" width="16" height="16" alt=""> Backup:** downloads your assessment for the current framework as `.json`. The file includes control statuses, SoA decisions, notes, evidence, action items, risks, score history and the data of every tool in the framework's Tools tab.
 - **<img src="docs/icons/folder-open.svg" width="16" height="16" alt=""> Restore:** loads a backup file. It replaces the assessment currently in your browser.
 - **↺ Reset:** clears your local assessment for that framework.
 - **V1.0 compatible:** UAE IA backups use the same format as the original UAE IAR dashboard, so backups move freely between the two.
@@ -1499,7 +1499,7 @@ The whole portal adapts to smaller screens, including the landing page, dashboar
 ## Privacy and security
 
 - **My assessment never leaves your browser.** There is no account to create, and nothing you enter is uploaded. Reports built from your data are generated in your browser.
-- **Published notes stay private by default.** Entity and auditor notes, evidence links, owners and ISMS tool records in the published data are not shown publicly unless the portal chooses to publish them.
+- **Published notes stay private by default.** Entity and auditor notes, evidence links, owners and tool records in the published data are not shown publicly unless the portal chooses to publish them.
 - **Imported pages are sandboxed.** The original V1.0 page runs in a sandbox with a strict Content-Security-Policy. It cannot read the portal's cookies or call its API, and only trusted script hosts are allowed.
 - **Your framework selection is local too.** Frameworks you switch off in the library are remembered in your browser only.
 - **No third-party tracking scripts.**
