@@ -232,7 +232,7 @@ Switch between night and day with the **sun/moon button** at the right of the he
 
 ### Menu
 
-The header menu shows an icon beside each link and highlights the page you are on with a tinted pill and, on wider screens, a gradient underline. Once you scroll, the header turns more solid and shows a thin glow line along its bottom edge.
+The header menu shows an icon beside each link and highlights the page you are on with a tinted pill and, on wider screens, a gradient underline. Once you scroll, the header turns more solid and shows a thin glow line along its bottom edge. On phones and short landscape screens, it slides away while you scroll down and returns when you scroll up.
 
 On a phone, the menu button opens a panel with a large row for each link, each with an icon and an arrow. The button turns into a close (X) button while the panel is open. The panel closes when you choose a link, tap outside it or press Escape, and keyboard focus moves into it when it opens.
 
@@ -1434,7 +1434,7 @@ The **<img src="docs/icons/files.svg" width="16" height="16" alt=""> Reports & t
 | <img src="docs/icons/triangle-alert.svg" width="16" height="16" alt=""> Risk register | Risks with scores, treatment, owners and linked controls (every framework with a Risks tab) | PDF · CSV |
 | <img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> Tool reports | Each register, questionnaire and workbench, from the framework's own Tools tab | PDF · CSV · Excel (SoA and applicability workbenches) |
 
-**PDF** opens a print-ready page with the same SVG icons as the portal; use *Save as PDF* in the print dialog. **Excel** reports are styled and include a summary sheet. In My assessment mode, all reports come from your own data.
+**PDF** opens a print-ready page with the same SVG icons as the portal; use *Save as PDF* in the print dialog. On a phone, the page switches to a single column you can read on screen, with tables that scroll sideways. **Excel** reports are styled and include a summary sheet. In My assessment mode, all reports come from your own data.
 
 ![Animated walkthrough: the Reports & tools tab and the print-ready executive summary](docs/animations/reports.webp)
 
@@ -1484,9 +1484,14 @@ The whole portal adapts to smaller screens, including the landing page, dashboar
 **Phones and touch screens**
 
 - No page scrolls sideways on a phone. Filters fit the screen, and wide tables scroll inside their own box.
-- On touch screens, the library on/off switches, footer links, breadcrumbs and the *All* checkbox in the controls list have larger tap areas.
+- On touch screens, everything you tap is at least 44 px tall: the framework chips, section tabs, mode switch, scope and filter chips, buttons, the template tree, search boxes, dropdowns and fields, breadcrumbs and footer links. The library on/off switches and the control IDs that link to a control keep their compact look, with a larger tap area around them. Checkboxes and radio buttons are 24 px.
+- Search boxes, dropdowns and fields use 16 px text on phones and touch screens, so the page does not zoom in when you tap one.
 - On a phone, the framework header is compact, so the sub-tabs appear on the first screen, even in My assessment: the breadcrumbs fit on one line, the icon sits beside the title, the mode switch shares a row with the live-updates dot, and Backup, Restore and Reset sit side by side. Control group titles use the full width of the screen, and the controls toolbar sets its fields two to a row.
-- On a phone, messages appear just below the header, so they never cover the section tabs or block a tap.
+- On a phone, the section sub-tabs (Dashboard, Controls, Tools…) scroll sideways to the one you are on, so it is always in view.
+- On phones and short landscape screens, the header slides away while you scroll down and comes back as soon as you scroll up, so it does not take up the screen while you read. It stays in place while the menu is open.
+- On a phone, messages appear just below the header, so they never cover the section tabs or block a tap. While a dialog is open, they appear at the bottom of the screen instead, so they never cover the dialog's title or first field.
+- On narrow phones, the hub name in the header never runs under the sun/moon and menu buttons.
+- The print-ready reports fit a phone screen: one column, two summary tiles a row, and each table scrolls sideways inside its own box. On touch screens no report text is smaller than 12 px; the printed page keeps its compact layout.
 - Each header link marks the page you are on for screen readers, and the phone menu button says whether the menu is open.
 - The framework strip fades at its edges while more frameworks are off-screen. On a desktop, arrow buttons at each end scroll it; on a touch screen, swipe it. On a phone, the framework you are on lines up at the start of the strip, so no chip is cut in half.
 - Animations respect your device's *reduce motion* setting: the hero emblem, the icon tiles and the paper background then stay still, and the mode switch changes colours without the circular reveal.
