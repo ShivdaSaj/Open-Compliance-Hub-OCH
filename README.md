@@ -1481,7 +1481,7 @@ The **<img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""
 | **Oversight and improvement** | Data Protection Board matters · Consent Manager obligations · monitoring and audits · <img src="docs/icons/telescope.svg" width="16" height="16" alt=""> commencement and Rules watch · penalty exposure · action plan |
 
 - **Applicability and role wizard:** answer whether the Act applies, whether you are a Data Fiduciary or only a Data Processor, and whether you are (or may be) a Significant Data Fiduciary, process children's data, run a large e-commerce, gaming or social media platform, provide State services, transfer data outside India, use AI or work with Consent Managers. The wizard shows what follows for each answer, and one click marks the requirements that do not apply as *not applicable*.
-- **Gap and maturity assessment:** one question for each requirement, rated from **0 · Not in place** to **4 · Measured and improved**, with a readiness score for 13 May 2027.
+- **Gap and maturity assessment:** one question for each requirement, rated from **0 · Not in place** to **4 · Measured and improved**, with a readiness score for 13 May 2027, a score for each area, and a count of answers at each level. Each answer is colour-coded from red (0) to green (4), and **Apply to requirements** turns your levels into requirement statuses ([how the score is calculated](#how-the-score-is-calculated)).
 - **Clocks** set by the Rules, each with the rule that sets it:
   - breaches: the detailed report to the Board within **72 hours** of becoming aware (rule 7(2)(b)), with the immediate intimation, the notice to each affected Data Principal and the CERT-In 6-hour report alongside
   - grievances: the response period you publish, which may not exceed **90 days** (rule 14(3))
@@ -1619,7 +1619,9 @@ Compliance score = (fully implemented + ½ × partially implemented) ÷ (all con
 - **Implementation rate** uses the same formula on applicable controls.
 - **Fully implemented %** counts only fully implemented controls.
 - **Documentation coverage** is the share of controls with evidence or notes recorded.
-- **Gap assessment readiness** scores Yes = 1, Partially = ½, No = 0, and leaves out N/A.
+- **Gap assessment readiness** scores Yes = 1, Partially = ½, No = 0, and leaves out N/A. The PCI DSS readiness checklist scores Compliant = 1, In progress = ½ and Not started = 0.
+- **The DPDPA gap and maturity assessment** scores its 0–4 levels as 4 = 1, 3 = ¾, 2 = ½, 1 = ¼ and 0 = 0, and also leaves out N/A. *Apply to requirements* sets levels 3 and 4 to fully implemented, 1 and 2 to partially implemented, and 0 to not implemented.
+- A readiness score shows **–** until at least one answer that counts has been given, so a section answered only with N/A is not shown as 0%.
 
 ## Status values
 
