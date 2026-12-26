@@ -60,16 +60,19 @@
 30. [HIPAA tab](#hipaa-tab)
 31. [HIPAA Tools](#hipaa-tools)
    - [HIPAA template library](#hipaa-template-library)
-32. [Reports and exports](#reports-and-exports)
-33. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
-34. [Coming-soon frameworks](#coming-soon-frameworks)
-35. [Accessibility, mobile and responsive design](#accessibility-mobile-and-responsive-design)
-36. [Privacy and security](#privacy-and-security)
-37. [How the score is calculated](#how-the-score-is-calculated)
-38. [Status values](#status-values)
-39. [Credits, data sources and licences](#credits-data-sources-and-licences)
-40. [Licence](#licence)
-41. [Disclaimer](#disclaimer)
+32. [India DPDPA tab](#india-dpdpa-tab)
+33. [DPDPA Tools](#dpdpa-tools)
+   - [DPDPA template library](#dpdpa-template-library)
+34. [Reports and exports](#reports-and-exports)
+35. [Backup and restore of your assessment](#backup-and-restore-of-your-assessment)
+36. [Coming-soon frameworks](#coming-soon-frameworks)
+37. [Accessibility, mobile and responsive design](#accessibility-mobile-and-responsive-design)
+38. [Privacy and security](#privacy-and-security)
+39. [How the score is calculated](#how-the-score-is-calculated)
+40. [Status values](#status-values)
+41. [Credits, data sources and licences](#credits-data-sources-and-licences)
+42. [Licence](#licence)
+43. [Disclaimer](#disclaimer)
 
 > The short looping animations in this README show how to use each feature, with a caption for every step. They are recorded on the current portal in night mode. Dashboards are shown in My assessment with **example data** for a fictional "Example Organisation", so they do not show any real organisation's compliance posture.
 
@@ -84,7 +87,7 @@ Open Compliance Hub is a web portal for tracking compliance with security regula
 - print-ready and Excel reports
 - a private **My assessment** mode, where anyone can run their own self-assessment in their browser
 
-Eleven frameworks are fully built today:
+Twelve frameworks are fully built today:
 
 | Framework | Content |
 |---|---|
@@ -99,8 +102,9 @@ Eleven frameworks are fully built today:
 | <img src="docs/icons/hospital.svg" width="16" height="16" alt=""> **ADHICS V2** | **147** items of the Abu Dhabi Healthcare Information and Cyber Security Standard (Department of Health – Abu Dhabi): 16 Section A governance requirements and **131** Section B controls in 11 domains, each with the DoH control demands, a checklist, the control category (Basic, Transitional, Advanced, Service Provider), healthcare specifics, DoH's map to the UAE IA Regulation, links to the UAE PDPL and ISO 27001, and a full **ADHICS Tools** suite |
 | <img src="docs/icons/circle-check.svg" width="16" height="16" alt=""> **SOC 2** | **61** AICPA Trust Services Criteria (2017, with the revised points of focus of 2022): the common criteria CC1–CC9 (Security) and the criteria for Availability, Confidentiality, Processing Integrity and Privacy, each with the criterion statement, **325** points of focus to consider, the COSO component and principle, a scoping wizard for the categories and the report type (Type 1 or Type 2), links to ISO 27001, NIST CSF and the GDPR, and a full **SOC 2 Tools** suite |
 | <img src="docs/icons/stethoscope.svg" width="16" height="16" alt=""> **HIPAA** | **121** requirements of the HIPAA Privacy, Security and Breach Notification Rules (45 CFR Parts 160 and 164) under 46 standards, with the regulation text, the **2026 Privacy Rule** changes that apply from 19 July 2027, required and addressable Security Rule specifications, who each requirement applies to, an applicability wizard for covered entities and business associates, links to ISO 27001, NIST CSF and the GDPR, and a full **HIPAA Tools** suite |
+| <img src="docs/icons/flag-in.svg" width="16" height="16" alt=""> **India DPDPA** | **72** requirements of the Digital Personal Data Protection Act, 2023 and the DPDP Rules, 2025 in 18 sections and 12 areas (scope and lawful grounds, notice and consent, rights and grievances, security safeguards, breaches, retention, processors and transfers, children, Significant Data Fiduciaries, the Board, Consent Managers), each with the Gazette text of the section and its rule, points to check, the penalty in the Schedule, when it comes into force (most duties from 13 May 2027), a comparison with the GDPR, an applicability and role wizard, links to the GDPR, UAE PDPL and ISO 27001, and a full **DPDPA Tools** suite |
 
-All 11 frameworks above are live. A framework added later shows a **Soon** badge in the library until its content is published.
+All 12 frameworks above are live. A framework added later shows a **Soon** badge in the library until its content is published.
 
 ---
 
@@ -115,7 +119,7 @@ The landing page explains what sets the hub apart, below the compliance library.
 - frameworks in the library
 - disciplines
 - jurisdictions
-- templates you can download (1,587 today)
+- templates you can download (1,696 today)
 
 **What makes it different:**
 
@@ -145,7 +149,7 @@ Every framework is a pack described along four dimensions. The **Modular by desi
 | <img src="docs/icons/scale.svg" width="16" height="16" alt=""> **Type** | How binding it is | Laws & Regulations · Certifiable Standards · Industry & Contractual · Attestation Reports · Frameworks & Guidance | opens the library grouped by type, at that group |
 | <img src="docs/icons/factory.svg" width="16" height="16" alt=""> **Industry** | Who it is aimed at | Cloud & service providers · Critical infrastructure · Financial services · Government · Healthcare · Payments | filters the library to that industry: the frameworks aimed at it plus those for all sectors |
 
-For example, the **Healthcare** tile shows ADHICS and HIPAA plus the six frameworks that apply to all sectors. The **Attestation Reports** tile takes you to SOC 2. Tiles are built from the framework metadata, so a new framework appears in them without any extra work.
+For example, the **Healthcare** tile shows ADHICS and HIPAA plus the seven frameworks that apply to all sectors. The **Attestation Reports** tile takes you to SOC 2. Tiles are built from the framework metadata, so a new framework appears in them without any extra work.
 
 ### How it works
 
@@ -174,9 +178,9 @@ For example, the **Healthcare** tile shows ADHICS and HIPAA plus the six framewo
 | **Why OCH** | Live numbers, twelve differentiators, a **Modular by design** explorer by discipline, jurisdiction, type and industry whose tiles open the library grouped or filtered that way, and the five steps of how it works |
 | **My frameworks** | Switch each framework on or off in the library; the counters, framework tabs and typed line follow only the frameworks you keep on. Your choice is saved in your browser |
 | **Template library** | Every framework's templates on one page: discipline › framework › category › template tree, breadcrumbs, and search and filters (jurisdiction, tier, type, availability) across all frameworks, linked both ways with each framework's own template tool |
-| **Framework tabs** | One tab per framework. Sub-tabs: Dashboard, Controls, Reports & tools, Overview; plus ISMS Tools, Risks and 2013 → 2022 for ISO 27001, PCI DSS Tools and Risks for PCI DSS, QMS Tools and Risks for ISO 9001, AIMS Tools and Risks for ISO 42001, CSF Tools, Risks and 1.1 → 2.0 for NIST CSF, GDPR Tools and Risks for GDPR, UAE PDPL Tools and Risks for UAE PDPL, ADHICS Tools and Risks for ADHICS, SOC 2 Tools and Risks for SOC 2, HIPAA Tools and Risks for HIPAA, and UAE IA Tools and the V1.0 Original for UAE IA |
+| **Framework tabs** | One tab per framework. Sub-tabs: Dashboard, Controls, Reports & tools, Overview; plus ISMS Tools, Risks and 2013 → 2022 for ISO 27001, PCI DSS Tools and Risks for PCI DSS, QMS Tools and Risks for ISO 9001, AIMS Tools and Risks for ISO 42001, CSF Tools, Risks and 1.1 → 2.0 for NIST CSF, GDPR Tools and Risks for GDPR, UAE PDPL Tools and Risks for UAE PDPL, ADHICS Tools and Risks for ADHICS, SOC 2 Tools and Risks for SOC 2, HIPAA Tools and Risks for HIPAA, DPDPA Tools and Risks for India DPDPA, and UAE IA Tools and the V1.0 Original for UAE IA |
 | **Live dashboards** | Compliance gauge, KPI tiles, programme health, status, family, priority, maturity radar, applicability, SoA, heatmap, priority gaps and recent changes. Updates arrive in real time over Server-Sent Events |
-| **Controls explorer** | Family → category → control tree with full-text search and filters for family, status, priority, compliance category, applicability, SoA, ISO 27002 attributes, PCI DSS attributes (v4.0 status, goal, applies to, SAQ A) ISO 9001 attributes (PDCA phase, quality principles, documented information) and ISO 42001 attributes (AI life-cycle stage, AI objectives, NIST AI RMF function, AI role) NIST CSF attributes (change from CSF 1.1, risk party, ISO 27001 theme) GDPR attributes (applies to, Art. 5 principles, documentation, fine tier) UAE PDPL attributes (role, Art. 5 controls, documentation, comparison with the GDPR, Executive Regulations) ADHICS attributes (control category, control type, healthcare specifics, Service Provider, standard reference) SOC 2 attributes (trust services category, COSO component and principle, control type, 2022 points of focus) and HIPAA attributes (rule, standard or required/addressable specification, applies to, documentation, 2025–2027 rulemaking); CSV export |
+| **Controls explorer** | Family → category → control tree with full-text search and filters for family, status, priority, compliance category, applicability, SoA, ISO 27002 attributes, PCI DSS attributes (v4.0 status, goal, applies to, SAQ A) ISO 9001 attributes (PDCA phase, quality principles, documented information) and ISO 42001 attributes (AI life-cycle stage, AI objectives, NIST AI RMF function, AI role) NIST CSF attributes (change from CSF 1.1, risk party, ISO 27001 theme) GDPR attributes (applies to, Art. 5 principles, documentation, fine tier) UAE PDPL attributes (role, Art. 5 controls, documentation, comparison with the GDPR, Executive Regulations) ADHICS attributes (control category, control type, healthcare specifics, Service Provider, standard reference) SOC 2 attributes (trust services category, COSO component and principle, control type, 2022 points of focus) HIPAA attributes (rule, standard or required/addressable specification, applies to, documentation, 2025–2027 rulemaking) and India DPDPA attributes (applies to, in force, Schedule penalty, basis, documentation, comparison with the GDPR); CSV export |
 | **My assessment** | Your own assessment, saved in your browser only. Edit status, SoA, evidence, owners, notes and action items; save score snapshots; back up and restore as `.json` |
 | **Risk register** | Likelihood × impact register with a 5 × 5 heatmap, treatment, owner, due date and linked controls, in every framework except UAE IA |
 | **ISMS Tools** | Gap assessment, SoA workbench, asset inventory, policies and procedures, evidence register, internal audit, corrective actions, management review, KPIs, and a 482-template ISMS library in four document tiers, each template mapped to clauses and Annex A |
@@ -189,8 +193,9 @@ For example, the **Healthcare** tile shows ADHICS and HIPAA plus the six framewo
 | **ADHICS Tools** | Gap assessment of all 147 ADHICS items, Statement of Applicability, a control category wizard, the ISGC and HIIP Workgroup, compliance reports to DoH, the DoH baseline policies, assets, medical devices and IoMT, access, physical security, changes, backups (DoH Circular 191/2026), vulnerabilities, cloud, privacy records, third parties, incidents on the DoH Incident Notification Matrix, data breaches on the 72-hour clock, continuity, audits and DoH findings, KPIs, an action plan, and a 129-template ADHICS library covering all 147 items |
 | **SOC 2 Tools** | A scoping wizard, readiness assessment of all 61 criteria, criteria in scope, the system description (DC 200), control matrix, evidence requests (PBC list), Type 2 test samples, exceptions and management responses, CUECs, subservice organisations, SOC reports and bridge letters, the operational records auditors sample, incidents, privacy requests and breaches on internal clocks, a watch list for the proposed 2027 criteria, audits, KPIs, an action plan, and a 132-template SOC 2 library covering all 61 criteria |
 | **HIPAA Tools** | An applicability wizard, readiness assessment of all 121 requirements, applicability with addressable decisions, the security risk analysis and ePHI inventory, safeguards, contingency tests and security incidents, breaches on the 60-day clocks, rights requests on the access, amendment and accounting clocks, business associate agreements, officials, policies, training, evaluations, a HIPAA Rules update watch, a remediation plan, and a 113-template HIPAA library covering all 121 requirements |
+| **DPDPA Tools** | An applicability and role wizard, a gap and maturity assessment of all 72 requirements on a 0–4 scale, applicability, roles and the published contact, the personal data inventory, grounds and legitimate uses, notices (rule 3), consent, retention and the three-year erasure clock for large platforms, rights requests, grievances on the published period (at most 90 days), children's verifiable consent, the rule 6 safeguards, the Significant Data Fiduciary 12-month cycle, processors, transfers outside India, Government calls for information, breaches on the 72-hour clock, Board matters with the 60-day appeal window, the commencement watch, penalty exposure, an action plan, and a 109-template DPDPA library covering all 72 requirements |
 | **UAE IA Tools** | A 121-template UAE IA library in four document tiers (policies, standards and methodologies, procedures and plans, records and registers), covering all 188 UAE IA controls, with a pre-filled Statement of Applicability, gap workbook and evidence register |
-| **Reports** | Executive summary, Statement of Applicability (for ISO 9001: applicability under clause 4.3; for NIST CSF: the Organizational Profile; for GDPR and UAE PDPL: the applicability of their requirements), complete control report, gap and remediation report, and the risk register; as PDF (print), styled Excel or CSV |
+| **Reports** | Executive summary, Statement of Applicability (for ISO 9001: applicability under clause 4.3; for NIST CSF: the Organizational Profile; for GDPR, UAE PDPL and India DPDPA: the applicability of their requirements), complete control report, gap and remediation report, and the risk register; as PDF (print), styled Excel or CSV |
 | **Accessible and responsive** | Works on desktop, tablet and phone; keyboard and screen-reader friendly, WCAG AA contrast, 12 px minimum text, touch-sized targets and consistent SVG icons |
 
 ---
@@ -250,9 +255,9 @@ Below the hero, the **Compliance library** lists every framework as a card, grou
 
 | Group by | Groups | Built-in frameworks |
 |---|---|---|
-| **Discipline** (default): what it protects | Information Security & Cyber · Data Protection & Privacy · Payments & Financial Services · Cloud & Service Assurance · Sector-Specific Security · Resilience & Continuity · AI & Emerging Technology · Governance, Risk & Quality | UAE IA, ISO 27001, NIST CSF · GDPR, UAE PDPL, HIPAA · PCI DSS · SOC 2 · ADHICS · ISO 42001 · ISO 9001 |
-| **Jurisdiction**: where it applies | International · regions (European Union, GCC) · countries, with emirates, states and free zones under their country | ISO 27001, ISO 9001, ISO 42001, PCI DSS · GDPR · UAE IA, UAE PDPL, ADHICS (Abu Dhabi) · NIST CSF, SOC 2, HIPAA |
-| **Type**: how binding it is | Laws & Regulations · Certifiable Standards · Industry & Contractual · Attestation Reports · Frameworks & Guidance | UAE IA, GDPR, UAE PDPL, ADHICS, HIPAA · ISO 27001, ISO 9001, ISO 42001 · PCI DSS · SOC 2 · NIST CSF |
+| **Discipline** (default): what it protects | Information Security & Cyber · Data Protection & Privacy · Payments & Financial Services · Cloud & Service Assurance · Sector-Specific Security · Resilience & Continuity · AI & Emerging Technology · Governance, Risk & Quality | UAE IA, ISO 27001, NIST CSF · GDPR, UAE PDPL, HIPAA, India DPDPA · PCI DSS · SOC 2 · ADHICS · ISO 42001 · ISO 9001 |
+| **Jurisdiction**: where it applies | International · regions (European Union, GCC) · countries, with emirates, states and free zones under their country | ISO 27001, ISO 9001, ISO 42001, PCI DSS · GDPR · UAE IA, UAE PDPL, ADHICS (Abu Dhabi) · NIST CSF, SOC 2, HIPAA · India DPDPA |
+| **Type**: how binding it is | Laws & Regulations · Certifiable Standards · Industry & Contractual · Attestation Reports · Frameworks & Guidance | UAE IA, GDPR, UAE PDPL, ADHICS, HIPAA, India DPDPA · ISO 27001, ISO 9001, ISO 42001 · PCI DSS · SOC 2 · NIST CSF |
 
 Only groups that hold a framework are shown. A row of jump links above the groups takes you to any group and shows how many frameworks it has.
 
@@ -275,8 +280,9 @@ Each framework has a library ID built as `<jurisdiction>-<issuer>-<instrument>-<
 | UAE IA | `ae-tdra-ia-1.1` |
 | UAE PDPL | `ae-fed-pdpl-2021` |
 | ADHICS | `ae-az-doh-adhics` |
+| India DPDPA | `in-fed-dpdpa-2023` |
 
-A library ID also works as a link: `#/f/int-iso-27001-2022` opens the ISO 27001 tab, `#/f/qms` opens ISO 9001, `#/f/aims` opens ISO 42001, `#/f/csf` opens NIST CSF, `#/f/eu-gdpr` opens GDPR, `#/f/pdpl` opens UAE PDPL, `#/f/adhics-v2` opens ADHICS, `#/f/tsc` opens SOC 2 and `#/f/45-cfr-164` opens HIPAA.
+A library ID also works as a link: `#/f/int-iso-27001-2022` opens the ISO 27001 tab, `#/f/qms` opens ISO 9001, `#/f/aims` opens ISO 42001, `#/f/csf` opens NIST CSF, `#/f/eu-gdpr` opens GDPR, `#/f/pdpl` opens UAE PDPL, `#/f/adhics-v2` opens ADHICS, `#/f/tsc` opens SOC 2, `#/f/45-cfr-164` opens HIPAA and `#/f/dpdp` opens India DPDPA.
 
 ### Choose your frameworks
 
@@ -293,7 +299,7 @@ When you switch a framework off:
   - **Controls tracked**: the controls of those frameworks
   - **Average compliance**: the average score of the live frameworks switched on
 - the framework disappears from the tab bar at the top, and from the typed line in the hero
-- a note under the counters, such as *"Showing your 9 of 11 frameworks · 2 switched off in the library below"*, has a **Switch all on** link to undo everything
+- a note under the counters, such as *"Showing your 10 of 12 frameworks · 2 switched off in the library below"*, has a **Switch all on** link to undo everything
 
 Pick **My frameworks** or **Switched off** in the status filter to see each group. Your selection is saved in your browser only, stays after a reload, and does not change what anyone else sees.
 
@@ -322,9 +328,9 @@ On the page you can:
 - **group by topic or by tier**, and expand or collapse every category
 - **download** a template straight from the list
 
-All templates in the library (ISO 27001, PCI DSS, UAE IA, ISO 9001, ISO 42001, NIST CSF, GDPR, UAE PDPL, ADHICS, SOC 2 and HIPAA) are released under the same [MIT License](LICENSE) as the portal. The **<img src="docs/icons/file-text.svg" width="16" height="16" alt=""> Licence** button in each framework's template tool opens it. Where templates reuse third-party control data (ISO 27001 and PCI DSS), the tool also links to the **third-party notices** that those data licences require.
+All templates in the library (ISO 27001, PCI DSS, UAE IA, ISO 9001, ISO 42001, NIST CSF, GDPR, UAE PDPL, ADHICS, SOC 2, HIPAA and India DPDPA) are released under the same [MIT License](LICENSE) as the portal. The **<img src="docs/icons/file-text.svg" width="16" height="16" alt=""> Licence** button in each framework's template tool opens it. Where templates reuse third-party control data (ISO 27001 and PCI DSS), the tool also links to the **third-party notices** that those data licences require.
 
-Every framework in the library is listed, including those without templates yet, so the tree always shows the whole library. Today eleven libraries are published: **482 ISO 27001 templates**, **112 PCI DSS v4.0.1 templates**, **121 UAE IA templates**, **111 ISO 9001 templates**, **96 ISO 42001 templates**, **91 NIST CSF templates**, **104 GDPR templates**, **96 UAE PDPL templates**, **129 ADHICS templates**, **132 SOC 2 templates** and **113 HIPAA templates**. Templates for other frameworks appear here as they are added.
+Every framework in the library is listed, including those without templates yet, so the tree always shows the whole library. Today twelve libraries are published: **482 ISO 27001 templates**, **112 PCI DSS v4.0.1 templates**, **121 UAE IA templates**, **111 ISO 9001 templates**, **96 ISO 42001 templates**, **91 NIST CSF templates**, **104 GDPR templates**, **96 UAE PDPL templates**, **129 ADHICS templates**, **132 SOC 2 templates**, **113 HIPAA templates** and **109 India DPDPA templates**. Templates for other frameworks appear here as they are added.
 
 Each set of templates also stays in its framework's **Tools** tab, and the two link to each other: **Open in ISO 27001 tools →** from the library, and **<img src="docs/icons/library.svg" width="16" height="16" alt=""> All frameworks** or the *Template library* note from the framework's template tool.
 
@@ -402,7 +408,7 @@ Each framework keeps its own separate assessment. You can switch back to the Liv
 
 ### What you can edit in each tab
 
-My assessment works the same way in all 11 frameworks. Every tab and tool below is editable, and every change is saved in your browser as you make it.
+My assessment works the same way in all 12 frameworks. Every tab and tool below is editable, and every change is saved in your browser as you make it.
 
 | Tab | What you can do in My assessment |
 |---|---|
@@ -413,7 +419,7 @@ My assessment works the same way in all 11 frameworks. Every tab and tool below 
 | **Reports** | PDF, Excel and CSV reports built from your own data, plus a backup download |
 | **Overview, transition and version tabs** | Open as reference alongside your assessment |
 
-Backup, reset (to the published status, blank, or the live portal) and restore work from the workspace bar on every tab. The whole flow, from starting an assessment to restoring a backup, is tested in a browser across all 11 frameworks.
+Backup, reset (to the published status, blank, or the live portal) and restore work from the workspace bar on every tab. The whole flow, from starting an assessment to restoring a backup, is tested in a browser across all 12 frameworks.
 
 ---
 
@@ -1421,6 +1427,99 @@ The full catalogue is in **[docs/hipaa-template-library.md](docs/hipaa-template-
 
 ---
 
+## India DPDPA tab
+
+The **<img src="docs/icons/flag-in.svg" width="16" height="16" alt=""> India DPDPA** tab covers India's **Digital Personal Data Protection Act, 2023** (Act No. 22 of 2023) and the **Digital Personal Data Protection Rules, 2025** (G.S.R. 846(E), notified on 13 November 2025), with the corrigenda of December 2025 and the Removal of Difficulties Order, 2026. The Act applies to digital personal data processed in India, and to processing outside India in connection with offering goods or services to people in India. The Rules come into force in three phases: the Data Protection Board on 13 November 2025, Consent Manager registration on 13 November 2026, and **every other duty of a Data Fiduciary from 13 May 2027**.
+
+![Animated walkthrough: the India DPDPA dashboard, a requirement with the Gazette text of the rule and its points to check, the applicability and role wizard, the breach register with its 72-hour clock and the DPDPA template library](docs/animations/dpdpa.webp)
+
+- **72 requirements** that an organisation can be assessed against, in 18 sections and 12 areas. Each section of the Act is merged with the rule that prescribes it (for example s.8(6) with rule 7), and a provision that holds separate duties is split, so each of the seven security safeguards of rule 6 is its own requirement. Sections that only bind the Government, the Board or the Appellate Tribunal are explained in the overview instead:
+
+| Area | Requirements | What it covers |
+|---|---|---|
+| Governance and accountability | 8 | Responsibility for compliance, technical and organisational measures, proof of consent, the published contact, and programme measures (inventory, training, privacy by design, AI) |
+| Scope and lawful grounds | 9 | Where the Act applies, exemptions, lawful purpose, purpose limitation and the legitimate uses of s.7 |
+| Notice and consent | 7 | The rule 3 notice, notice for earlier consents, languages, valid consent, withdrawal and Consent Managers |
+| Rights and grievances | 7 | Published means, access, correction, erasure, nomination, and grievances within the published period |
+| Security safeguards | 8 | Reasonable security safeguards and the seven measures of rule 6 |
+| Personal data breach | 4 | Notice to each affected person, immediate intimation to the Board, the 72-hour report and the response plan |
+| Accuracy, retention and erasure | 5 | Accuracy, erasure, the three-year rule for large platforms with 48 hours' notice, one-year log retention |
+| Processors, transfers and government requests | 6 | Processor contracts and oversight, transfers outside India, calls for information, blocking |
+| Children and persons with disability | 5 | Verifiable consent of a parent or guardian, no tracking or targeted advertising, Fourth Schedule exemptions |
+| Significant Data Fiduciary | 7 | DPO in India, independent data auditor, annual DPIA and data audit, algorithmic due diligence, localisation |
+| The Board, appeals and Data Principal duties | 4 | Board inquiries, voluntary undertakings, appeals to TDSAT, the duties of Data Principals |
+| Consent Managers | 2 | Registration conditions and obligations |
+
+- Each requirement shows the **text of the section and the rule** (folded by default) as published in the Gazette of India, a plain-language summary, **points to check** (such as the six items of the 72-hour report to the Board), implementation guidance, expected evidence, a gap question and a link to the official text.
+- **DPDPA attributes** on the dashboard and as explorer filters:
+  - **applies to**: every Data Fiduciary (51), Significant Data Fiduciaries (7), children's or guardians' data (5), and smaller groups such as large platforms, the State, transfers outside India, AI systems and Consent Managers
+  - **in force**: the commencement phase
+  - **penalty (Schedule)**: the item of the Schedule that usually applies, from up to ₹250 crore for security safeguards to up to ₹50 crore for any other provision
+  - **basis**: the Act (31), the Rules (16), both (18), or good practice supporting the Act (7)
+  - **documentation**: the kind of evidence it produces
+  - **compared with the GDPR**: close (20), stricter or more specific (13), different (13), narrower (4) or no direct equivalent (22)
+- **Applicability:** decide which requirements apply to you and why, with a maturity rating for each. The applicability wizard in the Tools does most of this in a few clicks.
+- **Links to other frameworks:** each requirement links to the related GDPR and UAE PDPL articles, ISO/IEC 27001:2022 controls and, for AI, ISO/IEC 42001 controls. These links are indicative. Every requirement has its own link, such as `#/f/dpdpa/c:R.7(2)(b)`.
+- **Risks** and **My assessment** work as they do for ISO 27001.
+
+> When the tab was built (December 2026), no Significant Data Fiduciary, restricted country or list of data to be localised had been notified, and the Board's members had not been appointed. The *Commencement and Rules watch* tool tracks these. The Gazette text prevails over the text shown.
+
+---
+
+## DPDPA Tools
+
+The **<img src="docs/icons/briefcase-business.svg" width="16" height="16" alt=""> DPDPA Tools** sub-tab groups 31 tools into seven areas, plus the template library and official resources. They share their structure with the GDPR and UAE PDPL Tools, so one organisation can run them side by side.
+
+| Area | Tools |
+|---|---|
+| **Governance** | <img src="docs/icons/target.svg" width="16" height="16" alt=""> applicability and role wizard · <img src="docs/icons/compass.svg" width="16" height="16" alt=""> gap and maturity assessment (72 questions on a 0–4 scale) · <img src="docs/icons/circle-check.svg" width="16" height="16" alt=""> applicability and maturity · roles, the DPO and the published contact · policies and procedures · training and awareness |
+| **Records and lawful processing** | <img src="docs/icons/notebook.svg" width="16" height="16" alt=""> personal data inventory · grounds and legitimate uses (s.4, 7) · notices (rule 3) · consent and withdrawal · retention schedule · three-year inactivity erasure (rule 8) |
+| **Data Principals** | <img src="docs/icons/mail.svg" width="16" height="16" alt=""> rights requests · grievances (rule 14(3)) · children and guardians: verifiable consent |
+| **Security and risk** | Security safeguards (rule 6) · privacy by design and AI reviews · privacy risk register · Significant Data Fiduciary cycle (rule 13) |
+| **Processors and transfers** | Data Processors · transfers outside India (s.16) · Government calls for information (rule 23) |
+| **Breaches** | <img src="docs/icons/siren.svg" width="16" height="16" alt=""> Personal data breach register (rule 7) |
+| **Oversight and improvement** | Data Protection Board matters · Consent Manager obligations · monitoring and audits · <img src="docs/icons/telescope.svg" width="16" height="16" alt=""> commencement and Rules watch · penalty exposure · action plan |
+
+- **Applicability and role wizard:** answer whether the Act applies, whether you are a Data Fiduciary or only a Data Processor, and whether you are (or may be) a Significant Data Fiduciary, process children's data, run a large e-commerce, gaming or social media platform, provide State services, transfer data outside India, use AI or work with Consent Managers. The wizard shows what follows for each answer, and one click marks the requirements that do not apply as *not applicable*.
+- **Gap and maturity assessment:** one question for each requirement, rated from **0 · Not in place** to **4 · Measured and improved**, with a readiness score for 13 May 2027.
+- **Clocks** set by the Rules, each with the rule that sets it:
+  - breaches: the detailed report to the Board within **72 hours** of becoming aware (rule 7(2)(b)), with the immediate intimation, the notice to each affected Data Principal and the CERT-In 6-hour report alongside
+  - grievances: the response period you publish, which may not exceed **90 days** (rule 14(3))
+  - inactivity erasure for large platforms: **three years** from the last contact, with 48 hours' notice first (rule 8)
+  - Significant Data Fiduciary: the DPIA and the data audit every **12 months** (rule 13(1))
+  - appeals to TDSAT: **60 days** from an order of the Board (s.29)
+  - rights requests: an internal 30-day target you can change, as the Act sets no period
+
+  Each row shows the time left, *overdue*, *met* or *late*.
+- **Penalty exposure** lists the seven items of the Schedule, and the requirements carry their item as an attribute, so you can filter and chart exposure.
+- Breaches, grievances and audit findings raise an entry in the **action plan** in one click. Every register supports add, edit, delete, search, CSV import and export, and a PDF report.
+
+### DPDPA template library
+
+The **<img src="docs/icons/package.svg" width="16" height="16" alt=""> DPDPA template library** is a documentation toolkit for a DPDPA programme. It has **109 templates**, all ready to download, and together they map to all 72 requirements. You find it in the DPDPA Tools tab and in the [Template library](#template-library) under *Data Protection & Privacy*.
+
+| Tier | Documents | Templates | Examples |
+|---|---|---|---|
+| **1** | Policies | 9 | Digital Personal Data Protection Policy, Notice and Consent Policy, Children's Data Policy, Grievance Redressal Policy |
+| **2** | Standards, Methodologies & Statements | 15 | Privacy Notice (rule 3), Rule 6 Safeguards Standard, Data Principal Breach Notice (rule 7(1)), Inactivity Erasure Notice (rule 8(2)) |
+| **3** | Procedures & Plans | 25 | Personal Data Breach Response Plan, Grievance Handling Procedure, Age Assurance and Verifiable Consent Procedure, Inactivity Erasure Procedure |
+| **4** | Records, Registers, Notices & Forms | 60 | Personal Data Inventory, 72-Hour Detailed Report to the Board, Data Processing Agreement, Data Protection Impact Assessment |
+
+The 12 categories run from **Governance and accountability** to **The Board, appeals and Consent Managers**, plus **Programme and assessment**. That category holds pre-filled workbooks:
+
+- the **gap assessment workbook** of all 72 requirements on the 0–4 scale, with guidance and expected evidence
+- the **applicability and maturity workbook**
+- an indicative **map to the GDPR, UAE PDPL and ISO/IEC 27001:2022**
+- a **penalty exposure assessment** against the Schedule
+- a **commencement and Rules watch tracker**
+- a **GDPR-to-DPDPA delta checklist** for organisations that already comply with the GDPR
+
+Every template carries a **template ID** (such as `DPDPA-BRE-004`), its type and tier, and the **sections and rules** it supports (search `R.7` to find the breach templates). Replace the `[placeholders]` with your organisation's details, and have notices and contracts reviewed by Indian legal counsel before use.
+
+The full catalogue is in **[docs/dpdpa-template-library.md](docs/dpdpa-template-library.md)**.
+
+---
+
 ## Reports and exports
 
 The **<img src="docs/icons/files.svg" width="16" height="16" alt=""> Reports & tools** sub-tab offers:
@@ -1453,7 +1552,7 @@ The **<img src="docs/icons/files.svg" width="16" height="16" alt=""> Reports & t
 
 ## Coming-soon frameworks
 
-All 11 frameworks in the library are live today, so none currently shows as coming soon. When a new framework is added to the library before its content is ready, it gets an animated *Coming soon* page with a short description and a **Soon** badge in the library. It switches to **Live** once its content is published.
+All 12 frameworks in the library are live today, so none currently shows as coming soon. When a new framework is added to the library before its content is ready, it gets an animated *Coming soon* page with a short description and a **Soon** badge in the library. It switches to **Live** once its content is published.
 
 ---
 
@@ -1550,6 +1649,7 @@ Imports and restores also recognise common synonyms (*Yes / Partial / No / N/A /
 - **ADHICS V2:** the control demands of the Abu Dhabi Healthcare Information and Cyber Security Standard (DOH/SD/ICSO/ADHICS/V2/2024) are © Department of Health – Abu Dhabi and are quoted with attribution so they can be assessed; each control links to the [standard](https://www.doh.gov.ae/-/media/Feature/Resources/Standards/ADHICS-v2-standard.ashx). The control categories and the UAE IA mapping come from its appendices. The incident and breach clocks follow the [Implementation Guideline](https://www.doh.gov.ae/-/media/Feature/Resources/Guidelines/ADHICS-v2-implemetation-guideline.ashx), and the backup tracking follows DoH [Circular 191/2026](https://www.doh.gov.ae/-/media/FF8577BD1BFA4892AB35B6AAE235847C.ashx). See the [AAMEN programme](https://www.doh.gov.ae/en/programs-initiatives/Aamen) for all official documents. The guidance, questions, attributes, ISO and PDPL links, ADHICS Tools and the ADHICS template library are original. This portal is not affiliated with DoH.
 - **SOC 2:** the criterion statements of the [2017 Trust Services Criteria (with Revised Points of Focus – 2022)](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022) are © AICPA and are quoted with attribution so they can be assessed; points of focus are listed by title only. The criteria structure and point-of-focus titles were checked against the open data of [CISO Assistant](https://github.com/intuitem/ciso-assistant-community) and [OpenGRC](https://github.com/LeeMangold/OpenGRC). The system description tool follows the [2018 Description Criteria (DC 200)](https://www.aicpa-cima.com/resources/download/get-description-criteria-for-your-organizations-soc-2-r-report); see the [AICPA SOC 2 page](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2) and the [proposed 2027 criteria](https://www.aicpa-cima.com/resources/download/aicpa-exposure-drafts-proposed-2027-soc-2-trust-services-criteria-and-description-criteria). SOC 2® is a registered trademark of the AICPA. The guidance, questions, attributes, ISO, CSF and GDPR links, SOC 2 Tools and the SOC 2 template library are original. This portal is not affiliated with the AICPA.
 - **HIPAA:** the regulation text is from [45 CFR Part 160](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-160) and [Part 164](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164) on eCFR and from the [2026 Privacy Rule (91 FR 74848)](https://www.federalregister.gov/documents/2026/11/19/2026-23429/hipaa-privacy-rule-changes-to-support-coordinated-care-and-individual-engagement-and-reduce), US government works in the public domain. The rule-change tags follow the [Security Rule proposals (90 FR 898)](https://www.federalregister.gov/documents/2025/01/06/2024-30983/hipaa-security-rule-to-strengthen-the-cybersecurity-of-electronic-protected-health-information) and the [2024 reproductive health care rule](https://www.federalregister.gov/documents/2024/04/26/2024-08503/hipaa-privacy-rule-to-support-reproductive-health-care-privacy) as limited by *Purl v. HHS* (N.D. Tex. 2025); see also [NIST SP 800-66r2](https://csrc.nist.gov/pubs/sp/800/66/r2/final) and the [HHS HIPAA pages](https://www.hhs.gov/hipaa). The guidance, questions, attributes, ISO, CSF and GDPR links, HIPAA Tools and the HIPAA template library are original. This portal is not affiliated with HHS.
+- **India DPDPA:** the text of the Digital Personal Data Protection Act, 2023 and the Digital Personal Data Protection Rules, 2025 is reproduced from the Gazette of India, which prevails, together with original commentary (Copyright Act, 1957, s.52(1)(q)); each requirement links to the official text on [legislative.gov.in](https://www.legislative.gov.in/acts/digital-personal-data-protection-act-2023) or [meity.gov.in](https://www.meity.gov.in/data-protection-framework). The summaries, points to check, guidance, questions, attributes, cross-framework links, DPDPA Tools and the DPDPA template library are original. This portal is not affiliated with the Government of India or the Data Protection Board of India and is not legal advice.
 - **Charts:** [Chart.js](https://www.chartjs.org/) (MIT).
 - **Icons:** [Lucide](https://lucide.dev/) (ISC). The flag icons are original drawings.
 **ISO copyright:** ISO/IEC 27001, ISO/IEC 27002, ISO 9001 and ISO/IEC 42001 are copyrighted by ISO and IEC. This portal contains only control identifiers, titles and paraphrased descriptions, never the normative text of the standards. Buy the official standards from [iso.org](https://www.iso.org/standard/27001) or your national standards body.
